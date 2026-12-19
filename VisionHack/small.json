@@ -1,0 +1,409 @@
+{
+  "img_20261218_210131.JPG": {
+    "mode": "full",
+    "saved": false,
+    "status": "review",
+    "trace": [
+      {
+        "tool": "decode",
+        "input": {},
+        "output": {
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        "latency_ms": 93.119,
+        "cost_inr": 0
+      },
+      {
+        "tool": "food detector",
+        "input": {},
+        "output": {
+          "proposals": [
+            {
+              "label": "food",
+              "score": 0.206,
+              "box": [
+                0.3965,
+                0.5062,
+                0.6555,
+                0.7511
+              ],
+              "mask_fraction": null
+            },
+            {
+              "label": "food",
+              "score": 0.172,
+              "box": [
+                0.0,
+                0.7926,
+                0.2451,
+                0.9998
+              ],
+              "mask_fraction": null
+            },
+            {
+              "label": "food",
+              "score": 0.152,
+              "box": [
+                0.5556,
+                0.5939,
+                0.6484,
+                0.7129
+              ],
+              "mask_fraction": null
+            }
+          ],
+          "selected": {
+            "label": "food",
+            "score": 0.206,
+            "box": [
+              0.3965,
+              0.5062,
+              0.6555,
+              0.7511
+            ],
+            "mask_fraction": null
+          }
+        },
+        "latency_ms": 137.679,
+        "cost_inr": 0
+      },
+      {
+        "tool": "crop",
+        "input": {
+          "padding": 0.08
+        },
+        "output": {
+          "size": [
+            615,
+            437
+          ],
+          "disks": [
+            [
+              410,
+              121,
+              47
+            ],
+            [
+              291,
+              146,
+              50
+            ],
+            [
+              146,
+              172,
+              57
+            ],
+            [
+              467,
+              253,
+              66
+            ],
+            [
+              311,
+              266,
+              51
+            ],
+            [
+              160,
+              311,
+              56
+            ]
+          ],
+          "masks": [
+            {
+              "label": "potato",
+              "score": 0.109,
+              "box": [
+                0.0865,
+                0.1263,
+                0.8896,
+                0.8307
+              ],
+              "mask_fraction": 0.40377
+            }
+          ]
+        },
+        "latency_ms": 124.569,
+        "cost_inr": 0
+      },
+      {
+        "tool": "decode",
+        "input": {
+          "bytes": 473258
+        },
+        "output": {
+          "size": [
+            512,
+            384
+          ],
+          "metadata": false
+        },
+        "latency_ms": 110.186,
+        "cost_inr": 0
+      },
+      {
+        "tool": "ollama",
+        "input": {
+          "model": "qwen3.5:0.8b-q8_0",
+          "images": 1,
+          "endpoint": "127.0.0.1",
+          "context": "fresh"
+        },
+        "output": {
+          "status": "ok",
+          "tokens": 70,
+          "load_ms": 5144.374348,
+          "prompt_tokens": 295,
+          "cpu_requested": true
+        },
+        "latency_ms": 8985.818,
+        "cost_inr": 0
+      }
+    ],
+    "api_inr": 0,
+    "box": [
+      0.3965,
+      0.5062,
+      0.6555,
+      0.7511
+    ],
+    "detector_score": 0.206,
+    "qwen": [
+      {
+        "name": "rice balls",
+        "pos": "mc",
+        "count": 6,
+        "container": "bowl",
+        "fill": "unknown",
+        "uncertain": false
+      }
+    ],
+    "model": "qwen3.5:0.8b-q8_0",
+    "family": "unknown",
+    "reason": "unsupported main dish",
+    "elapsed_ms": 9453.37,
+    "within_4s": false
+  },
+  "img_20261218_210305.JPG": {
+    "mode": "full",
+    "saved": false,
+    "status": "review",
+    "trace": [
+      {
+        "tool": "decode",
+        "input": {},
+        "output": {
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        "latency_ms": 51.261,
+        "cost_inr": 0
+      },
+      {
+        "tool": "food detector",
+        "input": {},
+        "output": {
+          "proposals": [
+            {
+              "label": "food",
+              "score": 0.66,
+              "box": [
+                0.4094,
+                0.3921,
+                0.7545,
+                0.845
+              ],
+              "mask_fraction": null
+            },
+            {
+              "label": "food",
+              "score": 0.195,
+              "box": [
+                0.0,
+                0.8092,
+                0.1037,
+                1.0
+              ],
+              "mask_fraction": null
+            }
+          ],
+          "selected": {
+            "label": "food",
+            "score": 0.66,
+            "box": [
+              0.4094,
+              0.3921,
+              0.7545,
+              0.845
+            ],
+            "mask_fraction": null
+          }
+        },
+        "latency_ms": 210.283,
+        "cost_inr": 0
+      },
+      {
+        "tool": "crop",
+        "input": {
+          "padding": 0.08
+        },
+        "output": {
+          "size": [
+            820,
+            807
+          ],
+          "disks": [],
+          "masks": [
+            {
+              "label": "carrot",
+              "score": 0.749,
+              "box": [
+                0.4719,
+                0.1285,
+                0.6137,
+                0.1731
+              ],
+              "mask_fraction": 0.00381
+            },
+            {
+              "label": "carrot",
+              "score": 0.329,
+              "box": [
+                0.4941,
+                0.2911,
+                0.5637,
+                0.356
+              ],
+              "mask_fraction": 0.00333
+            },
+            {
+              "label": "noodles",
+              "score": 0.265,
+              "box": [
+                0.0286,
+                0.1096,
+                0.7641,
+                0.8731
+              ],
+              "mask_fraction": 0.28169
+            },
+            {
+              "label": "chicken duck",
+              "score": 0.218,
+              "box": [
+                0.5265,
+                0.2845,
+                0.7304,
+                0.4338
+              ],
+              "mask_fraction": 0.0178
+            },
+            {
+              "label": "carrot",
+              "score": 0.173,
+              "box": [
+                0.2473,
+                0.5066,
+                0.3045,
+                0.5811
+              ],
+              "mask_fraction": 0.00263
+            },
+            {
+              "label": "snow peas",
+              "score": 0.105,
+              "box": [
+                0.5545,
+                0.5456,
+                0.712,
+                0.8233
+              ],
+              "mask_fraction": 0.01468
+            },
+            {
+              "label": "noodles",
+              "score": 0.104,
+              "box": [
+                0.3374,
+                0.0871,
+                0.7891,
+                0.3827
+              ],
+              "mask_fraction": 0.04336
+            }
+          ]
+        },
+        "latency_ms": 146.816,
+        "cost_inr": 0
+      },
+      {
+        "tool": "decode",
+        "input": {
+          "bytes": 512499
+        },
+        "output": {
+          "size": [
+            512,
+            384
+          ],
+          "metadata": false
+        },
+        "latency_ms": 35.771,
+        "cost_inr": 0
+      },
+      {
+        "tool": "ollama",
+        "input": {
+          "model": "qwen3.5:0.8b-q8_0",
+          "images": 1,
+          "endpoint": "127.0.0.1",
+          "context": "fresh"
+        },
+        "output": {
+          "status": "ok",
+          "tokens": 133,
+          "load_ms": 2.563423,
+          "prompt_tokens": 295,
+          "cpu_requested": true
+        },
+        "latency_ms": 5267.725,
+        "cost_inr": 0
+      }
+    ],
+    "api_inr": 0,
+    "box": [
+      0.4094,
+      0.3921,
+      0.7545,
+      0.845
+    ],
+    "detector_score": 0.66,
+    "qwen": [
+      {
+        "name": "pan",
+        "pos": "mc",
+        "count": 1,
+        "container": "bowl",
+        "fill": "unknown",
+        "uncertain": false
+      },
+      {
+        "name": "food",
+        "pos": "mc",
+        "count": 1,
+        "container": "bowl",
+        "fill": "unknown",
+        "uncertain": false
+      }
+    ],
+    "model": "qwen3.5:0.8b-q8_0",
+    "reason": "ambiguous spatial match",
+    "elapsed_ms": 5715.083,
+    "within_4s": false
+  }
+}

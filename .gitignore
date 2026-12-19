@@ -1,0 +1,31 @@
+# Python environment
+.plate-env/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Model weights (verify with WEIGHTS.sha256)
+*.gguf
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Bundled runtime binaries and installers
+runtime/
+*.exe
+*.dll
+*.msi
+
+# Large test images
+bench/images/
+
+# Generated output, logs and local state
+runs/
+before-count-*/
+*.log
+*.part
+*.db
+.installed-*

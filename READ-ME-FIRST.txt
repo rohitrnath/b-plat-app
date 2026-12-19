@@ -1,0 +1,31 @@
+PLATE | Windows 10/11 x64 CPU edition
+
+1. Extract the entire ZIP into a short writable path such as C:\Plate.
+2. Connect the PC and phone to the same trusted private Wi-Fi.
+3. Double-click Start-Plate.bat. Keep the window open.
+4. Scan the QR shown in the desktop browser. If needed, open
+   http://127.0.0.1:8787/connect on the PC. Choose the Wi-Fi adapter.
+   The phone needs only a browser. Restart the launcher if you change networks.
+
+Windows may prompt to install Microsoft Visual C++ or permit Python through
+the firewall. Use private networks only. Do not expose the service to the
+internet. A guest network that isolates devices will prevent phone access.
+No model download is needed. Allow internet for the first Python package
+installation. The included Python 3.12 installer is used if needed.
+On subsequent runs the launcher reuses .plate-env in this folder.
+Avoid moving the folder after setup. Stop with Ctrl+C in the console.
+
+Local QR access uses HTTP on port 8787. Anyone who can observe the traffic
+could read photos or the session link. Use only a trusted private network.
+If needed, supply a trusted phone.pem and phone-key.pem in this folder for
+HTTPS with the Wi-Fi address and 127.0.0.1 in the certificate. The desktop
+QR page then uses https://127.0.0.1:8787/connect. HTTPS is required for
+full PWA installation. Use the phone's normal camera QR scanner or upload
+a photo in the web app. Inference requires the PC to remain running.
+The app opens with automatic cropping OFF. Use AUTO.md for the features
+and benchmark. START-HERE.md describes the alternate manual setup.
+
+All five inference weights are included. See WEIGHTS.sha256.
+Bundled llama.cpp b13494 Windows x64 CPU runtime and license in runtime/.
+Python 3.12.10 and VC++ redistributable installers are from python.org and
+Microsoft. The launcher checks their signatures before installing.

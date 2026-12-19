@@ -1,0 +1,4 @@
+test 51 references 25 matches {'N': 180, 'item25': 219, 'mass25': 60, 'kcal20': 41, 'both': 33, 'massMAE': 78.91, 'kcalMAE': 116.48}
+matched baseline {'N': 25, 'item25': 12, 'mass25': 10, 'kcal20': 9, 'both': 9, 'massMAE': 50.41, 'kcalMAE': 69.12} after {'N': 25, 'item25': 9, 'mass25': 8, 'kcal20': 7, 'both': 5, 'massMAE': 64.81, 'kcalMAE': 79.96}
+testextra 51 references 0 matches {'N': 4, 'item25': 1, 'mass25': 0, 'kcal20': 0, 'both': 0, 'massMAE': 209.68, 'kcalMAE': 294.38}
+side 7 references 0 matches {'N': 23, 'item25': 11, 'mass25': 5, 'kcal20': 1, 'both': 1, 'massMAE': 93.55, 'kcalMAE': 116.77}

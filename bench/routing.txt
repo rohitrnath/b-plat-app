@@ -1,0 +1,5 @@
+base {'N': 180, 'outputs': 169, 'TP': 743, 'predicted': 1162, 'actual': 1171, 'P': 0.6394, 'R': 0.6345, 'F1': 0.6369, 'item25': 242, 'both': 43, 'mass25': 67, 'kcal20': 53, 'fat25': 50, 'carb25': 63, 'protein25': 51, 'massMAE': 69.25, 'kcalMAE': 99.65}
+mean median p95 sum 0.47041460181669914 0.46007596799972816 0.5652210734991967 84.67462832700585
+final {'N': 180, 'outputs': 177, 'TP': 749, 'predicted': 1181, 'actual': 1171, 'P': 0.6342, 'R': 0.6396, 'F1': 0.6369, 'item25': 244, 'both': 44, 'mass25': 71, 'kcal20': 53, 'fat25': 51, 'carb25': 63, 'protein25': 52, 'massMAE': 66.85, 'kcalMAE': 95.98}
+mean median p95 sum 0.9970649383444046 0.46678431299915246 4.4937774143994815 179.47168890199282
+routed failures changed 22 0 13

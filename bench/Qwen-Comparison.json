@@ -1,0 +1,128 @@
+{
+  "qwen35_2b": {
+    "pipeline": {
+      "score": {
+        "N": 180,
+        "outputs": 176,
+        "TP": 745,
+        "predicted": 1169,
+        "actual": 1171,
+        "P": 0.6373,
+        "R": 0.6362,
+        "F1": 0.6368,
+        "item25": 243,
+        "both": 43,
+        "mass25": 67,
+        "kcal20": 52,
+        "fat25": 53,
+        "carb25": 61,
+        "protein25": 50,
+        "massMAE": 69.04,
+        "kcalMAE": 96.68
+      },
+      "routed_score": {
+        "N": 22,
+        "outputs": 18,
+        "TP": 12,
+        "predicted": 20,
+        "actual": 52,
+        "P": 0.6,
+        "R": 0.2308,
+        "F1": 0.3333,
+        "item25": 5,
+        "both": 2,
+        "mass25": 3,
+        "kcal20": 2,
+        "fat25": 5,
+        "carb25": 2,
+        "protein25": 3,
+        "massMAE": 62.63,
+        "kcalMAE": 80.3
+      },
+      "no_qwen_routed_score": {
+        "N": 22,
+        "outputs": 11,
+        "TP": 10,
+        "predicted": 13,
+        "actual": 52,
+        "P": 0.7692,
+        "R": 0.1923,
+        "F1": 0.3077,
+        "item25": 4,
+        "both": 2,
+        "mass25": 3,
+        "kcal20": 3,
+        "fat25": 2,
+        "carb25": 4,
+        "protein25": 4,
+        "massMAE": 64.29,
+        "kcalMAE": 104.55
+      },
+      "all_photos": {
+        "n": 180,
+        "mean_s": 2.35,
+        "median_s": 0.99,
+        "p95_s": 11.65,
+        "max_s": 17.47,
+        "total_s": 422.5
+      },
+      "routed_photos": {
+        "n": 22,
+        "mean_s": 11.9,
+        "median_s": 11.63,
+        "p95_s": 15.67,
+        "max_s": 17.47,
+        "total_s": 261.8
+      },
+      "qwen_call": {
+        "n": 22,
+        "mean_s": 10.79,
+        "median_s": 10.6,
+        "p95_s": 14.89,
+        "max_s": 16.48,
+        "total_s": 237.4
+      },
+      "routed": 22,
+      "errors": 0,
+      "changed": 13,
+      "dish_source": {
+        "Qwen dish suggestion": 11,
+        "ingredient rules": 169
+      }
+    },
+    "direct": {
+      "photos": 7,
+      "score": {
+        "N": 7,
+        "outputs": 6,
+        "TP": 5,
+        "predicted": 8,
+        "actual": 12,
+        "P": 0.625,
+        "R": 0.4167,
+        "F1": 0.5,
+        "item25": 0,
+        "both": 1,
+        "mass25": 1,
+        "kcal20": 2,
+        "fat25": 1,
+        "carb25": 1,
+        "protein25": 1,
+        "massMAE": 50.43,
+        "kcalMAE": 84.63
+      },
+      "seconds": {
+        "n": 7,
+        "mean_s": 10.04,
+        "median_s": 10.36,
+        "p95_s": 13.69,
+        "max_s": 14.98,
+        "total_s": 70.3
+      },
+      "errors": 0,
+      "empty": 0,
+      "listed": 9,
+      "unmapped_names": 1
+    }
+  }
+}

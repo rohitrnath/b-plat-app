@@ -1,0 +1,132 @@
+[
+  {
+    "meal_id": "dish_1562862493",
+    "split": "dev",
+    "angle": 1,
+    "cuisine": "global",
+    "image": "1562862493-1.jpg",
+    "weighed": true,
+    "source": "Nutrition5k cafe1 dish_1562862493 camera_A RGB frame 5",
+    "items": [
+      {
+        "pos": "mc",
+        "code": "US32129990",
+        "accepted": [
+          "scrambled eggs",
+          "scrambled egg"
+        ],
+        "grams": 134.0
+      }
+    ]
+  },
+  {
+    "meal_id": "dish_1562862493",
+    "split": "dev",
+    "angle": 2,
+    "cuisine": "global",
+    "image": "1562862493-2.jpg",
+    "weighed": true,
+    "source": "Nutrition5k cafe1 dish_1562862493 camera_A RGB frame 21",
+    "items": [
+      {
+        "pos": "mc",
+        "code": "US32129990",
+        "accepted": [
+          "scrambled eggs",
+          "scrambled egg"
+        ],
+        "grams": 134.0
+      }
+    ]
+  },
+  {
+    "meal_id": "dish_1551391034",
+    "split": "dev",
+    "angle": 1,
+    "cuisine": "global",
+    "image": "1551391034-1.jpg",
+    "weighed": true,
+    "source": "Nutrition5k cafe1 dish_1551391034 camera_A RGB frame 5",
+    "items": [
+      {
+        "pos": "mc",
+        "code": "US56202960",
+        "accepted": [
+          "oatmeal",
+          "oatmeal porridge",
+          "cooked oatmeal"
+        ],
+        "grams": 72.0
+      }
+    ]
+  },
+  {
+    "meal_id": "dish_1551391034",
+    "split": "dev",
+    "angle": 2,
+    "cuisine": "global",
+    "image": "1551391034-2.jpg",
+    "weighed": true,
+    "source": "Nutrition5k cafe1 dish_1551391034 camera_A RGB frame 21",
+    "items": [
+      {
+        "pos": "mc",
+        "code": "US56202960",
+        "accepted": [
+          "oatmeal",
+          "oatmeal porridge",
+          "cooked oatmeal"
+        ],
+        "grams": 72.0
+      }
+    ]
+  },
+  {
+    "meal_id": "dish_1558459276",
+    "split": "dev",
+    "angle": 1,
+    "cuisine": "global",
+    "image": "1558459276-1.jpg",
+    "weighed": true,
+    "source": "Nutrition5k cafe1 dish_1558459276 camera_A RGB frame 5",
+    "items": [
+      {
+        "pos": "tc",
+        "code": "US56205001",
+        "accepted": [
+          "white rice",
+          "rice",
+          "steamed white rice",
+          "cooked white rice",
+          "boiled rice",
+          "steamed rice"
+        ],
+        "grams": 79.0
+      }
+    ]
+  },
+  {
+    "meal_id": "dish_1558459276",
+    "split": "dev",
+    "angle": 2,
+    "cuisine": "global",
+    "image": "1558459276-2.jpg",
+    "weighed": true,
+    "source": "Nutrition5k cafe1 dish_1558459276 camera_A RGB frame 21",
+    "items": [
+      {
+        "pos": "tc",
+        "code": "US56205001",
+        "accepted": [
+          "white rice",
+          "rice",
+          "steamed white rice",
+          "cooked white rice",
+          "boiled rice",
+          "steamed rice"
+        ],
+        "grams": 79.0
+      }
+    ]
+  }
+]

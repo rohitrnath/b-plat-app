@@ -1,0 +1,56 @@
+{
+  "V2": {
+    "N": 180,
+    "item25": 222,
+    "mass25": 62,
+    "kcal20": 43,
+    "both": 37,
+    "massMAE": 76.91,
+    "kcalMAE": 114.98
+  },
+  "Mass control": {
+    "N": 180,
+    "item25": 238,
+    "mass25": 70,
+    "kcal20": 50,
+    "both": 41,
+    "massMAE": 68.98,
+    "kcalMAE": 102.95
+  },
+  "Geometry alone": {
+    "N": 180,
+    "item25": 178,
+    "mass25": 48,
+    "kcal20": 27,
+    "both": 21,
+    "massMAE": 93.98,
+    "kcalMAE": 149.85
+  },
+  "Combined": {
+    "N": 180,
+    "item25": 202,
+    "mass25": 59,
+    "kcal20": 42,
+    "both": 32,
+    "massMAE": 70.09,
+    "kcalMAE": 100.43
+  },
+  "Area only": {
+    "N": 180,
+    "item25": 171,
+    "mass25": 48,
+    "kcal20": 32,
+    "both": 27,
+    "massMAE": 91.9,
+    "kcalMAE": 144.68
+  },
+  "No rim": {
+    "N": 180,
+    "item25": 237,
+    "mass25": 71,
+    "kcal20": 51,
+    "both": 43,
+    "massMAE": 69.75,
+    "kcalMAE": 103.63
+  }
+}

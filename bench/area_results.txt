@@ -1,0 +1,17 @@
+T N types 19 excluded 0
+median_g 146 127 20.8
+area_g 146 130 17.04
+scaled_g 146 106 25.35
+S N types 19 excluded 1
+median_g 145 126 20.93
+area_g 145 118 20.72
+scaled_g 145 102 29.35
+Training 42 21
+baseline {'N': 180, 'item25': 222, 'mass25': 62, 'kcal20': 43, 'both': 37, 'massMAE': 76.91, 'kcalMAE': 114.98}
+eligible only {'N': 30, 'item25': 14, 'mass25': 12, 'kcal20': 11, 'both': 11, 'massMAE': 42.76, 'kcalMAE': 98.94}
+median {'N': 180, 'item25': 219, 'mass25': 61, 'kcal20': 39, 'both': 32, 'massMAE': 77.33, 'kcalMAE': 115.39}
+eligible only {'N': 30, 'item25': 11, 'mass25': 11, 'kcal20': 7, 'both': 6, 'massMAE': 45.28, 'kcalMAE': 101.39}
+area {'N': 180, 'item25': 217, 'mass25': 58, 'kcal20': 40, 'both': 32, 'massMAE': 83.67, 'kcalMAE': 123.43}
+eligible only {'N': 30, 'item25': 9, 'mass25': 8, 'kcal20': 8, 'both': 6, 'massMAE': 83.32, 'kcalMAE': 149.65}
+blend {'N': 180, 'item25': 220, 'mass25': 60, 'kcal20': 38, 'both': 32, 'massMAE': 79.49, 'kcalMAE': 116.6}
+eligible only {'N': 30, 'item25': 12, 'mass25': 10, 'kcal20': 6, 'both': 6, 'massMAE': 58.27, 'kcalMAE': 108.68}

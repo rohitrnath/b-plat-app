@@ -1,0 +1,410 @@
+[
+  {
+    "id": "dish_1562698100",
+    "key": "ingr_0000000021",
+    "shape": "rounded rectangle",
+    "area": 15508.38078055774,
+    "fraction": 0.17738795809352467,
+    "grams": 83.0
+  },
+  {
+    "id": "dish_1566847431",
+    "key": "ingr_0000000377",
+    "shape": "rounded rectangle",
+    "area": 29719.989641391967,
+    "fraction": 0.0853297740207834,
+    "grams": 90.0
+  },
+  {
+    "id": "dish_1563295292",
+    "key": "ingr_0000000004",
+    "shape": "rounded rectangle",
+    "area": 23572.5591784835,
+    "fraction": 0.19955406472343082,
+    "grams": 22.0
+  },
+  {
+    "id": "dish_1561148303",
+    "key": "ingr_0000000011",
+    "shape": "rounded rectangle",
+    "area": 18582.881391359406,
+    "fraction": 0.8285582669197489,
+    "grams": 45.0
+  },
+  {
+    "id": "dish_1559934645",
+    "key": "ingr_0000000006",
+    "shape": "rounded rectangle",
+    "area": 24542.278053985985,
+    "fraction": 0.4270589705220029,
+    "grams": 56.0
+  },
+  {
+    "id": "dish_1560798656",
+    "key": "ingr_0000000011",
+    "shape": "round",
+    "area": 3624.9637951609793,
+    "fraction": 0.9205609182785807,
+    "grams": 108.0
+  },
+  {
+    "id": "dish_1558372695",
+    "key": "ingr_0000000039",
+    "shape": "round",
+    "area": 7425.713173244739,
+    "fraction": 0.2772797645105244,
+    "grams": 43.0
+  },
+  {
+    "id": "dish_1558639167",
+    "key": "ingr_0000000054",
+    "shape": "rounded rectangle",
+    "area": 15705.075295206307,
+    "fraction": 0.12072530467769996,
+    "grams": 154.0
+  },
+  {
+    "id": "dish_1558722748",
+    "key": "ingr_0000000205",
+    "shape": "rounded rectangle",
+    "area": 15774.880226114235,
+    "fraction": 0.9078991278989813,
+    "grams": 49.0
+  },
+  {
+    "id": "dish_1561392512",
+    "key": "ingr_0000000013",
+    "shape": "rounded rectangle",
+    "area": 29496.79945435827,
+    "fraction": 0.15744081005079452,
+    "grams": 75.0
+  },
+  {
+    "id": "dish_1558723719",
+    "key": "ingr_0000000077",
+    "shape": "rounded rectangle",
+    "area": 15348.887550913138,
+    "fraction": 0.1211162694256239,
+    "grams": 40.0
+  },
+  {
+    "id": "dish_1558640614",
+    "key": "ingr_0000000054",
+    "shape": "rounded rectangle",
+    "area": 29187.42630676923,
+    "fraction": 0.14698109915244742,
+    "grams": 116.0
+  },
+  {
+    "id": "dish_1559243704",
+    "key": "ingr_0000000213",
+    "shape": "rounded rectangle",
+    "area": 28638.73059947789,
+    "fraction": 0.1469688045487859,
+    "grams": 203.0
+  },
+  {
+    "id": "dish_1562862493",
+    "key": "ingr_0000000008",
+    "shape": "round",
+    "area": 6125.368804179524,
+    "fraction": 0.6644497874516415,
+    "grams": 134.0
+  },
+  {
+    "id": "dish_1567612954",
+    "key": "ingr_0000000437",
+    "shape": "rounded rectangle",
+    "area": 28161.38031414321,
+    "fraction": 0.18884017546999263,
+    "grams": 155.0
+  },
+  {
+    "id": "dish_1560441464",
+    "key": "ingr_0000000013",
+    "shape": "rounded rectangle",
+    "area": 20549.113829807426,
+    "fraction": 0.8631515766033508,
+    "grams": 50.0
+  },
+  {
+    "id": "dish_1558458737",
+    "key": "ingr_0000000026",
+    "shape": "round",
+    "area": 7744.712311176869,
+    "fraction": 0.33119370958405925,
+    "grams": 32.0
+  },
+  {
+    "id": "dish_1562775356",
+    "key": "ingr_0000000008",
+    "shape": "round",
+    "area": 3624.9637951609793,
+    "fraction": 0.8430429026848495,
+    "grams": 120.0
+  },
+  {
+    "id": "dish_1557861697",
+    "key": "ingr_0000000335",
+    "shape": "round",
+    "area": 7218.889344629747,
+    "fraction": 0.26887792669158206,
+    "grams": 53.0
+  },
+  {
+    "id": "dish_1558468494",
+    "key": "ingr_0000000021",
+    "shape": "rounded rectangle",
+    "area": 28975.83932663319,
+    "fraction": 0.1786315813548314,
+    "grams": 77.0
+  },
+  {
+    "id": "dish_1565107092",
+    "key": "ingr_0000000128",
+    "shape": "round",
+    "area": 7094.9012571257545,
+    "fraction": 0.8497651738203942,
+    "grams": 444.0
+  },
+  {
+    "id": "dish_1558459994",
+    "key": "ingr_0000000440",
+    "shape": "round",
+    "area": 7403.945231147937,
+    "fraction": 0.17085485649977847,
+    "grams": 37.0
+  },
+  {
+    "id": "dish_1558468285",
+    "key": "ingr_0000000029",
+    "shape": "round",
+    "area": 6965.509258877582,
+    "fraction": 0.8895257718742046,
+    "grams": 44.0
+  },
+  {
+    "id": "dish_1558638137",
+    "key": "ingr_0000000054",
+    "shape": "rounded rectangle",
+    "area": 15447.121126882335,
+    "fraction": 0.9127267070796625,
+    "grams": 117.0
+  },
+  {
+    "id": "dish_1563465805",
+    "key": "ingr_0000000433",
+    "shape": "rounded rectangle",
+    "area": 23156.779424821987,
+    "fraction": 0.1418591048321156,
+    "grams": 23.0
+  },
+  {
+    "id": "dish_1559245589",
+    "key": "ingr_0000000045",
+    "shape": "rounded rectangle",
+    "area": 16123.06493202002,
+    "fraction": 0.2407110568842545,
+    "grams": 52.0
+  },
+  {
+    "id": "dish_1559149688",
+    "key": "ingr_0000000179",
+    "shape": "rounded rectangle",
+    "area": 27622.323052297263,
+    "fraction": 0.2687319233051491,
+    "grams": 181.0
+  },
+  {
+    "id": "dish_1558372433",
+    "key": "ingr_0000000453",
+    "shape": "round",
+    "area": 7294.547731875587,
+    "fraction": 0.2792496635670438,
+    "grams": 143.0
+  },
+  {
+    "id": "dish_1558115825",
+    "key": "ingr_0000000440",
+    "shape": "round",
+    "area": 7293.100903863137,
+    "fraction": 0.36280863721471623,
+    "grams": 62.0
+  },
+  {
+    "id": "dish_1566849208",
+    "key": "ingr_0000000029",
+    "shape": "round",
+    "area": 6891.890135264684,
+    "fraction": 0.9072982704707396,
+    "grams": 70.0
+  },
+  {
+    "id": "dish_1565728388",
+    "key": "ingr_0000000011",
+    "shape": "rounded rectangle",
+    "area": 27085.59179952155,
+    "fraction": 0.06520071678962522,
+    "grams": 47.0
+  },
+  {
+    "id": "dish_1558719066",
+    "key": "ingr_0000000054",
+    "shape": "rounded rectangle",
+    "area": 29187.42630676923,
+    "fraction": 0.14036866275701096,
+    "grams": 142.0
+  },
+  {
+    "id": "dish_1560787754",
+    "key": "ingr_0000000013",
+    "shape": "rounded rectangle",
+    "area": 16926.48282541317,
+    "fraction": 0.3739701901032996,
+    "grams": 68.0
+  },
+  {
+    "id": "dish_1565711296",
+    "key": "ingr_0000000037",
+    "shape": "rounded rectangle",
+    "area": 20434.16659806869,
+    "fraction": 0.23054524770514764,
+    "grams": 110.0
+  },
+  {
+    "id": "dish_1562611580",
+    "key": "ingr_0000000392",
+    "shape": "rounded rectangle",
+    "area": 29168.201173033864,
+    "fraction": 0.0772073665647227,
+    "grams": 50.0
+  },
+  {
+    "id": "dish_1563827060",
+    "key": "ingr_0000000011",
+    "shape": "rounded rectangle",
+    "area": 30948.778324920957,
+    "fraction": 0.12562692973471126,
+    "grams": 55.0
+  },
+  {
+    "id": "dish_1559245979",
+    "key": "ingr_0000000213",
+    "shape": "rounded rectangle",
+    "area": 15171.534784932965,
+    "fraction": 0.12727782833927254,
+    "grams": 203.0
+  },
+  {
+    "id": "dish_1558632799",
+    "key": "ingr_0000000205",
+    "shape": "rounded rectangle",
+    "area": 28814.198904854,
+    "fraction": 0.6841071676186473,
+    "grams": 19.0
+  },
+  {
+    "id": "dish_1558639907",
+    "key": "ingr_0000000471",
+    "shape": "rounded rectangle",
+    "area": 29166.082555488032,
+    "fraction": 0.17393491190833374,
+    "grams": 58.0
+  },
+  {
+    "id": "dish_1566934366",
+    "key": "ingr_0000000011",
+    "shape": "rounded rectangle",
+    "area": 28129.812347855674,
+    "fraction": 0.06573097527758477,
+    "grams": 33.0
+  },
+  {
+    "id": "dish_1563222745",
+    "key": "ingr_0000000392",
+    "shape": "rounded rectangle",
+    "area": 31020.44439590257,
+    "fraction": 0.08910252750489582,
+    "grams": 48.0
+  },
+  {
+    "id": "dish_1565119418",
+    "key": "ingr_0000000011",
+    "shape": "rounded rectangle",
+    "area": 27588.076344941604,
+    "fraction": 0.146838799101075,
+    "grams": 122.0
+  },
+  {
+    "id": "dish_1559841870",
+    "key": "ingr_0000000213",
+    "shape": "rounded rectangle",
+    "area": 15913.745572138801,
+    "fraction": 0.11870241304518475,
+    "grams": 201.0
+  },
+  {
+    "id": "dish_1562170163",
+    "key": "ingr_0000000038",
+    "shape": "rounded rectangle",
+    "area": 27240.238071066215,
+    "fraction": 0.14085779977362053,
+    "grams": 107.0
+  },
+  {
+    "id": "dish_1564503219",
+    "key": "ingr_0000000128",
+    "shape": "round",
+    "area": 4691.547694833938,
+    "fraction": 0.9001293975227246,
+    "grams": 242.0
+  },
+  {
+    "id": "dish_1558459020",
+    "key": "ingr_0000000471",
+    "shape": "round",
+    "area": 7688.028114530709,
+    "fraction": 0.24037373074991744,
+    "grams": 61.0
+  },
+  {
+    "id": "dish_1564073860",
+    "key": "ingr_0000000004",
+    "shape": "round",
+    "area": 7089.4906945360335,
+    "fraction": 0.4848021032948026,
+    "grams": 91.0
+  },
+  {
+    "id": "dish_1560889008",
+    "key": "ingr_0000000045",
+    "shape": "rounded rectangle",
+    "area": 30661.87234416483,
+    "fraction": 0.2120222772774405,
+    "grams": 84.0
+  },
+  {
+    "id": "dish_1559838214",
+    "key": "ingr_0000000004",
+    "shape": "rounded rectangle",
+    "area": 15723.14275558516,
+    "fraction": 0.08484308898907235,
+    "grams": 8.0
+  },
+  {
+    "id": "dish_1568318286",
+    "key": "ingr_0000000029",
+    "shape": "rounded rectangle",
+    "area": 8373.49972452515,
+    "fraction": 0.9018929060069042,
+    "grams": 115.0
+  },
+  {
+    "id": "dish_1558637393",
+    "key": "ingr_0000000077",
+    "shape": "rounded rectangle",
+    "area": 15711.41808948207,
+    "fraction": 0.4189946421454443,
+    "grams": 128.0
+  }
+]

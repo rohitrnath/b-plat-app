@@ -1,0 +1,34 @@
+food_code,dish,serving_unit,serving_g,note,aliases,description,measure,fdc_id,version,unspecified_g,kcal,protein_g,carb_g,fat_g,fibre_g,iron_mg,calcium_mg,sodium_mg,vit_c_mg
+US58112510,Steamed dumpling,piece,25,,steamed dumplings,"Wonton, dumpling or pot sticker, steamed","1 item, any size",2708708,FNDDS 2021-2023,75,113,6.9,11.1,4.6,1.2,0.62,23.0,368,6.9
+US58136110,Lo mein,cup,200,,,"Lo mein, NFS",1 cup,2708798,FNDDS 2021-2023,200,121,4.77,20.2,2.35,1.3,1.07,21.0,430,1.7
+US58136160,Chicken lo mein,cup,200,,lo mein with chicken,"Lo mein, with chicken",1 cup,2708803,FNDDS 2021-2023,200,130,9.15,16.2,3.15,1.0,1.0,20.0,413,1.4
+US27360080,Chow mein with meat,cup,220,,,"Chow mein or chop suey, NS as to type of meat, with noodles",1 cup,2706722,FNDDS 2021-2023,220,131,9.91,11.2,5.43,1.5,1.25,19.0,408,4.2
+US58150310,Fried rice,cup,198,,,"Rice, fried, NFS",1 cup,2708952,FNDDS 2021-2023,198,174,3.84,32.5,3.19,1.1,0.46,11.0,361,3.8
+US58150320,Chicken fried rice,cup,198,,fried rice with chicken,"Rice, fried, with chicken",1 cup,2708953,FNDDS 2021-2023,198,173,7.28,27.6,3.66,0.9,0.5,12.0,359,3.2
+US58151100,Sushi,piece,30,,sushi pieces,"Sushi, NFS",1 piece,2708959,FNDDS 2021-2023,180,94.0,2.92,18.4,0.67,1.0,0.21,6.0,428,0.9
+US58137210,Pad Thai,cup,200,,pad thai noodles,"Pad Thai, NFS",1 cup,2708804,FNDDS 2021-2023,200,154,8.13,14.4,7.5,1.2,0.68,21.0,384,4.8
+US58110110,Meatless egg roll,roll,64,,vegetable egg roll,"Egg roll, meatless",1 egg roll,2708700,FNDDS 2021-2023,100,270,5.62,30.0,14.1,2.3,1.86,47.0,463,6.3
+US56205001,White rice,cup,163,,steamed white rice|cooked white rice,"Rice, white, cooked, NS as to fat","1 cup, cooked",2708403,FNDDS 2021-2023,122,129,2.67,28.0,0.28,0.4,1.19,10.0,244,0.0
+US58106210,Cheese pizza,slice,119,,cheese pizza slice|slice of cheese pizza,"Pizza, cheese, from restaurant or fast food, NS as to type of crust","1 piece, NFS",2708614,FNDDS 2021-2023,238,266,11.4,33.3,9.69,2.3,2.48,188,540,1.4
+US58130011,Lasagna with meat,cup,250,,meat lasagna|meat lasagne,Lasagna with meat,1 cup,2708750,FNDDS 2021-2023,250,139,7.45,16.2,4.97,1.6,0.73,82.0,390,4.4
+US58145110,Macaroni and cheese,cup,230,,mac and cheese|mac n cheese,Macaroni or noodles with cheese,1 cup,2708811,FNDDS 2021-2023,230,223,8.68,23.1,10.5,1.2,1.06,170,358,0.0
+US58146221,Pasta with tomato sauce,cup,250,,spaghetti with tomato sauce|tomato pasta,"Pasta with tomato-based sauce, restaurant",1 cup,2708830,FNDDS 2021-2023,250,160,3.41,18.4,7.97,1.7,0.97,16.0,387,0.9
+US58102000,Taco,taco,105,,tacos,"Taco, NFS",1 small/regular,2708514,FNDDS 2021-2023,105,246,15.3,15.6,13.6,2.2,1.65,54.0,367,0.0
+US58102300,Burrito,burrito,220,,burritos,"Burrito, NFS",1 small/regular,2708534,FNDDS 2021-2023,220,219,11.1,23.9,8.54,2.5,2.38,104,486,0.2
+US58102800,Enchilada,enchilada,150,,enchiladas,"Enchilada, NFS","1 enchilada, any size",2708565,FNDDS 2021-2023,150,178,10.0,14.6,9.02,2.3,0.86,116,459,0.2
+US58104105,Nachos,cup,135,,,"Nachos, NFS",1 cup,2708576,FNDDS 2021-2023,125,265,7.6,23.8,15.8,1.7,1.11,74.0,488,0.0
+US58104700,Quesadilla triangle,triangle,35,,quesadilla wedge,"Quesadilla, NFS",1 triangular piece,2708590,FNDDS 2021-2023,70,316,13.4,28.6,16.2,2.0,2.05,348,676,0.0
+US32129990,Scrambled eggs,egg,55,,,"Egg omelet or scrambled egg, NS as to fat",1 egg,2707198,FNDDS 2021-2023,110,185,11.6,0.91,15.0,0.0,1.56,46.0,248,0.0
+US24123301,Grilled chicken breast,piece,120,,grilled skinless chicken breast,"Chicken breast, grilled without sauce, skin not eaten",1 medium breast,2705968,FNDDS 2021-2023,120,176,29.6,0.0,5.45,0.0,0.44,7.0,353,0.0
+US56202960,Oatmeal,cup,240,,cooked oatmeal,"Oatmeal, NFS","1 cup, cooked",2708380,FNDDS 2021-2023,240,76.0,2.18,11.2,2.63,1.7,0.67,12.0,81.0,0.0
+US27510521,Hamburger,burger,145,,hamburgers,"Hamburger, NFS",1 hamburger,2706920,FNDDS 2021-2023,145,288,17.5,20.7,14.4,0.7,2.83,66.0,355,0.5
+US55101000,Plain pancakes,pancake,50,,plain pancake,"Pancakes, plain",1 medium pancake,2708304,FNDDS 2021-2023,100,282,7.41,35.3,12.1,2.1,1.45,206,508,0.0
+US20000000,Meat (unspecified),estimate,60,,meat,"Meat, NFS",Quantity not specified,2705819,FNDDS 2021-2023,60,215,27.1,0.0,11.3,0.0,1.91,15.0,363,0.0
+US21000100,Beef (unspecified),estimate,60,,beef,"Beef, NFS",Quantity not specified,2705822,FNDDS 2021-2023,60,231,27.1,0.0,13.0,0.0,2.66,18.0,372,0.0
+US24100000,Chicken (unspecified),estimate,85,,chicken,"Chicken, NS as to part and cooking method, NS as to skin eaten",Quantity not specified,2705929,FNDDS 2021-2023,85,164,26.8,0.0,6.36,0.0,0.73,14.0,345,0.0
+US26100110,Fish (unspecified),estimate,90,,fish,"Fish, NFS",Quantity not specified,2706224,FNDDS 2021-2023,90,238,19.3,6.64,14.5,0.3,0.86,17.0,350,0.9
+US31102000,Cooked egg (unspecified),estimate,50,,egg|eggs,"Egg, whole, cooked, NS as to cooking method",Quantity not specified,2707153,FNDDS 2021-2023,50,176,11.8,0.92,13.9,0.0,1.6,46.0,195,0.0
+US41100990,Beans (unspecified),estimate,92,,beans,"Beans, NFS",Quantity not specified,2707347,FNDDS 2021-2023,92,189,8.34,23.8,7.08,8.3,1.96,39.0,217,0.5
+US56205000,Cooked rice (unspecified),estimate,118,,rice,"Rice, cooked, NFS",Quantity not specified,2708402,FNDDS 2021-2023,118,129,2.67,28.0,0.28,0.4,1.19,10.0,245,0.0
+US58400000,Soup (unspecified),estimate,245,,soup,"Soup, NFS",Quantity not specified,2709144,FNDDS 2021-2023,245,49.0,3.51,6.09,1.3,1.8,0.66,14.0,247,5.2
+US63100100,Fruit (unspecified),estimate,75,,fruit,"Fruit, NFS",Quantity not specified,2709213,FNDDS 2021-2023,75,68.0,0.68,16.2,0.21,1.8,0.12,13.0,1.0,19.8

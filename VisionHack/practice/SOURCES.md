@@ -1,0 +1,11 @@
+# Practice data and attribution
+
+Six development RGB frames from Nutrition5k by Thames et al., CVPR 2021. [Dataset and research credit](https://github.com/google-research-datasets/Nutrition5k) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Frames 5 and 21 were decoded from each camera_A.h264 side recording, resized proportionally to 640 × 360 and encoded as JPEG. No depth images, cropping, synthetic views or augmentation. The two frames are close in time and can look very similar.
+
+The file labels.json records the original dataset ID, angle, position, accepted names, food code and annotated mass from metadata/dish_metadata_cafe1.csv. Each plate has a single labelled component. The food centre was assigned to a grid cell manually before testing. The positions, aliases and source selections stayed fixed. Reference nutrients are computed from the selected recipe and mass, so nutrient errors measure a table-based proxy. Recipe composition was not measured independently. The images are public and separate from judge data.
+
+The USDA rows come from [FoodData Central, FNDDS 2021–2023](https://fdc.nal.usda.gov/download-datasets/), survey JSON dated 2024-10-31. Run extract_usda.py on the downloaded ZIP to regenerate the reviewed subset. The Indian rows are the supplied INDB CSV. Avoid redistributing that CSV outside the event without checking its terms.
+
+The rehearsal subdirectory includes these six development views and six additional views from three more plates using the same capture and attribution procedure. It is a separate, all-global workflow test. It is neither representative nor held out. The grilled chicken reference uses a skinless breast proxy and the cheese pizza reference uses the restaurant recipe with unspecified crust. The pizza is partially cropped. A first timing-only rehearsal used a Caesar salad plate before the source match was checked. The table lacked a verified match, so that plate is excluded from the scored rehearsal. Its original timing log remains available.
+
+For the separate fresh-input smoke test, the two numbered records are frame 5 of camera A from dish_1565119418 and dish_1566922978 in that order. Only their structured traces and timing are shipped. These did not contribute to accuracy scores.

@@ -1,0 +1,14 @@
+SimpleFood45 distinct food, volume and mass tuples 38
+                  size  median     min     max
+label                                         
+apple                4  0.7720  0.7720  0.7720
+avocado              4  0.9660  0.9660  0.9686
+bagel                4  0.3267  0.3245  0.3278
+biscuit              2  0.4005  0.4005  0.4005
+blueberry_muffin     4  0.4470  0.4297  0.4499
+broccoli             4  0.5518  0.5518  0.5518
+chicken_nugget       2  0.6661  0.6660  0.6661
+cinnamon_roll        4  0.3424  0.3424  0.3424
+corn                 3  0.7982  0.7982  0.7982
+croissant            4  0.2544  0.2379  0.2701
+strawberry           3  0.8884  0.8884  0.8885

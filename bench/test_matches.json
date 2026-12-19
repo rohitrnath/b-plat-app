@@ -1,0 +1,162 @@
+{
+  "dish_1558639482": {
+    "reference_ids": [
+      "dish_1558722748"
+    ],
+    "estimated_g": 14.591968536376953
+  },
+  "dish_1558641253": {
+    "reference_ids": [
+      "dish_1558722748"
+    ],
+    "estimated_g": 16.22372817993164
+  },
+  "dish_1559233627": {
+    "reference_ids": [
+      "dish_1563295292"
+    ],
+    "estimated_g": 15.540887306282988
+  },
+  "dish_1566838286": {
+    "reference_ids": [
+      "dish_1562170163"
+    ],
+    "estimated_g": 151.38036110837442
+  },
+  "dish_1562788506": {
+    "reference_ids": [
+      "dish_1558632799"
+    ],
+    "estimated_g": 15.586709022521973
+  },
+  "dish_1557937079": {
+    "reference_ids": [
+      "dish_1563295292",
+      "dish_1559838214"
+    ],
+    "estimated_g": 20.135187547020692
+  },
+  "dish_1559238993": {
+    "reference_ids": [
+      "dish_1561392512"
+    ],
+    "estimated_g": 101.21043285869497
+  },
+  "dish_1558635489": {
+    "reference_ids": [
+      "dish_1558632799"
+    ],
+    "estimated_g": 16.693866729736328
+  },
+  "dish_1565123783": {
+    "reference_ids": [
+      "dish_1565728388",
+      "dish_1563827060",
+      "dish_1566934366",
+      "dish_1565119418"
+    ],
+    "estimated_g": 51.07171835972944
+  },
+  "dish_1563295016": {
+    "reference_ids": [
+      "dish_1562170163"
+    ],
+    "estimated_g": 202.23939841985703
+  },
+  "dish_1563984140": {
+    "reference_ids": [
+      "dish_1565107092",
+      "dish_1564503219"
+    ],
+    "estimated_g": 364.83664411626364
+  },
+  "dish_1562172600": {
+    "reference_ids": [
+      "dish_1565107092"
+    ],
+    "estimated_g": 480.8617162556996
+  },
+  "dish_1558376364": {
+    "reference_ids": [
+      "dish_1558459994",
+      "dish_1558115825"
+    ],
+    "estimated_g": 68.07264444710736
+  },
+  "dish_1558718610": {
+    "reference_ids": [
+      "dish_1558632799"
+    ],
+    "estimated_g": 16.64933204650879
+  },
+  "dish_1565894910": {
+    "reference_ids": [
+      "dish_1560798656"
+    ],
+    "estimated_g": 99.98983765906036
+  },
+  "dish_1558720097": {
+    "reference_ids": [
+      "dish_1560889008"
+    ],
+    "estimated_g": 91.38519894778491
+  },
+  "dish_1558461607": {
+    "reference_ids": [
+      "dish_1558459994",
+      "dish_1558115825"
+    ],
+    "estimated_g": 89.37982652356669
+  },
+  "dish_1558110297": {
+    "reference_ids": [
+      "dish_1561392512"
+    ],
+    "estimated_g": 93.8406524316033
+  },
+  "dish_1563998244": {
+    "reference_ids": [
+      "dish_1563465805"
+    ],
+    "estimated_g": 18.23720475204914
+  },
+  "dish_1564675380": {
+    "reference_ids": [
+      "dish_1563295292"
+    ],
+    "estimated_g": 59.63773995773282
+  },
+  "dish_1558545738": {
+    "reference_ids": [
+      "dish_1558640614",
+      "dish_1558719066"
+    ],
+    "estimated_g": 132.11255542294208
+  },
+  "dish_1558717604": {
+    "reference_ids": [
+      "dish_1558640614",
+      "dish_1558719066"
+    ],
+    "estimated_g": 143.20015230290406
+  },
+  "dish_1558376734": {
+    "reference_ids": [
+      "dish_1558372695"
+    ],
+    "estimated_g": 48.21434620062174
+  },
+  "dish_1558719570": {
+    "reference_ids": [
+      "dish_1558640614",
+      "dish_1558719066"
+    ],
+    "estimated_g": 519.004638671875
+  },
+  "dish_1563305513": {
+    "reference_ids": [
+      "dish_1560798656"
+    ],
+    "estimated_g": 103.9680228535081
+  }
+}

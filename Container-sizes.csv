@@ -1,0 +1,245 @@
+id,family,model,capacity_ml,rim_or_diameter_mm,base_mm,height_or_depth_mm,length_mm,width_mm,shape,compartments,basis,notes,source
+V001,Measuring cup,ICMR-NIN C1,1500,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V002,Measuring cup,ICMR-NIN C2,1100,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V003,Measuring cup,ICMR-NIN C3,900,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V004,Measuring cup,ICMR-NIN C4,700,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V005,Measuring cup,ICMR-NIN C5,470,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V006,Katori,ICMR-NIN C6,360,93,,44,,,round,1,ICMR-NIN,check dimensions against nominal volume | Use capacity only. Do not fit dimensions.,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V007,Katori,ICMR-NIN C7,200,86,,41,,,round,1,ICMR-NIN,Use capacity only. Do not fit dimensions.,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V008,Katori,ICMR-NIN C8,155,77,,39,,,round,1,ICMR-NIN,Use capacity only. Do not fit dimensions.,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V009,Katori,ICMR-NIN C9,115,75,,34,,,round,1,ICMR-NIN,Use capacity only. Do not fit dimensions.,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V010,Measuring cup,ICMR-NIN C10,95,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V011,Measuring cup,ICMR-NIN C11,70,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V012,Measuring cup,ICMR-NIN C12,25,,,,,,round,1,ICMR-NIN,,https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=128
+V013,Kitchen measure,Quarter teaspoon,1.25,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V014,Kitchen measure,Half teaspoon,2.5,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V015,Kitchen measure,Teaspoon,5,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V016,Kitchen measure,Tablespoon,15,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V017,Kitchen measure,Quarter cup,60,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V018,Kitchen measure,Third cup,80,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V019,Kitchen measure,Half cup,120,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V020,Kitchen measure,Three quarter cup,180,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V021,Kitchen measure,One cup,240,,,,,,unspecified,1,NIST kitchen equivalent,,https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies
+V022,Paper cup,Manjushree single wall,75,51.0,36.0,48.5,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V023,Paper cup,Manjushree single wall,90,64.0,51.0,45.6,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V024,Paper cup,Manjushree single wall,110,65.0,52.0,50.6,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V025,Paper cup,Manjushree single wall,150,68.5,51.4,63.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V026,Paper cup,Manjushree single wall,170,72.0,50.0,72.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V027,Paper cup,Manjushree single wall,210,73.0,51.4,81.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V028,Paper cup,Manjushree single wall,250,77.0,52.0,93.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V029,Paper cup,Manjushree single wall,300,78.0,53.0,102.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V030,Paper cup,Manjushree single wall,350,81.5,53.0,118.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V031,Paper cup,Manjushree single wall,450,89.0,60.5,127.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/paper-cup
+V032,Dessert cup,Manjushree dessert cup,110,73.0,61.0,40.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V033,Dessert cup,Manjushree dessert cup,150,76.0,61.0,52.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V034,Dessert cup,Manjushree dessert cup,225,85.0,70.0,55.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V035,Dessert cup,Manjushree dessert cup,250,106.0,90.0,50.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V036,Dessert cup,Manjushree dessert cup,340,107.0,89.5,55.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V037,Dessert cup,Manjushree dessert cup,450,115.0,93.0,60.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V038,Dessert cup,Manjushree dessert cup,500,107.0,86.0,83.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V039,Dessert cup,Manjushree dessert cup,625,115.0,92.5,85.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/dessert-cup
+V040,Paper takeaway bowl,Manjushree paper takeaway bowl,250,107.0,90.0,50.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/takeaway-bowl
+V041,Paper takeaway bowl,Manjushree paper takeaway bowl,340,107.0,90.0,55.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/takeaway-bowl
+V042,Paper takeaway bowl,Manjushree paper takeaway bowl,450,115.0,93.0,60.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/takeaway-bowl
+V043,Paper takeaway bowl,Manjushree paper takeaway bowl,500,107.0,86.0,83.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/takeaway-bowl
+V044,Paper takeaway bowl,Manjushree paper takeaway bowl,625,115.0,92.5,85.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/takeaway-bowl
+V045,Paper takeaway bowl,Manjushree paper takeaway bowl,700,107.0,86.0,108.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/takeaway-bowl
+V046,Paper takeaway bowl,Manjushree paper takeaway bowl,1000,115.0,93.0,135.0,,,round,1,catalogue,,https://www.manjushreepacktek.com/packaging-solutions/takeaway-bowl
+V047,Paper cup,Ersheen single wall,130,59.0,42.0,61.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V048,Paper cup,Ersheen single wall,150,63.0,42.0,69.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V049,Paper cup,Ersheen single wall,150,67.0,52.0,61.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V050,Paper cup,Ersheen single wall,150,67.0,42.0,61.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V051,Paper cup,Ersheen single wall,170,69.0,52.0,70.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V052,Paper cup,Ersheen single wall,210,72.0,52.0,78.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V053,Paper cup,Ersheen single wall,250,76.0,52.0,95.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V054,Paper cup,Ersheen single wall,300,78.0,52.0,108.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V055,Paper cup,Ersheen single wall,330,80.7,52.0,114.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V056,Paper cup,Ersheen single wall,330,80.8,52.0,113.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V057,Paper cup,Ersheen single wall,400,90.0,60.0,110.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V058,Paper cup,Ersheen ripple wall,130,59.0,42.0,61.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V059,Paper cup,Ersheen ripple wall,150,63.0,42.0,69.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V060,Paper cup,Ersheen ripple wall,150,67.0,52.0,61.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V061,Paper cup,Ersheen ripple wall,200,72.0,52.0,78.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V062,Paper cup,Ersheen ripple wall,250,76.0,52.0,95.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V063,Paper cup,Ersheen ripple wall,250,80.0,57.0,93.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V064,Paper cup,Ersheen ripple wall,300,90.0,60.0,95.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V065,Paper cup,Ersheen double wall,250,80.0,57.0,93.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V066,Paper takeaway bowl,Ersheen bowl,250,107.7,91.0,50.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V067,Paper takeaway bowl,Ersheen bowl,350,107.7,92.0,65.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V068,Paper takeaway bowl,Ersheen bowl,500,107.7,93.0,78.0,,,round,1,catalogue,,https://ersheenpackagingindustry.com/specifications.html
+V069,Paper cup,Chai and beverage guide,50,48,36,50,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V070,Paper cup,Chai and beverage guide,65,52,38,55,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V071,Paper cup,Chai and beverage guide,80,56,40,58,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V072,Paper cup,Chai and beverage guide,110,62,44,68,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V073,Paper cup,Chai and beverage guide,150,70,49,78,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V074,Paper cup,Chai and beverage guide,170,73,51,82,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V075,Paper cup,Chai and beverage guide,200,76,53,88,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V076,Paper cup,Chai and beverage guide,250,80,56,95,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V077,Paper cup,Chai and beverage guide,300,85,60,105,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V078,Paper cup,Chai and beverage guide,350,90,60,110,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V079,Paper cup,Chai and beverage guide,400,90,62,125,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V080,Paper cup,Chai and beverage guide,450,90,62,135,,,round,1,market guide,illustrative,https://successmarketingkota.com/blog/paper-cup-sizes-ml-chart-guide.html
+V081,Paper takeaway bowl,Pepcom wide,1250,148,128,96,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V082,Paper takeaway bowl,Pepcom wide,1000,148,128,74,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V083,Paper takeaway bowl,Pepcom wide,750,148,128,63,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V084,Paper takeaway bowl,Pepcom wide,600,148,128,51,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V085,Paper takeaway bowl,Pepcom regular,750,116,93.5,103,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V086,Paper takeaway bowl,Pepcom regular,500,116,93.5,70,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V087,Paper takeaway bowl,Pepcom regular,350,116,100,46,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V088,Paper takeaway bowl,Pepcom regular,250,116,100,40,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V089,Paper takeaway bowl,Pepcom regular,200,116,100,34,,,round,1,catalogue,,https://www.pepcomindia.com/wp-content/uploads/2024/07/Pepcom-Brochure.pdf#page=7
+V090,Chai glass,Alok 4H/Cut Small,90,56.0,35.0,80.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V091,Chai glass,Alok 4H/Cut Medium,100,58.0,35.0,83.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V092,Chai glass,Alok 4H/Cut Big,120,60.0,35.0,91.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V093,Chai glass,Alok 6A/Silli,150,65.0,50.0,82.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V094,Chai glass,Alok 6A/Silli New,150,64.0,50.0,85.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V095,Chai glass,Alok 6H/Cut HNG,145,64.0,35.0,98.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V096,Chai glass,Alok 6H/Cut New,130,62.0,40.0,95.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V097,Chai glass,Alok 7A/Silli,150,65.0,50.0,86.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V098,Chai glass,Alok 9A/Silli Bombay,115,57.0,35.0,92.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V099,Chai glass,Alok 9A/Silli New,155,67.0,35.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V100,Chai glass,Alok 9A/Samada,155,66.0,34.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V101,Drinking glass,Alok 8 Smart,205,78.0,45.0,87.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V102,Drinking glass,Alok Excalibur,290,84.0,73.0,87.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V103,Drinking glass,Alok Velocity,300,82.0,70.0,90.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V104,Drinking glass,Alok Karat Safali,300,85.0,65.0,95.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V105,Drinking glass,Alok 9 CD,305,79.0,70.0,97.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V106,Drinking glass,Alok Doctor,315,86.0,65.0,100.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V107,Drinking glass,Alok 8A,210,66.0,50.0,107.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V108,Drinking glass,Alok 8 G,235,70.0,50.0,107.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V109,Drinking glass,Alok 10 C,270,73.0,49.0,110.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V110,Drinking glass,Alok 10 A,255,71.0,50.0,121.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V111,Drinking glass,Alok 10 A,280,69.0,44.0,130.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V112,Drinking glass,Alok 12 A,310,72.0,45.0,133.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V113,Drinking glass,Alok 14 A,370,80.0,56.0,138.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V114,Drinking glass,Alok 6 B,160,64.0,48.0,83.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V115,Drinking glass,Alok 8 Touch,200,73.0,55.0,90.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V116,Drinking glass,Alok Tejas,210,78.0,48.0,90.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V117,Drinking glass,Alok 8 Paries,220,80.0,50.0,90.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V118,Drinking glass,Alok 8 Texas,200,81.0,55.0,90.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V119,Drinking glass,Alok 6 Orchid,165,65.0,40.0,91.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V120,Drinking glass,Alok 8 B,215,68.0,55.0,97.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V121,Drinking glass,Alok 8 Flora,215,70.0,40.0,97.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V122,Drinking glass,Alok 8 Rocket,210,68.0,49.0,103.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V123,Drinking glass,Alok 8 Tample,225,67.0,47.0,110.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V124,Drinking glass,Alok 6 AHB Old,140,58.0,50.0,88.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V125,Drinking glass,Alok 6 Linex,160,60.0,48.0,91.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V126,Drinking glass,Alok 6 V,150,60.0,46.0,98.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V127,Drinking glass,Alok Whisky Medium,245,70.0,60.0,99.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V128,Drinking glass,Alok Tahalka,200,68.0,50.0,100.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V129,Drinking glass,Alok Whisky Big,260,70.0,65.0,100.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V130,Drinking glass,Alok 8 Stella,210,67.0,56.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V131,Drinking glass,Alok 6 FB,160,60.0,56.0,85.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V132,Drinking glass,Alok 7 Mineral,175,60.0,45.0,92.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V133,Drinking glass,Alok 8 Mineral,175,60.0,32.0,92.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V134,Drinking glass,Alok 8 Mineral,175,60.0,52.0,94.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V135,Drinking glass,Alok 9 O,220,70.0,55.0,97.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V136,Drinking glass,Alok 8 Imperial,230,70.0,60.0,100.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V137,Drinking glass,Alok 6 Moon Diamond,145,73.0,48.0,80.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V138,Drinking glass,Alok 6 Audi Diamond,140,74.0,48.0,80.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V139,Drinking glass,Alok 5 Costa Coffee,110,65.0,35.0,85.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V140,Drinking glass,Alok 5 Jasmine,130,62.0,40.0,85.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V141,Drinking glass,Alok Shark,250,81.0,55.0,89.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V142,Drinking glass,Alok 8 Ice Burg,220,70.0,45.0,97.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V143,Drinking glass,Alok 8 Steffee New,200,77.0,53.0,97.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V144,Drinking glass,Alok 7 Rosila,150,70.0,48.0,84.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V145,Drinking glass,Alok 8 Tota Diamond,195,65.0,60.0,93.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V146,Drinking glass,Alok 8 Bubbles,200,78.0,50.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V147,Drinking glass,Alok 8 Sparkar,190,77.0,50.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V148,Drinking glass,Alok 8 Moon,190,70.0,42.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V149,Drinking glass,Alok 8 Moon Diamond,190,70.0,42.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V150,Drinking glass,Alok 8 Audi - 1,195,77.0,50.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V151,Drinking glass,Alok 8 Audi - 2,195,77.0,50.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V152,Drinking glass,Alok 8 Audi - 3,190,77.0,50.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V153,Drinking glass,Alok 8 Audi - 4,190,77.0,50.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V154,Drinking glass,Alok 8 Audi - 6,185,77.0,50.0,105.0,,,round,1,catalogue,,https://alokglass.com/wp-content/uploads/2025/04/Press-Glass-Collection.pdf
+V155,Chai glass,Lookerio cutting,120,60,45,75,,,round,1,catalogue,,https://www.lookerio.in/product/lookerio-tea-glass-set-of-6-120ml-classic-cutting-chai/
+V156,Plastic cold cup,PET 7 oz,207.0,78,45,80,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V157,Plastic cold cup,PET 8 oz,236.6,78,48,89,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V158,Plastic cold cup,PET 9 oz,266.2,78,45,96,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V159,Plastic cold cup,PET 10 oz,295.7,78,49,102,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V160,Plastic cold cup,PET 9 oz,266.2,92,65,72,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V161,Plastic cold cup,PET 12 oz,354.9,92,60,106,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V162,Plastic cold cup,PET 14 oz,414.0,92,60,106,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V163,Plastic cold cup,PET 20 oz,591.5,92,60,142,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V164,Plastic cold cup,PET 12 oz,354.9,95,59,106,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V165,Plastic cold cup,PET 16 oz,473.2,95,64,122,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V166,Plastic cold cup,PET 20 oz,591.5,95,65,145,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V167,Plastic cold cup,PET 12 oz,354.9,98,56,107,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V168,Plastic cold cup,PET 14 oz,414.0,98,56,107,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V169,Plastic cold cup,PET 16 oz,473.2,98,62,120,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V170,Plastic cold cup,PET 20 oz,591.5,98,60,137,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V171,Plastic cold cup,PET 24 oz,709.8,98,63,152,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V172,Plastic cold cup,PET 32 oz,946.4,107,74,176,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V173,Sauce cup,PP 0.5 oz,14.8,45,,17,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V174,Sauce cup,PP 0.75 oz,22.2,45,,24,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V175,Sauce cup,PP 1 oz,29.6,45,,34,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V176,Sauce cup,PP 1.5 oz,44.4,62,,24,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V177,Sauce cup,PP 2 oz,59.1,62,,28,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V178,Sauce cup,PP 2.5 oz,73.9,62,,42,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V179,Sauce cup,PP 3.25 oz,96.1,75,,33,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V180,Sauce cup,PP 4 oz,118.3,75,,48,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V181,Sauce cup,PP 5.5 oz,162.7,75,,59,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://www.easyngreenrpet.com/wp-content/uploads/2024/05/Easy-Green-RPET-PET-Catalog-2024.pdf
+V182,Sauce cup,Kyson 1.5 oz,44.4,61.5,50,40,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://kysonpack.com/sauce-portion-cups/
+V183,Sauce cup,Kyson 2 oz,59.1,61.5,47.5,48,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://kysonpack.com/sauce-portion-cups/
+V184,Sauce cup,Kyson 3 oz,88.7,61.5,45.5,58,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://kysonpack.com/sauce-portion-cups/
+V185,Sauce cup,Kyson 4 oz,118.3,61.5,45,65,,,round,1,approx US fl oz,oz assumed to mean US fluid ounces,https://kysonpack.com/sauce-portion-cups/
+V186,Bagasse cup,Planet Plates,110,80,,45,,,round,1,catalogue,,https://planetplates.in/products/bowls/
+V187,Bagasse bowl,Planet Plates,180,95.5,,45,,,round,1,catalogue,,https://planetplates.in/products/bowls/
+V188,Bagasse bowl,Planet Plates,240,115,,51.6,,,round,1,catalogue,,https://planetplates.in/products/bowls/
+V189,Bagasse bowl,Planet Plates,360,150,,37,,,round,1,catalogue,,https://planetplates.in/products/bowls/
+V190,Bagasse bowl,Planet Plates,470,146,,56,,,round,1,catalogue,,https://planetplates.in/products/bowls/
+V191,Bagasse bowl,Planet Plates,340,135,,47,,,round,1,catalogue,,https://planetplates.in/products/bowls/
+V192,Disposable plate,Planet Plates,,155,,15.9,,,round,1,dimensions only,no volume,https://planetplates.in/products/plates/
+V193,Disposable plate,Planet Plates,,180,,17.4,,,round,1,dimensions only,no volume,https://planetplates.in/products/plates/
+V194,Disposable plate,Planet Plates,,220,,18,,,round,1,dimensions only,no volume,https://planetplates.in/products/plates/
+V195,Disposable plate,Planet Plates,,250,,22,,,round,1,dimensions only,no volume,https://planetplates.in/products/plates/
+V196,Disposable plate,Planet Plates,,285,,18,,,round,1,dimensions only,no volume,https://planetplates.in/products/plates/
+V197,Disposable plate,Planet Plates,,140,,25,,,round,1,dimensions only,no volume,https://planetplates.in/products/plates/
+V198,Disposable plate,Planet Plates,,208,,26.5,,,round,1,dimensions only,no volume,https://planetplates.in/products/plates/
+V199,Disposable plate,Planet Plates,,225,,22,,,round,3,dimensions only,entire vessel only | no volume,https://planetplates.in/products/plates/
+V200,Disposable plate,Planet Plates,,257,,23,,,round,3,dimensions only,entire vessel only | no volume,https://planetplates.in/products/plates/
+V201,Disposable plate,Planet Plates,,290,,30,,,round,4,dimensions only,entire vessel only | no volume,https://planetplates.in/products/plates/
+V202,Meal tray,Planet Plates,250,,,22.5,136,136,rectangular,1,catalogue,,https://planetplates.in/products/trays/
+V203,Meal tray,Planet Plates,410,,,22.4,210,135,rectangular,1,catalogue,,https://planetplates.in/products/trays/
+V204,Meal tray,Planet Plates,850,,,30,245,180,rectangular,1,catalogue,,https://planetplates.in/products/trays/
+V205,Meal tray,Planet Plates,850,,,34,243,197,rectangular,2,catalogue,entire vessel only,https://planetplates.in/products/trays/
+V206,Meal tray,Planet Plates,850,,,34,243,197,rectangular,3,catalogue,entire vessel only,https://planetplates.in/products/trays/
+V207,Meal tray,Planet Plates,1080,,,34,280,216,rectangular,4,catalogue,entire vessel only,https://planetplates.in/products/trays/
+V208,Meal tray,Planet Plates,750,,,34.6,280,216,rectangular,5,catalogue,entire vessel only,https://planetplates.in/products/trays/
+V209,Meal tray,Planet Plates,,,,14.6,300,245,rectangular,5,dimensions only,entire vessel only | no volume,https://planetplates.in/products/trays/
+V210,Meal tray,Planet Plates,,,,14.7,287,231,rectangular,8,dimensions only,entire vessel only | no volume,https://planetplates.in/products/trays/
+V211,Takeaway box,Planet Plates Burger box,400,,,43,153,150,rectangular,1,catalogue,,https://planetplates.in/products/clamshell-boxes/
+V212,Takeaway box,Planet Plates Clamshell,850,,,50,210,213,rectangular,3,catalogue,entire vessel only,https://planetplates.in/products/clamshell-boxes/
+V213,Takeaway box,Planet Plates Clamshell,900,,,51.7,228,230,rectangular,3,catalogue,entire vessel only,https://planetplates.in/products/clamshell-boxes/
+V214,Takeaway box,Planet Plates Oval bowl,500,,,40,240,145,oval,1,catalogue,,https://planetplates.in/products/clamshell-boxes/
+V215,Takeaway box,Planet Plates Rectangle bowl,750,,,40,240,145,rectangular,1,catalogue,,https://planetplates.in/products/clamshell-boxes/
+V216,Takeaway box,Planet Plates Biryani box,580,,,40,240,145,rectangular,1,catalogue,,https://planetplates.in/products/clamshell-boxes/
+V217,Takeaway box,Planet Plates Clamshell,1500,,,50,228,230,rectangular,1,catalogue,,https://planetplates.in/products/clamshell-boxes/
+V218,Takeaway box,Planet Plates Clamshell,650,,,50,250,160,rectangular,2,catalogue,entire vessel only,https://planetplates.in/products/clamshell-boxes/
+V219,Steel plate,Vinod,,210,,,,,round,1,dimensions only,no volume,https://www.vinodsteel.com/collections/tableware?page=4
+V220,Steel plate,Vinod,,280,,,,,round,1,dimensions only,no volume,https://www.vinodsteel.com/collections/tableware?page=4
+V221,Steel plate,Vinod,,285,,,,,round,1,dimensions only,no volume,https://www.vinodsteel.com/collections/tableware?page=4
+V222,Steel thali,Vinod Khumcha,,300,,,,,round,1,dimensions only,no volume,https://www.vinodsteel.com/collections/festive-season?page=1
+V223,Steel tumbler,Vinod Rampatra,280,,,,,,round,1,catalogue,,https://www.vinodsteel.com/collections/tableware?page=4
+V224,Steel tumbler,Shiv Shakti,300,65,65,100,,,round,1,catalogue,,https://shivshaktiarts.in/products/stainless-steel-plane-glass-300-ml-set-of-1-water-milk-tea-lassi-glass-tumbler
+V225,Steel bowl,Vinod two tone,200,,,,,,round,1,catalogue,,https://www.vinodsteel.com/collections/tableware?page=4
+V226,Tiffin,Milton snack box,350,,,,,,unspecified,1,catalogue,,https://www.milton.in/products/snack-box-tiffin-milton
+V227,Tiffin,Milton snack box,510,,,,,,unspecified,1,catalogue,,https://www.milton.in/products/snack-box-tiffin-milton
+V228,Bottle,Milton,500,,,,,,unspecified,1,catalogue,,https://www.milton.in/products/snack-box-tiffin-milton
+V229,Bottle,Milton,750,,,,,,unspecified,1,catalogue,,https://www.milton.in/products/snack-box-tiffin-milton
+V230,Kulhad,Clay tea cup listing,100,,,,,,round,1,market guide,illustrative,https://dir.indiamart.com/impcat/clay-tea-cup.html
+V231,Kulhad,Clay tea cup listing,150,,,,,,round,1,market guide,illustrative,https://dir.indiamart.com/impcat/clay-tea-cup.html
+V232,Mug,IKEA 365+,360,,,90,,,round,1,catalogue,,https://www.ikea.com/in/en/p/ikea-365-mug-clear-glass-40279726/
+V233,Mug,IKEA SKRANTARNA,300,,,80,,,round,1,catalogue,,https://www.ikea.com/in/en/p/skraentaerna-mug-stripe-50657331/
+V234,Drinking glass,IKEA IVRIG,450,,,110,,,round,1,catalogue,,https://www.ikea.com/in/en/p/ivrig-glass-grey-20627623/
+V235,Glass lunchbox,IKEA 365+,1000,,,60,210,150,rectangular,1,catalogue,,https://www.ikea.com/in/en/p/ikea-365-food-container-with-lid-rectangular-glass-70623830/
+V236,Dinner plate,IKEA OFTAST,,250,,,,,round,1,dimensions only,no volume,https://www.ikea.com/in/en/p/oftast-plate-white-10258914/
+V237,Bowl,IKEA OFTAST,,150,,,,,round,1,dimensions only,no volume,https://www.ikea.com/in/en/p/oftast-plate-white-10258914/
+V238,Kitchen measure,Australian serving cup,250,,,,,,unspecified,1,Australian equivalent,,https://www.eatforhealth.gov.au/food-essentials/how-much-do-we-need-each-day/serve-sizes
+V239,Paper cup,Cold drink PE,270,78,53,96,,,round,1,catalogue,,https://tiimg.tistatic.com/fm/30577124/Poly-Coated%20Paper%20Cold%20Drink%20Cup%20Specification.pdf#page=2
+V240,Paper cup,Cold drink PE,360,90,60,112,,,round,1,catalogue,,https://tiimg.tistatic.com/fm/30577124/Poly-Coated%20Paper%20Cold%20Drink%20Cup%20Specification.pdf#page=2
+V241,Paper cup,Cold drink PE,480,90,60,138,,,round,1,catalogue,,https://tiimg.tistatic.com/fm/30577124/Poly-Coated%20Paper%20Cold%20Drink%20Cup%20Specification.pdf#page=2
+V242,Paper cup,Cold drink PE,650,90,63,168,,,round,1,catalogue,,https://tiimg.tistatic.com/fm/30577124/Poly-Coated%20Paper%20Cold%20Drink%20Cup%20Specification.pdf#page=2
+V243,Paper cup,New Star 22 oz,649,90,60,165,,,round,1,catalogue,,https://newstarpaper.vn/en/product/22oz-649ml-plain-paper-cup/
+V244,Paper cup,BioCup 22 oz,650,90,61,169,,,round,1,catalogue,Nominal 650 ml. Published brim fill 658 ml.,https://media.nisbets.com/asset/au/media/spec%20sheet%20fz990.pdf#page=1

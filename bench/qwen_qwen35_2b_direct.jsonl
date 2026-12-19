@@ -1,0 +1,180 @@
+{"id": "dish_1558639482", "foods": [{"name": "corn", "grams": 10}], "error": null, "seconds": 4.319391499971971}
+{"id": "dish_1562963246", "foods": [{"name": "pizza", "grams": 100}], "error": null, "seconds": 10.197582599939778}
+{"id": "dish_1562776428", "foods": [{"name": "snails", "grams": 100}], "error": null, "seconds": 10.661381700076163}
+{"id": "dish_1565810969", "foods": [{"name": "spinach", "grams": 100}], "error": null, "seconds": 10.357066900003701}
+{"id": "dish_1558376874", "foods": [{"name": "Almonds", "grams": 100}], "error": null, "seconds": 9.163071800023317}
+{"id": "dish_1564427455", "foods": [{"name": "cherry tomato", "grams": 100}, {"name": "olive", "grams": 100}, {"name": "feta cheese", "grams": 100}], "error": null, "seconds": 14.982950799982063}
+{"id": "dish_1562703345", "foods": [{"name": "pizza slice", "grams": 100}], "error": null, "seconds": 10.617566899978556}
+{"id": "dish_1560975572", "foods": [{"name": "lettuce", "grams": 100}, {"name": "broccoli", "grams": 50}, {"name": "tomato", "grams": 20}, {"name": "egg", "grams": 50}, {"name": "rice", "grams": 30}, {"name": "pepper", "grams": 10}, {"name": "potato", "grams": 20}], "error": null, "seconds": 28.883096000063233}
+{"id": "dish_1562700593", "foods": [{"name": "roast beef", "grams": 150}, {"name": "cauliflower", "grams": 100}, {"name": "arugula", "grams": 100}], "error": null, "seconds": 14.11728529992979}
+{"id": "dish_1559841979", "foods": [{"name": "orange", "grams": 100}, {"name": "broccoli", "grams": 100}], "error": null, "seconds": 9.58833479997702}
+{"id": "dish_1561662842", "foods": [{"name": "Chicken", "grams": 150}, {"name": "Carrot", "grams": 30}, {"name": "Green", "grams": 20}], "error": null, "seconds": 11.425568499951623}
+{"id": "dish_1562168648", "foods": [{"name": "lettuce", "grams": 100}], "error": null, "seconds": 8.691025999956764}
+{"id": "dish_1558635618", "foods": [{"name": "rice", "grams": 100}, {"name": "apple", "grams": 100}, {"name": "corn", "grams": 50}, {"name": "cauliflower", "grams": 100}], "error": null, "seconds": 14.983985199942254}
+{"id": "dish_1558373074", "foods": [{"name": "Apple", "grams": 100}], "error": null, "seconds": 8.778686299920082}
+{"id": "dish_1562009894", "foods": [{"name": "lettuce", "grams": 150}, {"name": "chickpeas", "grams": 100}, {"name": "rice", "grams": 150}], "error": null, "seconds": 15.225249300012365}
+{"id": "dish_1563996464", "foods": [{"name": "arugula", "grams": 100}, {"name": "cauliflower", "grams": 100}], "error": null, "seconds": 15.252539500012062}
+{"id": "dish_1565020755", "foods": [{"name": "bacon", "grams": 10}], "error": null, "seconds": 8.811506900005043}
+{"id": "dish_1566851584", "foods": [{"name": "pizza slice", "grams": 150}, {"name": "lettuce", "grams": 100}], "error": null, "seconds": 9.272640199982561}
+{"id": "dish_1566502505", "foods": [{"name": "chicken", "grams": 100}, {"name": "rice", "grams": 100}, {"name": "corn", "grams": 50}, {"name": "spinach", "grams": 100}], "error": null, "seconds": 12.895374699961394}
+{"id": "dish_1560801020", "foods": [{"name": "quinoa", "grams": 100}, {"name": "spinach", "grams": 100}, {"name": "cucumber", "grams": 100}, {"name": "tomato", "grams": 100}, {"name": "couscous", "grams": 100}, {"name": "cauliflower", "grams": 100}, {"name": "shrimp", "grams": 100}], "error": null, "seconds": 23.86245679995045}
+{"id": "dish_1565034635", "foods": [{"name": "spinach", "grams": 100}, {"name": "carrots", "grams": 50}, {"name": "onions", "grams": 30}], "error": null, "seconds": 11.55036100000143}
+{"id": "dish_1559844272", "foods": [{"name": "Almonds", "grams": 100}], "error": null, "seconds": 7.7195157000096515}
+{"id": "dish_1558641253", "foods": [{"name": "corn", "grams": 100}], "error": null, "seconds": 9.298739699996077}
+{"id": "dish_1566414225", "foods": [{"name": "quinoa", "grams": 100}, {"name": "eggplant", "grams": 100}, {"name": "red onion", "grams": 50}, {"name": "red pepper", "grams": 50}, {"name": "yellow pepper", "grams": 50}], "error": null, "seconds": 20.76220839994494}
+{"id": "dish_1563208459", "foods": [], "error": "Expecting ',' delimiter: line 40 column 1 (char 545)", "seconds": 23.97954229998868}
+{"id": "dish_1568401167", "foods": [{"name": "Tuna", "grams": 100}, {"name": "Carrots", "grams": 50}, {"name": "Onions", "grams": 20}, {"name": "Celery", "grams": 20}], "error": null, "seconds": 14.512771000037901}
+{"id": "dish_1563565323", "foods": [{"name": "corn", "grams": 100}, {"name": "chicken", "grams": 100}], "error": null, "seconds": 10.200763800065033}
+{"id": "dish_1559233627", "foods": [{"name": "bacon", "grams": 10}], "error": null, "seconds": 4.039356800029054}
+{"id": "dish_1558461792", "foods": [{"name": "Almonds", "grams": 100}, {"name": "Cherry tomatoes", "grams": 100}, {"name": "Grapes", "grams": 100}, {"name": "Spinach", "grams": 100}], "error": null, "seconds": 16.65178219997324}
+{"id": "dish_1564773942", "foods": [{"name": "Chicken", "grams": 100}, {"name": "Pineapple", "grams": 50}, {"name": "Tomato", "grams": 30}, {"name": "Broccoli", "grams": 50}, {"name": "Fish", "grams": 50}], "error": null, "seconds": 18.062076300033368}
+{"id": "dish_1563220987", "foods": [{"name": "chicken", "grams": 100}, {"name": "green pepper", "grams": 10}, {"name": "corn", "grams": 5}], "error": null, "seconds": 12.454731100006029}
+{"id": "dish_1558630288", "foods": [{"name": "lettuce", "grams": 100}], "error": null, "seconds": 8.884182100067846}
+{"id": "dish_1563566965", "foods": [{"name": "Tofu", "grams": 100}, {"name": "Carrots", "grams": 50}, {"name": "Spinach", "grams": 100}, {"name": "Chickpeas", "grams": 50}, {"name": "Arugula", "grams": 100}], "error": null, "seconds": 18.184279500041157}
+{"id": "dish_1565898402", "foods": [{"name": "Rice", "grams": 100}, {"name": "Green beans", "grams": 100}, {"name": "Meat", "grams": 100}], "error": null, "seconds": 18.558384499978274}
+{"id": "dish_1564687013", "foods": [{"name": "Steak", "grams": 100}, {"name": "Vegetable", "grams": 100}], "error": null, "seconds": 12.722278999979608}
+{"id": "dish_1566838286", "foods": [{"name": "pineapple", "grams": 100}], "error": null, "seconds": 12.538021099986508}
+{"id": "dish_1557936645", "foods": [{"name": "Strawberry", "grams": 100}], "error": null, "seconds": 10.815318000037223}
+{"id": "dish_1560526530", "foods": [{"name": "Spinach", "grams": 100}, {"name": "Tomato", "grams": 50}, {"name": "Pineapple", "grams": 100}, {"name": "Potato", "grams": 100}, {"name": "Eggplant", "grams": 100}], "error": null, "seconds": 20.614856699947268}
+{"id": "dish_1561739265", "foods": [{"name": "potato", "grams": 100}, {"name": "broccoli", "grams": 50}, {"name": "sweet potato", "grams": 50}, {"name": "blackberry", "grams": 10}, {"name": "raspberry", "grams": 10}], "error": null, "seconds": 36.96906520007178}
+{"id": "dish_1559849466", "foods": [{"name": "Almond", "grams": 100}, {"name": "Pear", "grams": 100}], "error": null, "seconds": 16.546254099928774}
+{"id": "dish_1562788506", "foods": [{"name": "Corn", "grams": 100}], "error": null, "seconds": 8.567248999956064}
+{"id": "dish_1562690886", "foods": [{"name": "broccoli", "grams": 10}], "error": null, "seconds": 7.790413500042632}
+{"id": "dish_1561147967", "foods": [{"name": "pizza slice", "grams": 100}, {"name": "mixed green salad", "grams": 100}], "error": null, "seconds": 9.097546600038186}
+{"id": "dish_1567007719", "foods": [{"name": "melon", "grams": 100}], "error": null, "seconds": 7.810085200006142}
+{"id": "dish_1563984296", "foods": [{"name": "Rice", "grams": 150}, {"name": "Pineapple", "grams": 100}, {"name": "Mango", "grams": 100}, {"name": "Cauliflower", "grams": 100}, {"name": "Potatoes", "grams": 100}, {"name": "Eggplant", "grams": 100}, {"name": "Tomato Sauce", "grams": 100}], "error": null, "seconds": 21.7828972999705}
+{"id": "dish_1565896662", "foods": [{"name": "Rhubarb", "grams": 100}, {"name": "Green Beans", "grams": 100}], "error": null, "seconds": 9.842030599946156}
+{"id": "dish_1564689168", "foods": [{"name": "chickpeas", "grams": 100}, {"name": "feta cheese", "grams": 100}, {"name": "lettuce", "grams": 100}, {"name": "red onion", "grams": 50}, {"name": "cucumber", "grams": 50}, {"name": "tomato", "grams": 50}], "error": null, "seconds": 16.36341310001444}
+{"id": "dish_1561654346", "foods": [{"name": "Brussels sprouts", "grams": 100}, {"name": "Romaine lettuce", "grams": 100}, {"name": "Red cherry tomato", "grams": 50}], "error": null, "seconds": 10.995281799929217}
+{"id": "dish_1566316757", "foods": [{"name": "Potatoes", "grams": 150}, {"name": "Mashed Potatoes", "grams": 200}], "error": null, "seconds": 8.812895099981688}
+{"id": "dish_1566501575", "foods": [{"name": "rice", "grams": 150}, {"name": "carrots", "grams": 100}, {"name": "tomatoes", "grams": 50}, {"name": "fish", "grams": 120}], "error": null, "seconds": 12.775315099977888}
+{"id": "dish_1567107839", "foods": [{"name": "egg", "grams": 100}, {"name": "spinach", "grams": 50}, {"name": "garlic", "grams": 10}], "error": null, "seconds": 11.580533900065348}
+{"id": "dish_1568305257", "foods": [{"name": "scrambled eggs", "grams": 150}, {"name": "spinach", "grams": 100}, {"name": "bacon", "grams": 100}], "error": null, "seconds": 12.512840699986555}
+{"id": "dish_1565638599", "foods": [{"name": "Asparagus", "grams": 150}, {"name": "Chicken", "grams": 100}, {"name": "Rice", "grams": 100}], "error": null, "seconds": 11.85900010005571}
+{"id": "dish_1558030289", "foods": [{"name": "Mango", "grams": 100}], "error": null, "seconds": 7.331437099957839}
+{"id": "dish_1565035746", "foods": [{"name": "cauliflower", "grams": 100}, {"name": "red onion", "grams": 50}], "error": null, "seconds": 9.888679999974556}
+{"id": "dish_1562099053", "foods": [{"name": "bread", "grams": 100}], "error": null, "seconds": 3.7301560000050813}
+{"id": "dish_1557937079", "foods": [{"name": "bacon", "grams": 100}], "error": null, "seconds": 7.3775457999436185}
+{"id": "dish_1567785778", "foods": [{"name": "quinoa", "grams": 100}, {"name": "pineapple", "grams": 50}, {"name": "strawberries", "grams": 50}, {"name": "blueberries", "grams": 50}, {"name": "spinach", "grams": 50}, {"name": "carrots", "grams": 50}, {"name": "cucumber", "grams": 50}, {"name": "meat", "grams": 100}], "error": null, "seconds": 19.90111129998695}
+{"id": "dish_1557862783", "foods": [{"name": "Rice", "grams": 150}, {"name": "Pork", "grams": 100}], "error": null, "seconds": 12.514716800069436}
+{"id": "dish_1562790855", "foods": [{"name": "Chicken breast", "grams": 150}, {"name": "Spinach", "grams": 100}, {"name": "Garlic", "grams": 10}, {"name": "Olive oil", "grams": 10}, {"name": "Garlic powder", "grams": 5}, {"name": "Olive oil", "grams": 5}, {"name": "Garlic powder", "grams": 2}, {"name": "Olive oil", "grams": 2}, {"name": "Garlic powder", "grams": 1}], "error": null, "seconds": 42.04582140001003}
+{"id": "dish_1561663606", "foods": [{"name": "rice", "grams": 150}, {"name": "chicken", "grams": 100}, {"name": "corn", "grams": 50}], "error": null, "seconds": 17.861671500024386}
+{"id": "dish_1558030435", "foods": [{"name": "potatoes", "grams": 100}, {"name": "ham", "grams": 10}, {"name": "melon", "grams": 100}], "error": null, "seconds": 32.925929600023665}
+{"id": "dish_1558375886", "foods": [{"name": "Almond", "grams": 100}, {"name": "Apple", "grams": 100}, {"name": "Cherry", "grams": 100}, {"name": "Grape", "grams": 100}, {"name": "Peach", "grams": 100}, {"name": "Pumpkin", "grams": 100}, {"name": "Raspberry", "grams": 100}, {"name": "Strawberry", "grams": 100}, {"name": "Watermelon", "grams": 100}], "error": null, "seconds": 35.337877099984325}
+{"id": "dish_1563898019", "foods": [{"name": "scrambled eggs", "grams": 100}, {"name": "bacon", "grams": 50}, {"name": "rice", "grams": 100}], "error": null, "seconds": 12.391057400032878}
+{"id": "dish_1561578775", "foods": [{"name": "pizza slice", "grams": 100}], "error": null, "seconds": 9.116789899999276}
+{"id": "dish_1558639787", "foods": [{"name": "cauliflower", "grams": 100}], "error": null, "seconds": 9.905309699941427}
+{"id": "dish_1558546558", "foods": [{"name": "Almonds", "grams": 10}], "error": null, "seconds": 8.549740000045858}
+{"id": "dish_1558031133", "foods": [{"name": "sweet potato", "grams": 100}], "error": null, "seconds": 8.438104999950156}
+{"id": "dish_1559238993", "foods": [{"name": "Strawberries", "grams": 100}, {"name": "Blueberries", "grams": 50}], "error": null, "seconds": 9.72418350004591}
+{"id": "dish_1564428181", "foods": [{"name": "Chicken", "grams": 150}, {"name": "Rice", "grams": 100}, {"name": "Arugula", "grams": 50}], "error": null, "seconds": 11.009571500006132}
+{"id": "dish_1558372948", "foods": [{"name": "Almonds", "grams": 100}], "error": null, "seconds": 7.743345299968496}
+{"id": "dish_1561405389", "foods": [{"name": "Chicken breast", "grams": 150}, {"name": "Broccoli florets", "grams": 100}, {"name": "Arugula", "grams": 150}], "error": null, "seconds": 11.710562799940817}
+{"id": "dish_1566587143", "foods": [{"name": "avocado", "grams": 100}, {"name": "chicken", "grams": 100}], "error": null, "seconds": 9.92206840007566}
+{"id": "dish_1558722125", "foods": [{"name": "Almonds", "grams": 100}], "error": null, "seconds": 7.362588100018911}
+{"id": "dish_1558635489", "foods": [{"name": "corn", "grams": 100}], "error": null, "seconds": 6.995472099981271}
+{"id": "dish_1557937615", "foods": [{"name": "Strawberry", "grams": 10}], "error": null, "seconds": 6.9362705000676215}
+{"id": "dish_1558114086", "foods": [{"name": "Apple", "grams": 150}], "error": null, "seconds": 3.1886420000810176}
+{"id": "dish_1562774206", "foods": [{"name": "scrambled eggs", "grams": 150}, {"name": "potatoes", "grams": 100}, {"name": "salad", "grams": 150}, {"name": "cantaloupe", "grams": 50}, {"name": "strawberries", "grams": 30}, {"name": "blueberries", "grams": 20}], "error": null, "seconds": 16.111755699967034}
+{"id": "dish_1558549605", "foods": [{"name": "rice", "grams": 100}], "error": null, "seconds": 6.996645999955945}
+{"id": "dish_1558110478", "foods": [{"name": "sweet potato", "grams": 100}, {"name": "bacon", "grams": 50}, {"name": "egg", "grams": 50}, {"name": "strawberry", "grams": 10}, {"name": "blackberry", "grams": 10}, {"name": "raspberry", "grams": 10}], "error": null, "seconds": 16.19147860002704}
+{"id": "dish_1558113430", "foods": [{"name": "spinach", "grams": 100}, {"name": "carrot", "grams": 20}], "error": null, "seconds": 9.611417600070126}
+{"id": "dish_1559578579", "foods": [{"name": "bacon", "grams": 100}, {"name": "strawberry", "grams": 100}], "error": null, "seconds": 10.404029799974523}
+{"id": "dish_1559849020", "foods": [{"name": "Grapes", "grams": 100}], "error": null, "seconds": 8.088987000053748}
+{"id": "dish_1559157919", "foods": [{"name": "spinach", "grams": 100}, {"name": "blueberries", "grams": 10}], "error": null, "seconds": 8.709946800023317}
+{"id": "dish_1566849862", "foods": [{"name": "chestnuts", "grams": 100}], "error": null, "seconds": 6.987501799943857}
+{"id": "dish_1563221157", "foods": [{"name": "broccoli", "grams": 150}, {"name": "spinach", "grams": 100}, {"name": "chicken", "grams": 100}], "error": null, "seconds": 11.295832300093025}
+{"id": "dish_1565123783", "foods": [{"name": "pizza slice", "grams": 100}], "error": null, "seconds": 7.45424610003829}
+{"id": "dish_1560444967", "foods": [{"name": "egg", "grams": 100}, {"name": "pineapple", "grams": 100}, {"name": "watermelon", "grams": 100}, {"name": "melon", "grams": 100}, {"name": "carrot", "grams": 100}, {"name": "pepper", "grams": 100}], "error": null, "seconds": 15.993707199930213}
+{"id": "dish_1561574479", "foods": [{"name": "Lasagna", "grams": 150}, {"name": "Salad", "grams": 250}, {"name": "Broccoli", "grams": 100}, {"name": "Cauliflower", "grams": 100}, {"name": "Meat", "grams": 150}], "error": null, "seconds": 14.145396500010975}
+{"id": "dish_1560801883", "foods": [{"name": "pizza", "grams": 150}, {"name": "chicken", "grams": 100}, {"name": "potatoes", "grams": 100}, {"name": "mushrooms", "grams": 50}, {"name": "garlic", "grams": 20}, {"name": "broccoli", "grams": 50}, {"name": "carrots", "grams": 20}, {"name": "onions", "grams": 20}, {"name": "tomatoes", "grams": 20}], "error": null, "seconds": 20.791408599936403}
+{"id": "dish_1563295016", "foods": [{"name": "Pork", "grams": 100}, {"name": "Pineapple", "grams": 50}], "error": null, "seconds": 8.666977599961683}
+{"id": "dish_1560526408", "foods": [{"name": "beef", "grams": 100}, {"name": "lettuce", "grams": 50}], "error": null, "seconds": 9.726727199973539}
+{"id": "dish_1558461431", "foods": [{"name": "spinach", "grams": 100}], "error": null, "seconds": 7.008820499991998}
+{"id": "dish_1563984140", "foods": [{"name": "cheese", "grams": 100}], "error": null, "seconds": 6.925204299972393}
+{"id": "dish_1566850142", "foods": [{"name": "chicken", "grams": 150}, {"name": "carrots", "grams": 30}, {"name": "broccoli", "grams": 100}, {"name": "lettuce", "grams": 100}], "error": null, "seconds": 14.07329959992785}
+{"id": "dish_1562008979", "foods": [{"name": "Rice", "grams": 150}, {"name": "Chicken", "grams": 100}, {"name": "Romaine lettuce", "grams": 150}], "error": null, "seconds": 12.078475299989805}
+{"id": "dish_1556575327", "foods": [{"name": "Brussels sprouts", "grams": 100}, {"name": "Green bell pepper", "grams": 50}, {"name": "Kalamata olives", "grams": 50}], "error": null, "seconds": 11.001413200050592}
+{"id": "dish_1562172600", "foods": [{"name": "scrambled eggs", "grams": 100}, {"name": "potatoes", "grams": 100}], "error": null, "seconds": 9.425305500044487}
+{"id": "dish_1558376364", "foods": [{"name": "grapes", "grams": 100}], "error": null, "seconds": 7.128747200011276}
+{"id": "dish_1558114209", "foods": [{"name": "Cantaloupe", "grams": 100}], "error": null, "seconds": 7.373997899936512}
+{"id": "dish_1562876494", "foods": [{"name": "Chicken", "grams": 100}, {"name": "Asparagus", "grams": 50}, {"name": "Rice", "grams": 50}], "error": null, "seconds": 7.893395500024781}
+{"id": "dish_1561661347", "foods": [{"name": "Green beans", "grams": 100}, {"name": "Romaine lettuce", "grams": 100}], "error": null, "seconds": 9.983079799916595}
+{"id": "dish_1559850338", "foods": [{"name": "broccoli", "grams": 100}, {"name": "orange", "grams": 100}, {"name": "almonds", "grams": 100}], "error": null, "seconds": 11.118832000065595}
+{"id": "dish_1559239256", "foods": [{"name": "orange", "grams": 100}], "error": null, "seconds": 8.74863359995652}
+{"id": "dish_1563909550", "foods": [{"name": "Green beans", "grams": 150}, {"name": "Spinach", "grams": 100}, {"name": "Yellow rice", "grams": 120}], "error": null, "seconds": 14.13749310001731}
+{"id": "dish_1558718906", "foods": [{"name": "corn", "grams": 100}, {"name": "almonds", "grams": 100}, {"name": "carrots", "grams": 100}, {"name": "cauliflower", "grams": 100}], "error": null, "seconds": 19.723817800055258}
+{"id": "dish_1557862345", "foods": [{"name": "Chicken", "grams": 100}], "error": null, "seconds": 10.30661530001089}
+{"id": "dish_1559844490", "foods": [{"name": "strawberries", "grams": 100}, {"name": "grapes", "grams": 100}, {"name": "orange", "grams": 100}], "error": null, "seconds": 17.563449900015257}
+{"id": "dish_1565020926", "foods": [{"name": "grapes", "grams": 100}, {"name": "raspberries", "grams": 100}, {"name": "blackberries", "grams": 100}, {"name": "strawberries", "grams": 100}, {"name": "blueberries", "grams": 100}, {"name": "granny smith", "grams": 100}, {"name": "peaches", "grams": 100}, {"name": "watermelon", "grams": 100}, {"name": "pineapple", "grams": 100}], "error": null, "seconds": 29.53766660008114}
+{"id": "dish_1558718610", "foods": [{"name": "kiwi", "grams": 100}], "error": null, "seconds": 7.701309200027026}
+{"id": "dish_1566920365", "foods": [{"name": "mashed potatoes", "grams": 150}, {"name": "sweet potato", "grams": 100}, {"name": "chicken", "grams": 120}, {"name": "green sauce", "grams": 100}], "error": null, "seconds": 13.42765570001211}
+{"id": "dish_1557937758", "foods": [{"name": "sweet potato", "grams": 100}, {"name": "egg", "grams": 100}, {"name": "strawberry", "grams": 100}, {"name": "blackberry", "grams": 100}], "error": null, "seconds": 10.366819499991834}
+{"id": "dish_1563551134", "foods": [{"name": "English muffin", "grams": 100}, {"name": "Cream cheese", "grams": 50}, {"name": "Scrambled eggs", "grams": 30}], "error": null, "seconds": 15.230752500006929}
+{"id": "dish_1566849987", "foods": [{"name": "Chicken", "grams": 150}, {"name": "Carrots", "grams": 50}, {"name": "Tomatoes", "grams": 30}, {"name": "Onions", "grams": 20}], "error": null, "seconds": 28.05794159998186}
+{"id": "dish_1565894910", "foods": [{"name": "pizza", "grams": 150}, {"name": "donut", "grams": 50}], "error": null, "seconds": 13.49028659996111}
+{"id": "dish_1565638478", "foods": [{"name": "asparagus", "grams": 100}], "error": null, "seconds": 8.69142509996891}
+{"id": "dish_1565118782", "foods": [{"name": "arugula", "grams": 100}, {"name": "quinoa", "grams": 50}, {"name": "chicken", "grams": 100}, {"name": "lettuce", "grams": 50}], "error": null, "seconds": 16.61851439997554}
+{"id": "dish_1558720097", "foods": [{"name": "carrot", "grams": 100}], "error": null, "seconds": 10.24941679998301}
+{"id": "dish_1560456326", "foods": [{"name": "Chicken drumstick", "grams": 100}, {"name": "Arugula", "grams": 50}], "error": null, "seconds": 10.46162989991717}
+{"id": "dish_1558720236", "foods": [{"name": "carrots", "grams": 100}, {"name": "almonds", "grams": 100}, {"name": "apple", "grams": 100}, {"name": "cauliflower", "grams": 100}], "error": null, "seconds": 15.013904099934734}
+{"id": "dish_1558722247", "foods": [{"name": "Apple", "grams": 150}, {"name": "Almonds", "grams": 100}, {"name": "Cauliflower", "grams": 50}], "error": null, "seconds": 14.539341400028206}
+{"id": "dish_1558549413", "foods": [{"name": "Almonds", "grams": 100}], "error": null, "seconds": 8.648988700006157}
+{"id": "dish_1558461607", "foods": [{"name": "grapes", "grams": 100}], "error": null, "seconds": 8.722221400006674}
+{"id": "dish_1558549806", "foods": [{"name": "Almonds", "grams": 100}, {"name": "Rice", "grams": 100}, {"name": "Spinach", "grams": 50}], "error": null, "seconds": 19.415147299994715}
+{"id": "dish_1563897087", "foods": [{"name": "broccoli", "grams": 150}, {"name": "rice", "grams": 100}], "error": null, "seconds": 12.633460200042464}
+{"id": "dish_1561574848", "foods": [{"name": "Chicken breast", "grams": 150}, {"name": "Romaine lettuce", "grams": 100}, {"name": "Red onion", "grams": 20}, {"name": "Cherry tomato", "grams": 15}, {"name": "Olive", "grams": 10}], "error": null, "seconds": 38.872633400023915}
+{"id": "dish_1565030350", "foods": [{"name": "arugula", "grams": 100}, {"name": "carrot", "grams": 10}], "error": null, "seconds": 10.384770400007255}
+{"id": "dish_1557937335", "foods": [{"name": "sweet potato", "grams": 100}], "error": null, "seconds": 3.7478495999239385}
+{"id": "dish_1558110297", "foods": [], "error": "{'code': 500, 'message': 'got exception: bad allocation', 'type': 'server_error'}", "seconds": 4.582829599967226}
+{"id": "dish_1563389548", "foods": [], "error": "[WinError 10054] An existing connection was forcibly closed by the remote host", "seconds": 22.409696899936534}
+{"id": "dish_1561667207", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.074746700003743}
+{"id": "dish_1566414412", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0460551000433043}
+{"id": "dish_1561662190", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0597312999889255}
+{"id": "dish_1563218408", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.061422999948263}
+{"id": "dish_1558544663", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.065952599979937}
+{"id": "dish_1560367980", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0645245000487193}
+{"id": "dish_1562617703", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.047899500001222}
+{"id": "dish_1559846688", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0503148999996483}
+{"id": "dish_1563565508", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0613150000572205}
+{"id": "dish_1565898158", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0613580000353977}
+{"id": "dish_1559157454", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.044261800008826}
+{"id": "dish_1563998244", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.058516600052826}
+{"id": "dish_1566590007", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0461631999351084}
+{"id": "dish_1564675380", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.060189399984665}
+{"id": "dish_1558031351", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.066420399933122}
+{"id": "dish_1565711527", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.057838700013235}
+{"id": "dish_1558545738", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0461537000956014}
+{"id": "dish_1564588889", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0516921000089496}
+{"id": "dish_1561393764", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0400390999857336}
+{"id": "dish_1558717604", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.050154500058852}
+{"id": "dish_1562168800", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0485332999378443}
+{"id": "dish_1566838407", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0415523000992835}
+{"id": "dish_1560368570", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.076395899988711}
+{"id": "dish_1566328724", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0443504999857396}
+{"id": "dish_1558375667", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.071795600000769}
+{"id": "dish_1558113941", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0687820999883115}
+{"id": "dish_1560203424", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.069622699986212}
+{"id": "dish_1559233756", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.05267779994756}
+{"id": "dish_1562618000", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0555918000172824}
+{"id": "dish_1562691032", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.074082500068471}
+{"id": "dish_1558376734", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0651664999313653}
+{"id": "dish_1565117429", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0588060000445694}
+{"id": "dish_1563998513", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0393117999192327}
+{"id": "dish_1559157777", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.052350999903865}
+{"id": "dish_1564160043", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.048406400019303}
+{"id": "dish_1562085672", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.050435399985872}
+{"id": "dish_1558546434", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0584527999162674}
+{"id": "dish_1566851704", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.060008200001903}
+{"id": "dish_1567785622", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.047107100021094}
+{"id": "dish_1565974409", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0503994999453425}
+{"id": "dish_1561577848", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.054363699979149}
+{"id": "dish_1558719570", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0664314000168815}
+{"id": "dish_1567007848", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.05171149992384}
+{"id": "dish_1565811139", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0604213000042364}
+{"id": "dish_1559934477", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0518233999609947}
+{"id": "dish_1563305513", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0527790999040008}
+{"id": "dish_1566416701", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0451724000740796}
+{"id": "dish_1558376212", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0466740999836475}
+{"id": "dish_1562786103", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0606497999979183}
+{"id": "dish_1559233445", "foods": [], "error": "[WinError 10061] No connection could be made because the target machine actively refused it", "seconds": 2.0441818999825045}

@@ -1,0 +1,68 @@
+Membership, projection, fusion, error accounting and prediction checks passed
+global         method   N     F1  item25  mass25  kcal20  both  kcalMAE
+            V2 180 0.6369     222      62      43    37   114.98
+  Mean serving 180 0.6369     163      53      44    28   109.80
+          Flip 180 0.6399     225      63      42    37   116.37
+     YOLO crop 180 0.6103     217      51      32    26   138.59
+       FoodSeg 180 0.6365     223      61      43    37   113.93
+Flip + FoodSeg 180 0.6382     225      63      41    36   116.02
+        Strict 180 0.6140     189      41      34    29   137.34
+95% paired bootstrap vs V2, kcal pass rate percentage points {'Flip': [-2.8, 1.1], 'Flip + FoodSeg': [-3.3, 1.1], 'FoodSeg': [-1.7, 1.7], 'Mean serving': [-7.8, 8.3], 'Strict': [-9.4, -1.1], 'V2': [0.0, 0.0], 'YOLO crop': [-10.6, -1.7]}
+paired         method  N     F1  item25  mass25  kcal20  both  kcalMAE
+            V2 48 0.6299      58      15      14    10    79.89
+  Mean serving 48 0.6299      41      10       9     3    74.73
+          Flip 48 0.6307      63      17      14    11    78.01
+     YOLO crop 48 0.6072      61      13      10     7    95.48
+       FoodSeg 48 0.6282      59      15      14    10    79.24
+Flip + FoodSeg 48 0.6270      63      17      14    11    77.56
+        Strict 48 0.6296      52       8      11     7    97.09
+          Qwen 48 0.2182      13      21       9     5    97.43
+     V2 + Qwen 48 0.6334      59      14      14     9    75.41
+   Flip + Qwen 48 0.6311      63      16      13    10    73.98
+   Three votes 48 0.6293      63      16      13    10    73.83
+         Union 48 0.6137      60      11      16     7    75.03
+ Average grams 48 0.6299      59      17      15    13    75.77
+  Intersection 48 0.2187      13       3       4     2   152.40
+95% paired bootstrap vs V2, kcal pass rate percentage points {'Average grams': [-12.5, 16.7], 'Flip': [0.0, 0.0], 'Flip + FoodSeg': [0.0, 0.0], 'Flip + Qwen': [-6.2, 0.0], 'FoodSeg': [0.0, 0.0], 'Intersection': [-33.3, -8.3], 'Mean serving': [-27.1, 6.2], 'Qwen': [-29.2, 8.3], 'Strict': [-14.6, 2.1], 'Three votes': [-6.2, 0.0], 'Union': [-10.4, 18.8], 'V2': [0.0, 0.0], 'V2 + Qwen': [0.0, 0.0], 'YOLO crop': [-18.8, 0.0]}
+1 [np.int64(70), np.float64(0.7945), np.int64(17), np.int64(23)]
+2 [np.int64(46), np.float64(0.6495), np.int64(15), np.int64(18)]
+6 [np.int64(64), np.float64(0.6226), np.int64(11), np.int64(21)]
+           method   N     F1  mass25  kcal20  kcalMAE
+0              V2  23  0.658       6       5    89.64
+1    Mean serving  23  0.658       4       5    75.97
+2            Flip  23  0.665       6       5    86.74
+3       YOLO crop  23  0.602       4       2   109.29
+4         FoodSeg  23  0.658       6       5    88.66
+5  Flip + FoodSeg  23  0.660       6       5    86.00
+6          Strict  23  0.660       2       4   114.78
+           method   N     F1  mass25  kcal20  kcalMAE
+0              V2  23  0.464       5       1   116.77
+1    Mean serving  23  0.464       5       3   113.61
+2            Flip  23  0.471       3       3   113.72
+3       YOLO crop  23  0.418       3       1   134.47
+4         FoodSeg  23  0.465       4       2   115.18
+5  Flip + FoodSeg  23  0.467       5       3   108.74
+6          Strict  23  0.460       2       1   127.23
+           method  kcal_consistent
+0              V2                6
+1    Mean serving                6
+2            Flip                7
+3       YOLO crop                7
+4         FoodSeg                6
+5  Flip + FoodSeg                7
+6          Strict                6
+ scope         method  N  hits  predicted  actual     P     R    F1
+   all             V2 48    10         33     131 0.303 0.076 0.122
+paired             V2 24     3         16      72 0.188 0.042 0.068
+   all        FoodSeg 48     4         27     131 0.148 0.031 0.051
+paired        FoodSeg 24     3         15      72 0.200 0.042 0.069
+   all   V2 + FoodSeg 48    13         52     131 0.250 0.099 0.142
+paired   V2 + FoodSeg 24     6         28      72 0.214 0.083 0.120
+paired           Qwen 24    15         71      72 0.211 0.208 0.210
+paired      Qwen + V2 24    18         82      72 0.220 0.250 0.234
+paired Qwen + FoodSeg 24    17         80      72 0.212 0.236 0.224
+paired      All union 24    20         91      72 0.220 0.278 0.245
+paired      Two votes 24     1          8      72 0.125 0.014 0.025
+ boxes           0.18 48    80        146     197 0.548 0.406 0.466
+ boxes           0.25 48    75        131     197 0.573 0.381 0.457
+ boxes            0.5 48    50         82     197 0.610 0.254 0.358

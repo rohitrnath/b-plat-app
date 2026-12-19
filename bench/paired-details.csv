@@ -1,0 +1,673 @@
+method,id,truth_grams,truth_kcal,grams,kcal,kcal_pass,mass_pass,abs_kcal_error,components,ingredients
+V2,dish_1558639482,29.0000,30.7690,58.3679,71.2088,False,False,40.4398,1,corn on the cob 58.4g
+V2,dish_1562963246,122.0000,324.3980,94.9499,250.0552,False,True,74.3428,1,cheese pizza 52.2g | pizza 42.8g
+V2,dish_1562776428,66.0000,33.6998,56.1323,34.4791,True,True,0.7793,4,brussels sprouts 55.1g | olive oil 0.6g | salt 0.4g | pepper 0.0g
+V2,dish_1565810969,20.0000,4.6000,96.9748,30.4475,False,False,25.8475,1,mixed greens 43.6g | spinach (raw) 53.4g
+V2,dish_1558376874,58.0000,335.2980,41.6358,260.5984,False,False,74.6996,1,almonds 41.6g
+V2,dish_1564427455,218.0000,354.2600,239.8052,292.2475,True,True,62.0126,3,olives 44.1g | onions 38.2g | grilled chicken 92.4g | cherry tomatoes 65.1g
+V2,dish_1562703345,58.0000,154.2800,38.5307,101.4515,False,False,52.8285,1,pizza 38.5g
+V2,dish_1560975572,159.0000,96.9900,133.0657,64.8695,False,True,32.1205,3,caesar salad 76.6g | broccoli 37.9g | tomatoes 16.2g | onions 1.1g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g
+V2,dish_1562700593,384.0000,385.7739,212.4990,255.7286,False,False,130.0453,23,cauliflower 69.8g | beef 61.1g | lettuce 22.1g | onions 4.6g | garlic 1.5g | mustard 0.3g | shallots 6.2g | olive oil 6.1g | vinegar 1.0g | salt 0.7g | pepper 0.1g | lime 1.3g | spinach (cooked) 4.0g | millet 13.8g | arugula 14.9g | lemon juice 0.8g | bok choy 4.2g
+V2,dish_1559841979,85.0000,39.2900,92.8757,46.5581,True,True,7.2681,2,broccoli 43.2g | mandarin oranges 49.7g
+V2,dish_1561662842,172.0000,263.1255,98.8302,153.2923,False,False,109.8332,17,chicken 63.6g | spinach (raw) 4.0g | garlic 1.4g | shallots 0.2g | olive oil 3.7g | salt 0.6g | pepper 0.1g | cherry tomatoes 5.2g | wheat berry 12.9g | arugula 4.4g | rosemary 0.3g | thyme 0.4g | lemon juice 0.5g | basil 0.4g | parsley 0.9g | chive 0.2g
+V2,dish_1562168648,32.0000,41.5948,16.1346,25.6810,False,False,15.9138,5,cucumbers 9.7g | onions 2.4g | garlic 0.1g | olive oil 2.6g | vinegar 1.3g | salt 0.1g
+V2,dish_1558635618,334.0000,220.2540,371.6195,243.3999,True,True,23.1459,4,cauliflower 75.8g | white rice 46.9g | apple 118.8g | corn on the cob 63.8g | cherry tomatoes 66.3g
+V2,dish_1558373074,142.0000,73.8400,256.1450,151.1255,False,False,77.2855,1,apple 114.0g | ingr_ingr_0000000453 142.2g
+V2,dish_1562009894,200.0000,244.8072,94.1401,86.8802,False,False,157.9271,10,mixed greens 22.1g | cucumbers 8.5g | onions 3.5g | garlic 0.3g | mustard 0.4g | olive oil 5.8g | vinegar 2.6g | blueberries 3.3g | salt 0.3g | pepper 0.2g | quinoa 9.7g | cherry tomatoes 6.4g | arugula 21.7g | chard 9.4g
+V2,dish_1563996464,146.0000,100.4892,120.0250,110.6642,True,True,10.1750,10,cauliflower 69.1g | apple 2.6g | pecans 1.3g | garlic 0.3g | walnuts 1.2g | mustard 0.5g | shallots 1.3g | olive oil 6.4g | vinegar 1.5g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 25.0g | chard 6.8g | lemon juice 0.4g | parsley 1.0g
+V2,dish_1565020755,8.0000,43.2800,12.6236,67.1070,False,False,23.8270,1,bacon 12.6g
+V2,dish_1566851584,222.0000,286.2950,135.1515,184.7437,False,False,101.5513,2,caesar salad 79.8g | cheese pizza 55.3g
+V2,dish_1566502505,275.0000,454.5174,219.8613,300.1863,False,True,154.3311,16,mixed greens 23.5g | cucumbers 5.2g | spinach (raw) 21.4g | carrot 1.8g | apple 7.2g | onions 5.4g | garlic 1.6g | olive oil 9.4g | vinegar 3.1g | corn on the cob 58.8g | salt 0.9g | pepper 0.2g | lime 1.0g | pork 47.5g | cherry tomatoes 2.9g | chard 8.7g | lemon juice 2.3g | parsley 0.8g | mustard greens 18.0g | chive 0.1g
+V2,dish_1560801020,250.0000,346.3400,242.0463,151.2174,False,True,195.1225,16,cauliflower 67.8g | squash 35.2g | mixed greens 22.2g | lettuce 17.3g | bell peppers 0.1g | spinach (raw) 15.9g | carrot 3.4g | onions 4.1g | artichokes 5.7g | garlic 0.7g | mustard 0.3g | shallots 1.0g | olive oil 6.8g | vinegar 1.8g | blueberries 2.5g | salt 0.5g | pepper 0.2g | lime 1.5g | quinoa 12.7g | beets 3.0g | cherry tomatoes 3.8g | wheat berry 12.1g | arugula 14.9g | chard 7.4g | thyme 0.2g | lemon juice 0.3g | parsley 0.4g | chive 0.2g
+V2,dish_1565034635,110.0000,124.0892,99.2556,132.3812,True,True,8.2920,15,mixed greens 30.2g | lettuce 21.7g | cucumbers 12.8g | onions 7.0g | garlic 0.4g | mustard 0.6g | olive oil 9.7g | vinegar 5.0g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 6.5g
+V2,dish_1559844272,80.0000,462.4800,43.0263,269.3014,False,False,193.1787,1,almonds 43.0g
+V2,dish_1558641253,110.0000,116.7100,64.8949,79.1718,False,False,37.5382,1,corn on the cob 64.9g
+V2,dish_1566414225,88.0000,125.1821,14.7783,14.3071,False,False,110.8751,2,onions 5.1g | garlic 0.7g | olive oil 1.0g | salt 0.2g | lime 0.9g | jalapenos 0.5g | arugula 4.6g | lemon juice 0.9g | cilantro 0.9g
+V2,dish_1563208459,161.0000,186.4859,112.8465,144.4686,False,False,42.0173,5,olive oil 2.1g | yam 36.7g | sweet potato 46.2g | chicken apple sausage 27.8g
+V2,dish_1568401167,228.0000,426.3600,0.0000,0.0000,False,False,426.3600,1,
+V2,dish_1563565323,152.0000,229.5302,27.6599,19.5406,False,False,209.9896,15,mushroom 2.3g | onions 0.5g | garlic 0.2g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 12.8g | cream 1.4g | cherry tomatoes 3.4g | wheat berry 5.4g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+V2,dish_1559233627,12.0000,64.9200,13.0417,69.3295,True,True,4.4095,1,bacon 13.0g
+V2,dish_1558461792,233.0000,331.0000,190.1732,325.8937,True,True,5.1063,4,almonds 41.3g | grapes 65.1g | cherry tomatoes 83.8g
+V2,dish_1564773942,442.0000,491.9395,243.1454,283.7353,False,False,208.2042,18,brown rice 14.4g | broccoli 33.8g | chicken 57.6g | pineapple 48.9g | onions 3.0g | garlic 0.6g | olive oil 3.3g | salt 0.2g | pepper 3.1g | salmon 59.4g | cherry tomatoes 17.6g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+V2,dish_1563220987,110.0000,224.9875,33.8163,47.7282,False,False,177.2593,10,onions 4.8g | garlic 1.9g | olive oil 2.7g | salt 0.4g | pepper 1.1g | wheat berry 15.0g | arugula 5.2g | thyme 0.3g | lemon juice 1.4g | parsley 1.0g
+V2,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+V2,dish_1563566965,286.0000,370.8270,149.0791,178.4373,False,False,192.3897,14,carrot 8.1g | tofu 53.7g | apple 0.0g | onions 2.1g | garlic 0.2g | walnuts 2.2g | mustard 0.8g | olive oil 10.0g | vinegar 3.2g | blueberries 5.8g | salt 0.5g | pepper 1.1g | cherry tomatoes 2.2g | cranberries 2.7g | arugula 24.3g | chard 12.0g | lemon juice 1.7g | parsley 0.7g | mustard greens 17.7g
+V2,dish_1565898402,229.0000,384.7992,197.0567,334.0027,True,True,50.7965,20,steak 48.1g | beef 58.2g | bell peppers 6.1g | spinach (raw) 11.4g | green beans 32.6g | onions 6.5g | garlic 2.2g | shallots 6.6g | olive oil 2.3g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.1g | millet 13.3g | lemon juice 1.4g | cilantro 0.9g | bok choy 1.0g
+V2,dish_1564687013,224.0000,330.8409,142.4670,305.9333,True,False,24.9075,16,steak 44.0g | beef 55.3g | white rice 8.3g | kale 0.6g | onions 2.2g | garlic 0.9g | shallots 5.3g | olive oil 2.3g | vinegar 0.3g | chili 1.0g | salt 0.2g | jalapenos 0.7g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.1g | lemon juice 1.1g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+V2,dish_1566838286,145.0000,72.5000,69.9135,38.3825,False,False,34.1175,1,pineapple 69.9g
+V2,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+V2,dish_1560526530,242.0000,245.2807,112.0360,108.8057,False,False,136.4750,17,mixed greens 23.9g | cucumbers 11.1g | pineapple 56.9g | radishes 8.0g | garlic 0.3g | mustard 0.6g | olive oil 7.3g | vinegar 3.7g | salt 0.3g
+V2,dish_1561739265,308.0000,292.0400,449.6013,317.1087,True,False,25.0687,5,berries 75.1g | broccoli 63.9g | egg whites 195.4g | olive oil 5.7g | yam 45.7g | sweet potato 63.8g
+V2,dish_1559849466,262.0000,467.6130,172.0169,333.8013,False,False,133.8118,2,almonds 40.0g | pears 132.0g
+V2,dish_1562788506,108.0000,114.5880,62.3468,76.0631,False,False,38.5249,1,corn on the cob 62.3g
+V2,dish_1562690886,37.0000,20.6117,48.3389,24.0437,True,False,3.4320,2,broccoli 47.9g | olive oil 0.5g
+V2,dish_1561147967,85.0000,177.9800,136.6064,194.0276,True,False,16.0475,11,cheese pizza 46.0g | mixed greens 22.2g | lettuce 16.3g | cucumbers 7.2g | bell peppers 4.9g | spinach (raw) 21.3g | onions 2.7g | garlic 0.2g | mustard 0.4g | olive oil 5.5g | vinegar 2.8g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.4g
+V2,dish_1567007719,42.0000,14.2800,68.2750,25.2618,False,False,10.9818,1,cantaloupe 68.3g
+V2,dish_1563984296,871.0000,436.3371,496.7591,262.8992,False,False,173.4379,6,cantaloupe 72.0g | pineapple 69.6g | egg whites 204.4g | olive oil 3.1g | sweet potato 68.2g | salsa 79.5g
+V2,dish_1565896662,57.0000,19.3800,27.8128,61.1088,False,False,41.7288,2,cucumbers 8.7g | radishes 7.9g | garlic 0.3g | mustard 0.5g | olive oil 6.4g | vinegar 3.7g | salt 0.2g
+V2,dish_1564689168,339.0000,352.9470,268.2582,215.5216,False,True,137.4254,22,broccoli 47.2g | cucumbers 9.9g | spinach (raw) 32.9g | kale 15.5g | onions 5.4g | garlic 0.5g | mustard 0.7g | olive oil 12.5g | chickpeas 0.0g | vinegar 4.4g | pears 52.6g | salt 0.4g | pepper 6.3g | lime 2.5g | cherry tomatoes 7.6g | arugula 21.3g | lemon juice 4.0g | tatsoi 24.8g | cilantro 1.4g | parsley 0.9g | mustard greens 17.4g
+V2,dish_1561654346,84.0000,79.1955,97.0010,75.3841,True,True,3.8114,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 9.5g | garlic 0.4g | mustard 0.3g | olive oil 4.3g | vinegar 2.2g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.0g
+Mean serving,dish_1558639482,29.0000,30.7690,77.0833,94.0417,False,False,63.2727,1,corn on the cob 77.1g
+Mean serving,dish_1562963246,122.0000,324.3980,140.6277,370.3399,True,True,45.9420,1,cheese pizza 67.2g | pizza 73.4g
+Mean serving,dish_1562776428,66.0000,33.6998,70.8087,77.4055,False,True,43.7058,4,brussels sprouts 64.0g | olive oil 4.8g | salt 0.5g | pepper 1.5g
+Mean serving,dish_1565810969,20.0000,4.6000,56.6351,18.1324,False,False,13.5324,1,mixed greens 34.2g | spinach (raw) 22.4g
+Mean serving,dish_1558376874,58.0000,335.2980,42.8506,268.2021,False,False,67.0959,1,almonds 42.9g
+Mean serving,dish_1564427455,218.0000,354.2600,262.2829,428.9482,False,True,74.6882,3,olives 79.7g | onions 8.3g | grilled chicken 142.0g | cherry tomatoes 32.2g
+Mean serving,dish_1562703345,58.0000,154.2800,73.3944,193.2474,False,False,38.9674,1,pizza 73.4g
+Mean serving,dish_1560975572,159.0000,96.9900,196.6471,127.9378,False,True,30.9478,3,caesar salad 90.7g | broccoli 56.4g | tomatoes 32.2g | onions 8.3g | garlic 1.2g | olive oil 4.8g | vinegar 2.4g | salt 0.5g
+Mean serving,dish_1562700593,384.0000,385.7739,275.4813,284.9419,False,False,100.8320,23,cauliflower 84.9g | beef 74.3g | lettuce 29.6g | onions 8.3g | garlic 1.2g | mustard 0.5g | shallots 2.6g | olive oil 4.8g | vinegar 2.4g | salt 0.5g | pepper 1.5g | lime 1.3g | spinach (cooked) 2.4g | millet 11.9g | arugula 17.5g | lemon juice 1.5g | bok choy 30.2g
+Mean serving,dish_1559841979,85.0000,39.2900,109.4088,53.9274,False,False,14.6374,2,broccoli 56.4g | mandarin oranges 53.0g
+Mean serving,dish_1561662842,172.0000,263.1255,225.7431,271.1149,True,False,7.9894,17,chicken 115.5g | spinach (raw) 22.4g | garlic 1.2g | shallots 2.6g | olive oil 4.8g | salt 0.5g | pepper 1.5g | cherry tomatoes 32.2g | wheat berry 23.8g | arugula 17.5g | rosemary 0.4g | thyme 0.3g | lemon juice 1.5g | basil 0.3g | parsley 0.9g | chive 0.4g
+Mean serving,dish_1562168648,32.0000,41.5948,40.8885,51.4794,False,False,9.8846,5,cucumbers 23.6g | onions 8.3g | garlic 1.2g | olive oil 4.8g | vinegar 2.4g | salt 0.5g
+Mean serving,dish_1558635618,334.0000,220.2540,320.8389,231.3012,True,True,11.0472,4,cauliflower 84.9g | white rice 45.7g | apple 80.9g | corn on the cob 77.1g | cherry tomatoes 32.2g
+Mean serving,dish_1558373074,142.0000,73.8400,224.0206,132.1722,False,False,58.3322,1,apple 80.9g | ingr_ingr_0000000453 143.2g
+Mean serving,dish_1562009894,200.0000,244.8072,190.6464,138.4171,False,True,106.3901,10,mixed greens 34.2g | cucumbers 23.6g | onions 8.3g | garlic 1.2g | mustard 0.5g | olive oil 4.8g | vinegar 2.4g | blueberries 4.9g | salt 0.5g | pepper 1.5g | quinoa 47.4g | cherry tomatoes 32.2g | arugula 17.5g | chard 11.5g
+Mean serving,dish_1563996464,146.0000,100.4892,220.4257,166.2504,False,False,65.7613,10,cauliflower 84.9g | apple 80.9g | pecans 1.8g | garlic 1.2g | walnuts 3.0g | mustard 0.5g | shallots 2.6g | olive oil 4.8g | vinegar 2.4g | blueberries 4.9g | salt 0.5g | pepper 1.5g | arugula 17.5g | chard 11.5g | lemon juice 1.5g | parsley 0.9g
+Mean serving,dish_1565020755,8.0000,43.2800,24.0867,128.0451,False,False,84.7651,1,bacon 24.1g
+Mean serving,dish_1566851584,222.0000,286.2950,157.9119,221.4344,False,False,64.8606,2,caesar salad 90.7g | cheese pizza 67.2g
+Mean serving,dish_1566502505,275.0000,454.5174,445.6284,440.9450,True,False,13.5723,16,mixed greens 34.2g | cucumbers 23.6g | spinach (raw) 22.4g | carrot 37.0g | apple 80.9g | onions 8.3g | garlic 1.2g | olive oil 4.8g | vinegar 2.4g | corn on the cob 77.1g | salt 0.5g | pepper 1.5g | lime 1.3g | pork 84.6g | cherry tomatoes 32.2g | chard 11.5g | lemon juice 1.5g | parsley 0.9g | mustard greens 19.3g | chive 0.4g
+Mean serving,dish_1560801020,250.0000,346.3400,473.6226,250.8191,False,False,95.5209,16,cauliflower 84.9g | squash 54.5g | mixed greens 34.2g | lettuce 29.6g | bell peppers 25.8g | spinach (raw) 22.4g | carrot 37.0g | onions 8.3g | artichokes 18.9g | garlic 1.2g | mustard 0.5g | shallots 2.6g | olive oil 4.8g | vinegar 2.4g | blueberries 4.9g | salt 0.5g | pepper 1.5g | lime 1.3g | quinoa 47.4g | beets 2.8g | cherry tomatoes 32.2g | wheat berry 23.8g | arugula 17.5g | chard 11.5g | thyme 0.3g | lemon juice 1.5g | parsley 0.9g | chive 0.4g
+Mean serving,dish_1565034635,110.0000,124.0892,145.7285,115.1802,True,False,8.9091,15,mixed greens 34.2g | lettuce 29.6g | cucumbers 23.6g | onions 8.3g | garlic 1.2g | mustard 0.5g | olive oil 4.8g | vinegar 2.4g | salt 0.5g | vinaigrette 8.3g | cherry tomatoes 32.2g
+Mean serving,dish_1559844272,80.0000,462.4800,42.8506,268.2021,False,False,194.2779,1,almonds 42.9g
+Mean serving,dish_1558641253,110.0000,116.7100,77.0833,94.0417,True,False,22.6683,1,corn on the cob 77.1g
+Mean serving,dish_1566414225,88.0000,125.1821,37.2732,55.7740,False,False,69.4081,2,onions 8.3g | garlic 1.2g | olive oil 4.8g | salt 0.5g | lime 1.3g | jalapenos 1.0g | arugula 17.5g | lemon juice 1.5g | cilantro 1.1g
+Mean serving,dish_1563208459,161.0000,186.4859,216.2170,292.7843,False,False,106.2984,5,olive oil 4.8g | yam 57.9g | sweet potato 80.3g | chicken apple sausage 73.2g
+Mean serving,dish_1568401167,228.0000,426.3600,0.0000,0.0000,False,False,426.3600,1,
+Mean serving,dish_1563565323,152.0000,229.5302,180.1358,121.8441,False,True,107.6861,15,mushroom 26.7g | onions 8.3g | garlic 1.2g | shallots 2.6g | olive oil 4.8g | salt 0.5g | pepper 1.5g | eggplant 54.2g | cream 3.2g | cherry tomatoes 32.2g | wheat berry 23.8g | arugula 17.5g | rosemary 0.4g | thyme 0.3g | lemon juice 1.5g | basil 0.3g | parsley 0.9g | chive 0.4g
+Mean serving,dish_1559233627,12.0000,64.9200,24.0867,128.0451,False,False,63.1251,1,bacon 24.1g
+Mean serving,dish_1558461792,233.0000,331.0000,145.9633,329.2562,True,False,1.7438,4,almonds 42.9g | grapes 70.9g | cherry tomatoes 32.2g
+Mean serving,dish_1564773942,442.0000,491.9395,443.2621,520.7066,True,True,28.7671,18,brown rice 20.2g | broccoli 56.4g | chicken 115.5g | pineapple 67.0g | onions 8.3g | garlic 1.2g | olive oil 4.8g | salt 0.5g | pepper 1.5g | salmon 116.3g | cherry tomatoes 32.2g | arugula 17.5g | thyme 0.3g | lemon juice 1.5g
+Mean serving,dish_1563220987,110.0000,224.9875,60.2937,79.2163,False,False,145.7712,10,onions 8.3g | garlic 1.2g | olive oil 4.8g | salt 0.5g | pepper 1.5g | wheat berry 23.8g | arugula 17.5g | thyme 0.3g | lemon juice 1.5g | parsley 0.9g
+Mean serving,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Mean serving,dish_1563566965,286.0000,370.8270,298.7003,217.9458,False,True,152.8813,14,carrot 37.0g | tofu 68.1g | apple 80.9g | onions 8.3g | garlic 1.2g | walnuts 3.0g | mustard 0.5g | olive oil 4.8g | vinegar 2.4g | blueberries 4.9g | salt 0.5g | pepper 1.5g | cherry tomatoes 32.2g | cranberries 2.6g | arugula 17.5g | chard 11.5g | lemon juice 1.5g | parsley 0.9g | mustard greens 19.3g
+Mean serving,dish_1565898402,229.0000,384.7992,330.3423,538.1264,False,False,153.3272,20,steak 94.3g | beef 74.3g | bell peppers 25.8g | spinach (raw) 22.4g | green beans 43.0g | onions 8.3g | garlic 1.2g | shallots 2.6g | olive oil 4.8g | vinegar 2.4g | chili 1.2g | salt 0.5g | lime 1.3g | jalapenos 1.0g | spinach (cooked) 2.4g | millet 11.9g | lemon juice 1.5g | cilantro 1.1g | bok choy 30.2g
+Mean serving,dish_1564687013,224.0000,330.8409,304.4482,572.3658,False,False,241.5250,16,steak 94.3g | beef 74.3g | white rice 45.7g | kale 17.4g | onions 8.3g | garlic 1.2g | shallots 2.6g | olive oil 4.8g | vinegar 2.4g | chili 1.2g | salt 0.5g | jalapenos 1.0g | orange juice 0.6g | soy sauce 2.1g | spinach (cooked) 2.4g | millet 11.9g | lemon juice 1.5g | cilantro 1.1g | bok choy 30.2g | green onions 0.8g
+Mean serving,dish_1566838286,145.0000,72.5000,67.0141,36.7908,False,False,35.7092,1,pineapple 67.0g
+Mean serving,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Mean serving,dish_1560526530,242.0000,245.2807,143.6392,98.2937,False,False,146.9870,17,mixed greens 34.2g | cucumbers 23.6g | pineapple 67.0g | radishes 9.3g | garlic 1.2g | mustard 0.5g | olive oil 4.8g | vinegar 2.4g | salt 0.5g
+Mean serving,dish_1561739265,308.0000,292.0400,540.2326,368.4483,False,False,76.4083,5,berries 95.5g | broccoli 56.4g | egg whites 245.4g | olive oil 4.8g | yam 57.9g | sweet potato 80.3g
+Mean serving,dish_1559849466,262.0000,467.6130,161.6101,343.3769,False,False,124.2361,2,almonds 42.9g | pears 118.8g
+Mean serving,dish_1562788506,108.0000,114.5880,77.0833,94.0417,True,False,20.5463,1,corn on the cob 77.1g
+Mean serving,dish_1562690886,37.0000,20.6117,61.2109,66.4599,False,False,45.8482,2,broccoli 56.4g | olive oil 4.8g
+Mean serving,dish_1561147967,85.0000,177.9800,255.6471,272.5541,False,False,94.5740,11,cheese pizza 67.2g | mixed greens 34.2g | lettuce 29.6g | cucumbers 23.6g | bell peppers 25.8g | spinach (raw) 22.4g | onions 8.3g | garlic 1.2g | mustard 0.5g | olive oil 4.8g | vinegar 2.4g | salt 0.5g | pepper 1.5g | lime 1.3g | cherry tomatoes 32.2g
+Mean serving,dish_1567007719,42.0000,14.2800,77.5576,28.6963,False,False,14.4163,1,cantaloupe 77.6g
+Mean serving,dish_1563984296,871.0000,436.3371,573.7977,312.9373,False,False,123.3998,6,cantaloupe 77.6g | pineapple 67.0g | egg whites 245.4g | olive oil 4.8g | sweet potato 80.3g | salsa 98.8g
+Mean serving,dish_1565896662,57.0000,19.3800,42.4144,50.0082,False,False,30.6282,2,cucumbers 23.6g | radishes 9.3g | garlic 1.2g | mustard 0.5g | olive oil 4.8g | vinegar 2.4g | salt 0.5g
+Mean serving,dish_1564689168,339.0000,352.9470,411.3527,253.8553,False,True,99.0917,22,broccoli 56.4g | cucumbers 23.6g | spinach (raw) 22.4g | kale 17.4g | onions 8.3g | garlic 1.2g | mustard 0.5g | olive oil 4.8g | chickpeas 31.7g | vinegar 2.4g | pears 118.8g | salt 0.5g | pepper 1.5g | lime 1.3g | cherry tomatoes 32.2g | arugula 17.5g | lemon juice 1.5g | tatsoi 48.0g | cilantro 1.1g | parsley 0.9g | mustard greens 19.3g
+Mean serving,dish_1561654346,84.0000,79.1955,165.0385,100.8439,False,False,21.6484,9,brussels sprouts 64.0g | mixed greens 34.2g | cucumbers 23.6g | garlic 1.2g | mustard 0.5g | olive oil 4.8g | vinegar 2.4g | salt 0.5g | pepper 1.5g | cherry tomatoes 32.2g
+Flip,dish_1558639482,29.0000,30.7690,57.7702,70.4796,False,False,39.7106,1,corn on the cob 57.8g
+Flip,dish_1562963246,122.0000,324.3980,95.3168,251.0213,False,True,73.3767,1,cheese pizza 52.2g | pizza 43.1g
+Flip,dish_1562776428,66.0000,33.6998,55.9587,34.6130,True,True,0.9132,4,brussels sprouts 54.9g | olive oil 0.7g | salt 0.4g | pepper 0.0g
+Flip,dish_1565810969,20.0000,4.6000,98.5942,30.9375,False,False,26.3375,1,mixed greens 43.8g | spinach (raw) 54.8g
+Flip,dish_1558376874,58.0000,335.2980,41.6967,260.9796,False,False,74.3184,1,almonds 41.7g
+Flip,dish_1564427455,218.0000,354.2600,238.1802,290.7082,True,True,63.5518,3,olives 43.2g | onions 38.7g | grilled chicken 92.2g | cherry tomatoes 64.1g
+Flip,dish_1562703345,58.0000,154.2800,39.0413,102.7957,False,False,51.4843,1,pizza 39.0g
+Flip,dish_1560975572,159.0000,96.9900,132.6474,64.7795,False,True,32.2105,3,caesar salad 76.5g | broccoli 37.5g | tomatoes 15.9g | onions 1.0g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g | cilantro 0.4g
+Flip,dish_1562700593,384.0000,385.7739,209.1727,252.4061,False,False,133.3678,23,cauliflower 68.8g | beef 60.4g | lettuce 21.6g | onions 4.4g | garlic 1.6g | mustard 0.3g | shallots 6.3g | olive oil 6.0g | vinegar 0.9g | salt 0.6g | pepper 0.1g | lime 1.3g | jalapenos 0.6g | spinach (cooked) 4.1g | millet 13.8g | arugula 14.4g | lemon juice 0.8g | bok choy 3.2g
+Flip,dish_1559841979,85.0000,39.2900,92.9425,46.5850,True,True,7.2951,2,broccoli 43.3g | mandarin oranges 49.7g
+Flip,dish_1561662842,172.0000,263.1255,97.6975,149.2788,False,False,113.8467,17,chicken 63.4g | spinach (raw) 3.5g | garlic 1.3g | shallots 0.2g | olive oil 3.3g | salt 0.6g | pepper 0.2g | cherry tomatoes 5.7g | wheat berry 13.1g | arugula 4.0g | rosemary 0.3g | thyme 0.4g | lemon juice 0.4g | basil 0.3g | parsley 0.9g
+Flip,dish_1562168648,32.0000,41.5948,25.6586,28.9384,False,True,12.6564,5,cucumbers 10.4g | onions 2.8g | garlic 0.2g | olive oil 2.7g | vinegar 1.4g | salt 0.1g | cherry tomatoes 8.1g
+Flip,dish_1558635618,334.0000,220.2540,370.2584,242.2969,True,True,22.0429,4,cauliflower 75.6g | white rice 46.3g | apple 118.5g | corn on the cob 63.8g | cherry tomatoes 66.1g
+Flip,dish_1558373074,142.0000,73.8400,255.1652,150.5475,False,False,76.7075,1,apple 113.1g | ingr_ingr_0000000453 142.0g
+Flip,dish_1562009894,200.0000,244.8072,111.5667,89.8456,False,False,154.9617,10,mixed greens 22.4g | lettuce 17.4g | cucumbers 9.2g | onions 3.6g | garlic 0.3g | mustard 0.3g | olive oil 5.8g | vinegar 2.5g | blueberries 3.2g | salt 0.2g | pepper 0.2g | quinoa 9.4g | cherry tomatoes 6.8g | arugula 21.0g | chard 9.1g
+Flip,dish_1563996464,146.0000,100.4892,119.1082,99.0596,True,True,1.4296,10,cauliflower 69.1g | apple 4.7g | garlic 0.3g | walnuts 1.1g | mustard 0.5g | shallots 1.3g | olive oil 6.2g | vinegar 1.3g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 24.9g | chard 6.8g | lemon juice 0.5g
+Flip,dish_1565020755,8.0000,43.2800,12.6526,67.2611,False,False,23.9811,1,bacon 12.7g
+Flip,dish_1566851584,222.0000,286.2950,134.6972,183.8593,False,False,102.4357,2,caesar salad 79.7g | cheese pizza 55.0g
+Flip,dish_1566502505,275.0000,454.5174,210.9094,291.7297,False,True,162.7876,16,mixed greens 22.4g | cucumbers 4.4g | spinach (raw) 20.0g | carrot 1.3g | apple 5.6g | onions 5.2g | garlic 1.5g | olive oil 9.0g | vinegar 3.0g | corn on the cob 58.2g | salt 0.9g | pepper 0.1g | lime 1.0g | pork 46.8g | cherry tomatoes 2.3g | chard 8.2g | lemon juice 2.1g | parsley 0.7g | mustard greens 17.9g | chive 0.1g
+Flip,dish_1560801020,250.0000,346.3400,219.9706,143.2864,False,True,203.0536,16,cauliflower 68.4g | squash 35.9g | mixed greens 22.3g | lettuce 16.8g | carrot 4.9g | onions 4.4g | garlic 0.7g | mustard 0.3g | shallots 0.9g | olive oil 6.6g | vinegar 1.8g | blueberries 2.6g | salt 0.4g | pepper 0.3g | lime 1.6g | quinoa 14.7g | beets 2.9g | cherry tomatoes 5.9g | wheat berry 13.0g | arugula 14.8g | lemon juice 0.4g | parsley 0.4g
+Flip,dish_1565034635,110.0000,124.0892,100.2639,138.6927,True,True,14.6034,15,mixed greens 30.8g | lettuce 21.9g | cucumbers 12.9g | onions 7.1g | garlic 0.4g | mustard 0.7g | olive oil 10.3g | vinegar 5.2g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 5.6g
+Flip,dish_1559844272,80.0000,462.4800,43.1895,270.3229,False,False,192.1571,1,almonds 43.2g
+Flip,dish_1558641253,110.0000,116.7100,64.5438,78.7434,False,False,37.9666,1,corn on the cob 64.5g
+Flip,dish_1566414225,88.0000,125.1821,15.3834,13.7325,False,False,111.4497,2,onions 4.5g | garlic 0.7g | olive oil 0.9g | salt 0.2g | pepper 1.2g | lime 0.9g | jalapenos 0.5g | arugula 4.7g | lemon juice 1.0g | cilantro 0.8g
+Flip,dish_1563208459,161.0000,186.4859,109.5601,138.6925,False,False,47.7934,5,olive oil 1.9g | yam 36.0g | sweet potato 45.2g | chicken apple sausage 26.5g
+Flip,dish_1568401167,228.0000,426.3600,0.0000,0.0000,False,False,426.3600,1,
+Flip,dish_1563565323,152.0000,229.5302,69.3349,84.3353,False,False,145.1950,15,chicken 40.3g | mushroom 2.3g | onions 0.5g | garlic 0.3g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 13.5g | cream 1.5g | cherry tomatoes 3.4g | wheat berry 5.7g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+Flip,dish_1559233627,12.0000,64.9200,12.8934,68.5415,True,True,3.6215,1,bacon 12.9g
+Flip,dish_1558461792,233.0000,331.0000,191.9663,323.3350,True,True,7.6650,4,almonds 40.8g | grapes 64.7g | cherry tomatoes 86.4g
+Flip,dish_1564773942,442.0000,491.9395,243.6961,282.9346,False,False,209.0050,18,brown rice 14.3g | broccoli 33.6g | chicken 57.4g | pineapple 49.4g | onions 3.2g | garlic 0.6g | olive oil 3.3g | salt 0.1g | pepper 3.0g | salmon 59.0g | cherry tomatoes 18.4g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+Flip,dish_1563220987,110.0000,224.9875,43.1689,55.9203,False,False,169.0672,10,white rice 11.8g | onions 4.7g | garlic 1.9g | olive oil 2.2g | salt 0.4g | pepper 0.9g | jalapenos 0.1g | wheat berry 14.4g | arugula 4.6g | lemon juice 1.3g | parsley 0.9g
+Flip,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Flip,dish_1563566965,286.0000,370.8270,148.8515,181.6768,False,False,189.1502,14,carrot 7.4g | tofu 53.8g | onions 2.2g | garlic 0.3g | walnuts 2.3g | mustard 0.8g | olive oil 10.3g | vinegar 3.4g | blueberries 6.1g | salt 0.5g | pepper 1.2g | cranberries 2.8g | arugula 25.1g | chard 12.4g | lemon juice 1.8g | parsley 0.8g | mustard greens 17.7g
+Flip,dish_1565898402,229.0000,384.7992,197.6013,337.4649,True,True,47.3343,20,steak 48.2g | beef 58.9g | bell peppers 5.6g | spinach (raw) 11.7g | green beans 32.4g | onions 6.1g | garlic 2.2g | shallots 6.9g | olive oil 2.5g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.2g | millet 13.6g | lemon juice 1.3g | cilantro 0.8g | bok choy 0.7g
+Flip,dish_1564687013,224.0000,330.8409,175.3979,317.6139,True,True,13.2270,16,steak 43.1g | beef 55.2g | white rice 8.2g | broccoli 33.1g | kale 0.6g | onions 2.2g | garlic 1.0g | shallots 5.3g | olive oil 2.3g | vinegar 0.4g | chili 1.1g | salt 0.2g | jalapenos 0.8g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.4g | lemon juice 1.2g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+Flip,dish_1566838286,145.0000,72.5000,69.8008,38.3206,False,False,34.1794,1,pineapple 69.8g
+Flip,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Flip,dish_1560526530,242.0000,245.2807,137.2188,114.2671,False,False,131.0136,17,mixed greens 22.7g | cucumbers 10.4g | spinach (raw) 27.5g | pineapple 56.9g | radishes 7.8g | garlic 0.3g | mustard 0.6g | olive oil 7.1g | vinegar 3.7g | salt 0.3g
+Flip,dish_1561739265,308.0000,292.0400,443.3408,312.2211,True,False,20.1811,5,berries 74.0g | broccoli 63.9g | egg whites 192.5g | olive oil 5.6g | yam 44.6g | sweet potato 62.7g
+Flip,dish_1559849466,262.0000,467.6130,171.7586,333.1460,False,False,134.4670,2,almonds 39.9g | pears 131.9g
+Flip,dish_1562788506,108.0000,114.5880,62.4516,76.1910,False,False,38.3970,1,corn on the cob 62.5g
+Flip,dish_1562690886,37.0000,20.6117,47.1981,23.5317,True,False,2.9200,2,broccoli 46.7g | olive oil 0.5g
+Flip,dish_1561147967,85.0000,177.9800,128.6728,187.5543,True,False,9.5742,11,cheese pizza 45.8g | mixed greens 21.5g | lettuce 15.5g | cucumbers 7.4g | spinach (raw) 20.3g | onions 2.7g | garlic 0.2g | mustard 0.3g | olive oil 5.2g | vinegar 2.6g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.5g
+Flip,dish_1567007719,42.0000,14.2800,68.3338,25.2835,False,False,11.0035,1,cantaloupe 68.3g
+Flip,dish_1563984296,871.0000,436.3371,499.6571,265.6306,False,False,170.7065,6,cantaloupe 72.1g | pineapple 70.0g | egg whites 205.4g | olive oil 3.3g | sweet potato 68.6g | salsa 80.3g
+Flip,dish_1565896662,57.0000,19.3800,19.7138,61.6831,False,False,42.3031,2,cucumbers 8.4g | garlic 0.3g | mustard 0.5g | olive oil 6.6g | vinegar 3.6g | salt 0.2g
+Flip,dish_1564689168,339.0000,352.9470,271.6977,219.7402,False,True,133.2068,22,broccoli 47.9g | cucumbers 10.0g | spinach (raw) 34.3g | kale 16.6g | onions 5.5g | garlic 0.5g | mustard 0.7g | olive oil 12.9g | chickpeas 0.0g | vinegar 4.5g | pears 51.4g | salt 0.4g | pepper 6.6g | lime 2.4g | cherry tomatoes 7.2g | arugula 22.3g | lemon juice 4.1g | tatsoi 24.6g | cilantro 1.4g | parsley 1.0g | mustard greens 17.4g
+Flip,dish_1561654346,84.0000,79.1955,97.2465,72.8132,True,True,6.3823,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 10.0g | garlic 0.3g | mustard 0.3g | olive oil 4.0g | vinegar 2.1g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.1g
+YOLO crop,dish_1558639482,29.0000,30.7690,0.0000,0.0000,False,False,30.7690,1,
+YOLO crop,dish_1562963246,122.0000,324.3980,0.0000,0.0000,False,False,324.3980,1,
+YOLO crop,dish_1562776428,66.0000,33.6998,58.9981,42.7963,False,True,9.0965,4,brussels sprouts 56.7g | olive oil 1.5g | salt 0.9g | pepper 0.0g
+YOLO crop,dish_1565810969,20.0000,4.6000,102.4946,32.1599,False,False,27.5599,1,mixed greens 45.5g | spinach (raw) 57.0g
+YOLO crop,dish_1558376874,58.0000,335.2980,42.2456,264.4154,False,False,70.8826,1,almonds 42.2g
+YOLO crop,dish_1564427455,218.0000,354.2600,197.2779,256.2131,False,True,98.0469,3,olives 40.0g | grilled chicken 85.0g | cherry tomatoes 72.3g
+YOLO crop,dish_1562703345,58.0000,154.2800,37.8968,99.7822,False,False,54.4978,1,pizza 37.9g
+YOLO crop,dish_1560975572,159.0000,96.9900,120.7364,68.5597,False,True,28.4303,3,caesar salad 77.4g | broccoli 41.9g | olive oil 1.5g
+YOLO crop,dish_1562700593,384.0000,385.7739,213.1958,258.6759,False,False,127.0980,23,cauliflower 69.3g | beef 60.7g | lettuce 22.4g | onions 4.9g | garlic 1.7g | mustard 0.3g | shallots 6.4g | olive oil 6.5g | vinegar 1.0g | salt 0.6g | pepper 0.1g | lime 1.3g | jalapenos 0.7g | spinach (cooked) 4.2g | millet 14.0g | arugula 14.9g | lemon juice 0.8g | bok choy 3.3g
+YOLO crop,dish_1559841979,85.0000,39.2900,93.1081,46.6158,True,True,7.3258,2,broccoli 43.7g | mandarin oranges 49.4g
+YOLO crop,dish_1561662842,172.0000,263.1255,109.4864,175.1339,False,False,87.9916,17,chicken 71.8g | spinach (raw) 7.6g | garlic 1.5g | shallots 0.2g | olive oil 4.5g | salt 0.6g | pepper 0.2g | wheat berry 14.1g | arugula 6.2g | thyme 0.6g | lemon juice 0.5g | basil 0.5g | parsley 1.2g
+YOLO crop,dish_1562168648,32.0000,41.5948,19.4830,30.0168,False,False,11.5780,5,cucumbers 11.8g | onions 3.2g | olive oil 3.0g | vinegar 1.4g | salt 0.1g
+YOLO crop,dish_1558635618,334.0000,220.2540,108.8456,134.4162,False,False,85.8378,4,white rice 46.4g | corn on the cob 62.4g
+YOLO crop,dish_1558373074,142.0000,73.8400,119.5205,70.5171,True,True,3.3229,1,apple 119.5g
+YOLO crop,dish_1562009894,200.0000,244.8072,108.4866,95.5073,False,False,149.2999,10,mixed greens 25.6g | lettuce 19.2g | cucumbers 10.0g | bell peppers 2.4g | onions 5.1g | garlic 0.5g | mustard 0.4g | olive oil 7.4g | vinegar 3.7g | blueberries 4.2g | salt 0.3g | pepper 0.2g | cherry tomatoes 5.8g | arugula 23.8g
+YOLO crop,dish_1563996464,146.0000,100.4892,123.6869,110.5021,True,True,10.0129,10,cauliflower 67.1g | apple 1.3g | onions 3.0g | garlic 0.4g | walnuts 1.2g | mustard 0.5g | shallots 1.5g | olive oil 7.3g | vinegar 1.7g | blueberries 2.0g | salt 0.3g | pepper 0.0g | cranberries 1.5g | arugula 26.9g | chard 7.1g | lemon juice 0.4g | parsley 1.4g
+YOLO crop,dish_1565020755,8.0000,43.2800,11.4143,60.6787,False,False,17.3987,1,bacon 11.4g
+YOLO crop,dish_1566851584,222.0000,286.2950,132.6673,180.2359,False,False,106.0591,2,caesar salad 78.9g | cheese pizza 53.8g
+YOLO crop,dish_1566502505,275.0000,454.5174,90.6466,117.6239,False,False,336.8935,16,mixed greens 25.8g | cucumbers 5.1g | spinach (raw) 21.4g | onions 4.7g | garlic 1.8g | shallots 0.7g | olive oil 10.3g | vinegar 3.4g | salt 1.2g | pepper 0.2g | lime 0.9g | cherry tomatoes 1.5g | chard 9.9g | lemon juice 2.0g | parsley 1.8g
+YOLO crop,dish_1560801020,250.0000,346.3400,219.5568,140.2394,False,True,206.1006,16,cauliflower 68.1g | squash 33.9g | mixed greens 22.1g | lettuce 17.9g | bell peppers 0.3g | spinach (raw) 14.2g | onions 4.6g | garlic 1.0g | mustard 0.3g | shallots 0.9g | olive oil 6.6g | vinegar 1.8g | salt 0.4g | pepper 0.3g | lime 1.4g | quinoa 13.3g | cherry tomatoes 3.9g | spinach (cooked) 2.7g | wheat berry 12.3g | arugula 12.4g | thyme 0.3g | lemon juice 0.3g | basil 0.4g | parsley 0.4g
+YOLO crop,dish_1565034635,110.0000,124.0892,113.8730,150.8278,False,True,26.7386,15,olives 5.3g | mixed greens 32.2g | lettuce 23.3g | cucumbers 16.4g | onions 8.5g | garlic 0.4g | mustard 0.6g | olive oil 10.4g | vinegar 5.7g | salt 0.2g | vinaigrette 5.9g | cherry tomatoes 5.0g
+YOLO crop,dish_1559844272,80.0000,462.4800,43.3021,271.0278,False,False,191.4523,1,almonds 43.3g
+YOLO crop,dish_1558641253,110.0000,116.7100,0.0000,0.0000,False,False,116.7100,1,
+YOLO crop,dish_1566414225,88.0000,125.1821,55.3129,29.5111,False,False,95.6710,2,bell peppers 17.7g | onions 10.8g | olive oil 1.3g | salt 0.2g | cherry tomatoes 25.3g
+YOLO crop,dish_1563208459,161.0000,186.4859,0.0000,0.0000,False,False,186.4859,5,
+YOLO crop,dish_1568401167,228.0000,426.3600,124.8285,151.5418,False,False,274.8182,1,tuna 124.8g
+YOLO crop,dish_1563565323,152.0000,229.5302,0.0000,0.0000,False,False,229.5302,15,
+YOLO crop,dish_1559233627,12.0000,64.9200,14.3451,76.2584,True,True,11.3384,1,bacon 14.3g
+YOLO crop,dish_1558461792,233.0000,331.0000,200.4411,322.9580,True,True,8.0420,4,almonds 40.5g | grapes 64.3g | cherry tomatoes 95.6g
+YOLO crop,dish_1564773942,442.0000,491.9395,240.8490,278.1432,False,False,213.7963,18,brown rice 14.0g | broccoli 33.7g | chicken 56.6g | pineapple 49.1g | onions 3.3g | garlic 0.6g | olive oil 3.2g | salt 0.1g | pepper 3.1g | salmon 57.3g | cherry tomatoes 18.5g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+YOLO crop,dish_1563220987,110.0000,224.9875,45.2431,72.9026,False,False,152.0849,10,brown rice 12.4g | onions 4.7g | garlic 1.7g | shallots 0.8g | olive oil 4.3g | salt 0.5g | pepper 0.6g | wheat berry 13.1g | arugula 4.4g | thyme 0.5g | lemon juice 0.9g | parsley 1.3g
+YOLO crop,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+YOLO crop,dish_1563566965,286.0000,370.8270,165.9426,201.0523,False,False,169.7748,14,carrot 6.9g | tofu 52.1g | apple 0.0g | kale 13.9g | onions 2.1g | garlic 0.3g | walnuts 2.2g | mustard 0.9g | olive oil 11.6g | vinegar 3.8g | blueberries 6.6g | salt 0.7g | pepper 1.3g | cherry tomatoes 1.1g | cranberries 3.2g | arugula 25.6g | chard 13.0g | lemon juice 1.8g | parsley 1.1g | mustard greens 17.7g
+YOLO crop,dish_1565898402,229.0000,384.7992,209.5978,365.9370,True,True,18.8622,20,steak 49.5g | beef 59.7g | bell peppers 4.7g | spinach (raw) 15.2g | green beans 33.8g | onions 6.6g | garlic 2.6g | shallots 7.2g | olive oil 4.7g | vinegar 0.9g | chili 0.6g | salt 0.5g | lime 0.7g | jalapenos 1.8g | spinach (cooked) 3.6g | millet 14.4g | lemon juice 1.5g | cilantro 1.0g | bok choy 0.7g
+YOLO crop,dish_1564687013,224.0000,330.8409,124.4999,304.6087,True,False,26.2322,16,steak 47.1g | beef 55.1g | kale 1.5g | onions 3.1g | garlic 1.3g | shallots 4.8g | olive oil 4.2g | vinegar 0.6g | chili 1.0g | salt 0.3g | pepper 2.0g | jalapenos 1.1g | lemon juice 1.8g | cilantro 0.7g
+YOLO crop,dish_1566838286,145.0000,72.5000,69.8017,38.3211,False,False,34.1789,1,pineapple 69.8g
+YOLO crop,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+YOLO crop,dish_1560526530,242.0000,245.2807,136.7721,115.8908,False,False,129.3899,17,mixed greens 22.3g | cucumbers 10.0g | spinach (raw) 28.4g | pineapple 56.3g | radishes 7.7g | garlic 0.2g | mustard 0.5g | olive oil 7.3g | vinegar 3.7g | salt 0.3g
+YOLO crop,dish_1561739265,308.0000,292.0400,440.1298,305.1820,True,False,13.1420,5,berries 73.5g | broccoli 64.1g | egg whites 190.7g | olive oil 5.0g | yam 44.1g | sweet potato 62.7g
+YOLO crop,dish_1559849466,262.0000,467.6130,130.5225,82.6207,False,False,384.9923,2,pears 130.5g
+YOLO crop,dish_1562788506,108.0000,114.5880,0.0000,0.0000,False,False,114.5880,1,
+YOLO crop,dish_1562690886,37.0000,20.6117,53.0240,30.0815,False,False,9.4698,2,broccoli 52.1g | olive oil 1.0g
+YOLO crop,dish_1561147967,85.0000,177.9800,131.7588,188.0850,True,False,10.1050,11,cheese pizza 44.8g | mixed greens 21.6g | lettuce 15.7g | cucumbers 6.9g | bell peppers 4.1g | spinach (raw) 21.3g | onions 2.8g | garlic 0.2g | mustard 0.3g | olive oil 5.3g | vinegar 2.8g | salt 0.2g | pepper 0.0g | lime 0.4g | cherry tomatoes 5.3g
+YOLO crop,dish_1567007719,42.0000,14.2800,67.9799,25.1526,False,False,10.8726,1,cantaloupe 68.0g
+YOLO crop,dish_1563984296,871.0000,436.3371,496.7651,263.5993,False,False,172.7378,6,cantaloupe 72.2g | pineapple 70.0g | egg whites 203.9g | olive oil 3.2g | sweet potato 68.2g | salsa 79.2g
+YOLO crop,dish_1565896662,57.0000,19.3800,32.4637,68.7892,False,False,49.4092,2,cucumbers 8.8g | radishes 8.3g | onions 3.3g | garlic 0.3g | mustard 0.5g | olive oil 7.1g | vinegar 3.9g | salt 0.2g
+YOLO crop,dish_1564689168,339.0000,352.9470,277.1310,234.7364,False,True,118.2106,22,broccoli 49.0g | cucumbers 10.0g | spinach (raw) 37.1g | kale 16.2g | almonds 0.0g | onions 6.1g | garlic 0.6g | mustard 0.7g | olive oil 14.3g | chickpeas 0.0g | vinegar 5.1g | blueberries 7.4g | pears 45.8g | salt 0.5g | pepper 6.8g | lime 2.5g | cherry tomatoes 5.2g | arugula 23.3g | lemon juice 4.3g | tatsoi 22.6g | cilantro 1.5g | parsley 1.1g | mustard greens 17.1g
+YOLO crop,dish_1561654346,84.0000,79.1955,99.7544,82.0312,True,True,2.8357,9,brussels sprouts 49.5g | mixed greens 22.5g | cucumbers 10.8g | garlic 0.4g | mustard 0.3g | olive oil 5.0g | vinegar 2.7g | salt 0.3g | pepper 0.1g | cherry tomatoes 8.2g
+FoodSeg,dish_1558639482,29.0000,30.7690,58.3679,71.2088,False,False,40.4398,1,corn on the cob 58.4g
+FoodSeg,dish_1562963246,122.0000,324.3980,94.9499,250.0552,False,True,74.3428,1,cheese pizza 52.2g | pizza 42.8g
+FoodSeg,dish_1562776428,66.0000,33.6998,56.1323,34.4791,True,True,0.7793,4,brussels sprouts 55.1g | olive oil 0.6g | salt 0.4g | pepper 0.0g
+FoodSeg,dish_1565810969,20.0000,4.6000,96.9748,30.4475,False,False,25.8475,1,mixed greens 43.6g | spinach (raw) 53.4g
+FoodSeg,dish_1558376874,58.0000,335.2980,41.6358,260.5984,False,False,74.6996,1,almonds 41.6g
+FoodSeg,dish_1564427455,218.0000,354.2600,239.8052,292.2475,True,True,62.0126,3,olives 44.1g | onions 38.2g | grilled chicken 92.4g | cherry tomatoes 65.1g
+FoodSeg,dish_1562703345,58.0000,154.2800,38.5307,101.4515,False,False,52.8285,1,pizza 38.5g
+FoodSeg,dish_1560975572,159.0000,96.9900,133.0657,64.8695,False,True,32.1205,3,caesar salad 76.6g | broccoli 37.9g | tomatoes 16.2g | onions 1.1g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g
+FoodSeg,dish_1562700593,384.0000,385.7739,212.4990,255.7286,False,False,130.0453,23,cauliflower 69.8g | beef 61.1g | lettuce 22.1g | onions 4.6g | garlic 1.5g | mustard 0.3g | shallots 6.2g | olive oil 6.1g | vinegar 1.0g | salt 0.7g | pepper 0.1g | lime 1.3g | spinach (cooked) 4.0g | millet 13.8g | arugula 14.9g | lemon juice 0.8g | bok choy 4.2g
+FoodSeg,dish_1559841979,85.0000,39.2900,92.8757,46.5581,True,True,7.2681,2,broccoli 43.2g | mandarin oranges 49.7g
+FoodSeg,dish_1561662842,172.0000,263.1255,110.7404,158.6995,False,False,104.4260,17,chicken 63.6g | spinach (raw) 4.0g | carrot 11.9g | garlic 1.4g | shallots 0.2g | olive oil 3.7g | salt 0.6g | pepper 0.1g | cherry tomatoes 5.2g | wheat berry 12.9g | arugula 4.4g | rosemary 0.3g | thyme 0.4g | lemon juice 0.5g | basil 0.4g | parsley 0.9g | chive 0.2g
+FoodSeg,dish_1562168648,32.0000,41.5948,16.1346,25.6810,False,False,15.9138,5,cucumbers 9.7g | onions 2.4g | garlic 0.1g | olive oil 2.6g | vinegar 1.3g | salt 0.1g
+FoodSeg,dish_1558635618,334.0000,220.2540,371.6195,243.3999,True,True,23.1459,4,cauliflower 75.8g | white rice 46.9g | apple 118.8g | corn on the cob 63.8g | cherry tomatoes 66.3g
+FoodSeg,dish_1558373074,142.0000,73.8400,256.1450,151.1255,False,False,77.2855,1,apple 114.0g | ingr_ingr_0000000453 142.2g
+FoodSeg,dish_1562009894,200.0000,244.8072,94.1401,86.8802,False,False,157.9271,10,mixed greens 22.1g | cucumbers 8.5g | onions 3.5g | garlic 0.3g | mustard 0.4g | olive oil 5.8g | vinegar 2.6g | blueberries 3.3g | salt 0.3g | pepper 0.2g | quinoa 9.7g | cherry tomatoes 6.4g | arugula 21.7g | chard 9.4g
+FoodSeg,dish_1563996464,146.0000,100.4892,120.0250,110.6642,True,True,10.1750,10,cauliflower 69.1g | apple 2.6g | pecans 1.3g | garlic 0.3g | walnuts 1.2g | mustard 0.5g | shallots 1.3g | olive oil 6.4g | vinegar 1.5g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 25.0g | chard 6.8g | lemon juice 0.4g | parsley 1.0g
+FoodSeg,dish_1565020755,8.0000,43.2800,12.6236,67.1070,False,False,23.8270,1,bacon 12.6g
+FoodSeg,dish_1566851584,222.0000,286.2950,135.1515,184.7437,False,False,101.5513,2,caesar salad 79.8g | cheese pizza 55.3g
+FoodSeg,dish_1566502505,275.0000,454.5174,219.8613,300.1863,False,True,154.3311,16,mixed greens 23.5g | cucumbers 5.2g | spinach (raw) 21.4g | carrot 1.8g | apple 7.2g | onions 5.4g | garlic 1.6g | olive oil 9.4g | vinegar 3.1g | corn on the cob 58.8g | salt 0.9g | pepper 0.2g | lime 1.0g | pork 47.5g | cherry tomatoes 2.9g | chard 8.7g | lemon juice 2.3g | parsley 0.8g | mustard greens 18.0g | chive 0.1g
+FoodSeg,dish_1560801020,250.0000,346.3400,242.0463,151.2174,False,True,195.1225,16,cauliflower 67.8g | squash 35.2g | mixed greens 22.2g | lettuce 17.3g | bell peppers 0.1g | spinach (raw) 15.9g | carrot 3.4g | onions 4.1g | artichokes 5.7g | garlic 0.7g | mustard 0.3g | shallots 1.0g | olive oil 6.8g | vinegar 1.8g | blueberries 2.5g | salt 0.5g | pepper 0.2g | lime 1.5g | quinoa 12.7g | beets 3.0g | cherry tomatoes 3.8g | wheat berry 12.1g | arugula 14.9g | chard 7.4g | thyme 0.2g | lemon juice 0.3g | parsley 0.4g | chive 0.2g
+FoodSeg,dish_1565034635,110.0000,124.0892,99.2556,132.3812,True,True,8.2920,15,mixed greens 30.2g | lettuce 21.7g | cucumbers 12.8g | onions 7.0g | garlic 0.4g | mustard 0.6g | olive oil 9.7g | vinegar 5.0g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 6.5g
+FoodSeg,dish_1559844272,80.0000,462.4800,43.0263,269.3014,False,False,193.1787,1,almonds 43.0g
+FoodSeg,dish_1558641253,110.0000,116.7100,64.8949,79.1718,False,False,37.5382,1,corn on the cob 64.9g
+FoodSeg,dish_1566414225,88.0000,125.1821,31.3882,20.3365,False,False,104.8457,2,tomatoes 16.6g | onions 5.1g | garlic 0.7g | olive oil 1.0g | salt 0.2g | lime 0.9g | jalapenos 0.5g | arugula 4.6g | lemon juice 0.9g | cilantro 0.9g
+FoodSeg,dish_1563208459,161.0000,186.4859,112.8465,144.4686,False,False,42.0173,5,olive oil 2.1g | yam 36.7g | sweet potato 46.2g | chicken apple sausage 27.8g
+FoodSeg,dish_1568401167,228.0000,426.3600,24.3415,11.0511,False,False,415.3090,1,carrot 24.3g
+FoodSeg,dish_1563565323,152.0000,229.5302,27.6599,19.5406,False,False,209.9896,15,mushroom 2.3g | onions 0.5g | garlic 0.2g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 12.8g | cream 1.4g | cherry tomatoes 3.4g | wheat berry 5.4g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+FoodSeg,dish_1559233627,12.0000,64.9200,13.0417,69.3295,True,True,4.4095,1,bacon 13.0g
+FoodSeg,dish_1558461792,233.0000,331.0000,190.1732,325.8937,True,True,5.1063,4,almonds 41.3g | grapes 65.1g | cherry tomatoes 83.8g
+FoodSeg,dish_1564773942,442.0000,491.9395,260.4179,290.0052,False,False,201.9343,18,brown rice 14.4g | broccoli 33.8g | chicken 57.6g | tomatoes 17.3g | pineapple 48.9g | onions 3.0g | garlic 0.6g | olive oil 3.3g | salt 0.2g | pepper 3.1g | salmon 59.4g | cherry tomatoes 17.6g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+FoodSeg,dish_1563220987,110.0000,224.9875,33.8163,47.7282,False,False,177.2593,10,onions 4.8g | garlic 1.9g | olive oil 2.7g | salt 0.4g | pepper 1.1g | wheat berry 15.0g | arugula 5.2g | thyme 0.3g | lemon juice 1.4g | parsley 1.0g
+FoodSeg,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+FoodSeg,dish_1563566965,286.0000,370.8270,149.0791,178.4373,False,False,192.3897,14,carrot 8.1g | tofu 53.7g | apple 0.0g | onions 2.1g | garlic 0.2g | walnuts 2.2g | mustard 0.8g | olive oil 10.0g | vinegar 3.2g | blueberries 5.8g | salt 0.5g | pepper 1.1g | cherry tomatoes 2.2g | cranberries 2.7g | arugula 24.3g | chard 12.0g | lemon juice 1.7g | parsley 0.7g | mustard greens 17.7g
+FoodSeg,dish_1565898402,229.0000,384.7992,197.0567,334.0027,True,True,50.7965,20,steak 48.1g | beef 58.2g | bell peppers 6.1g | spinach (raw) 11.4g | green beans 32.6g | onions 6.5g | garlic 2.2g | shallots 6.6g | olive oil 2.3g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.1g | millet 13.3g | lemon juice 1.4g | cilantro 0.9g | bok choy 1.0g
+FoodSeg,dish_1564687013,224.0000,330.8409,142.4670,305.9333,True,False,24.9075,16,steak 44.0g | beef 55.3g | white rice 8.3g | kale 0.6g | onions 2.2g | garlic 0.9g | shallots 5.3g | olive oil 2.3g | vinegar 0.3g | chili 1.0g | salt 0.2g | jalapenos 0.7g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.1g | lemon juice 1.1g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+FoodSeg,dish_1566838286,145.0000,72.5000,69.9135,38.3825,False,False,34.1175,1,pineapple 69.9g
+FoodSeg,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+FoodSeg,dish_1560526530,242.0000,245.2807,112.0360,108.8057,False,False,136.4750,17,mixed greens 23.9g | cucumbers 11.1g | pineapple 56.9g | radishes 8.0g | garlic 0.3g | mustard 0.6g | olive oil 7.3g | vinegar 3.7g | salt 0.3g
+FoodSeg,dish_1561739265,308.0000,292.0400,449.6013,317.1087,True,False,25.0687,5,berries 75.1g | broccoli 63.9g | egg whites 195.4g | olive oil 5.7g | yam 45.7g | sweet potato 63.8g
+FoodSeg,dish_1559849466,262.0000,467.6130,172.0169,333.8013,False,False,133.8118,2,almonds 40.0g | pears 132.0g
+FoodSeg,dish_1562788506,108.0000,114.5880,62.3468,76.0631,False,False,38.5249,1,corn on the cob 62.3g
+FoodSeg,dish_1562690886,37.0000,20.6117,48.3389,24.0437,True,False,3.4320,2,broccoli 47.9g | olive oil 0.5g
+FoodSeg,dish_1561147967,85.0000,177.9800,136.6064,194.0276,True,False,16.0475,11,cheese pizza 46.0g | mixed greens 22.2g | lettuce 16.3g | cucumbers 7.2g | bell peppers 4.9g | spinach (raw) 21.3g | onions 2.7g | garlic 0.2g | mustard 0.4g | olive oil 5.5g | vinegar 2.8g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.4g
+FoodSeg,dish_1567007719,42.0000,14.2800,68.2750,25.2618,False,False,10.9818,1,cantaloupe 68.3g
+FoodSeg,dish_1563984296,871.0000,436.3371,496.7591,262.8992,False,False,173.4379,6,cantaloupe 72.0g | pineapple 69.6g | egg whites 204.4g | olive oil 3.1g | sweet potato 68.2g | salsa 79.5g
+FoodSeg,dish_1565896662,57.0000,19.3800,27.8128,61.1088,False,False,41.7288,2,cucumbers 8.7g | radishes 7.9g | garlic 0.3g | mustard 0.5g | olive oil 6.4g | vinegar 3.7g | salt 0.2g
+FoodSeg,dish_1564689168,339.0000,352.9470,274.8454,217.9128,False,True,135.0342,22,broccoli 47.2g | cucumbers 9.9g | tomatoes 6.6g | spinach (raw) 32.9g | kale 15.5g | onions 5.4g | garlic 0.5g | mustard 0.7g | olive oil 12.5g | chickpeas 0.0g | vinegar 4.4g | pears 52.6g | salt 0.4g | pepper 6.3g | lime 2.5g | cherry tomatoes 7.6g | arugula 21.3g | lemon juice 4.0g | tatsoi 24.8g | cilantro 1.4g | parsley 0.9g | mustard greens 17.4g
+FoodSeg,dish_1561654346,84.0000,79.1955,97.0010,75.3841,True,True,3.8114,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 9.5g | garlic 0.4g | mustard 0.3g | olive oil 4.3g | vinegar 2.2g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.0g
+Flip + FoodSeg,dish_1558639482,29.0000,30.7690,57.7702,70.4796,False,False,39.7106,1,corn on the cob 57.8g
+Flip + FoodSeg,dish_1562963246,122.0000,324.3980,95.3168,251.0213,False,True,73.3767,1,cheese pizza 52.2g | pizza 43.1g
+Flip + FoodSeg,dish_1562776428,66.0000,33.6998,55.9587,34.6130,True,True,0.9132,4,brussels sprouts 54.9g | olive oil 0.7g | salt 0.4g | pepper 0.0g
+Flip + FoodSeg,dish_1565810969,20.0000,4.6000,98.5942,30.9375,False,False,26.3375,1,mixed greens 43.8g | spinach (raw) 54.8g
+Flip + FoodSeg,dish_1558376874,58.0000,335.2980,41.6967,260.9796,False,False,74.3184,1,almonds 41.7g
+Flip + FoodSeg,dish_1564427455,218.0000,354.2600,238.1802,290.7082,True,True,63.5518,3,olives 43.2g | onions 38.7g | grilled chicken 92.2g | cherry tomatoes 64.1g
+Flip + FoodSeg,dish_1562703345,58.0000,154.2800,39.0413,102.7957,False,False,51.4843,1,pizza 39.0g
+Flip + FoodSeg,dish_1560975572,159.0000,96.9900,132.6474,64.7795,False,True,32.2105,3,caesar salad 76.5g | broccoli 37.5g | tomatoes 15.9g | onions 1.0g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g | cilantro 0.4g
+Flip + FoodSeg,dish_1562700593,384.0000,385.7739,209.1727,252.4061,False,False,133.3678,23,cauliflower 68.8g | beef 60.4g | lettuce 21.6g | onions 4.4g | garlic 1.6g | mustard 0.3g | shallots 6.3g | olive oil 6.0g | vinegar 0.9g | salt 0.6g | pepper 0.1g | lime 1.3g | jalapenos 0.6g | spinach (cooked) 4.1g | millet 13.8g | arugula 14.4g | lemon juice 0.8g | bok choy 3.2g
+Flip + FoodSeg,dish_1559841979,85.0000,39.2900,92.9425,46.5850,True,True,7.2951,2,broccoli 43.3g | mandarin oranges 49.7g
+Flip + FoodSeg,dish_1561662842,172.0000,263.1255,97.6975,149.2788,False,False,113.8467,17,chicken 63.4g | spinach (raw) 3.5g | garlic 1.3g | shallots 0.2g | olive oil 3.3g | salt 0.6g | pepper 0.2g | cherry tomatoes 5.7g | wheat berry 13.1g | arugula 4.0g | rosemary 0.3g | thyme 0.4g | lemon juice 0.4g | basil 0.3g | parsley 0.9g
+Flip + FoodSeg,dish_1562168648,32.0000,41.5948,39.4396,31.5568,False,True,10.0380,5,lettuce 13.8g | cucumbers 10.4g | onions 2.8g | garlic 0.2g | olive oil 2.7g | vinegar 1.4g | salt 0.1g | cherry tomatoes 8.1g
+Flip + FoodSeg,dish_1558635618,334.0000,220.2540,370.2584,242.2969,True,True,22.0429,4,cauliflower 75.6g | white rice 46.3g | apple 118.5g | corn on the cob 63.8g | cherry tomatoes 66.1g
+Flip + FoodSeg,dish_1558373074,142.0000,73.8400,255.1652,150.5475,False,False,76.7075,1,apple 113.1g | ingr_ingr_0000000453 142.0g
+Flip + FoodSeg,dish_1562009894,200.0000,244.8072,111.5667,89.8456,False,False,154.9617,10,mixed greens 22.4g | lettuce 17.4g | cucumbers 9.2g | onions 3.6g | garlic 0.3g | mustard 0.3g | olive oil 5.8g | vinegar 2.5g | blueberries 3.2g | salt 0.2g | pepper 0.2g | quinoa 9.4g | cherry tomatoes 6.8g | arugula 21.0g | chard 9.1g
+Flip + FoodSeg,dish_1563996464,146.0000,100.4892,119.1082,99.0596,True,True,1.4296,10,cauliflower 69.1g | apple 4.7g | garlic 0.3g | walnuts 1.1g | mustard 0.5g | shallots 1.3g | olive oil 6.2g | vinegar 1.3g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 24.9g | chard 6.8g | lemon juice 0.5g
+Flip + FoodSeg,dish_1565020755,8.0000,43.2800,12.6526,67.2611,False,False,23.9811,1,bacon 12.7g
+Flip + FoodSeg,dish_1566851584,222.0000,286.2950,134.6972,183.8593,False,False,102.4357,2,caesar salad 79.7g | cheese pizza 55.0g
+Flip + FoodSeg,dish_1566502505,275.0000,454.5174,210.9094,291.7297,False,True,162.7876,16,mixed greens 22.4g | cucumbers 4.4g | spinach (raw) 20.0g | carrot 1.3g | apple 5.6g | onions 5.2g | garlic 1.5g | olive oil 9.0g | vinegar 3.0g | corn on the cob 58.2g | salt 0.9g | pepper 0.1g | lime 1.0g | pork 46.8g | cherry tomatoes 2.3g | chard 8.2g | lemon juice 2.1g | parsley 0.7g | mustard greens 17.9g | chive 0.1g
+Flip + FoodSeg,dish_1560801020,250.0000,346.3400,219.9706,143.2864,False,True,203.0536,16,cauliflower 68.4g | squash 35.9g | mixed greens 22.3g | lettuce 16.8g | carrot 4.9g | onions 4.4g | garlic 0.7g | mustard 0.3g | shallots 0.9g | olive oil 6.6g | vinegar 1.8g | blueberries 2.6g | salt 0.4g | pepper 0.3g | lime 1.6g | quinoa 14.7g | beets 2.9g | cherry tomatoes 5.9g | wheat berry 13.0g | arugula 14.8g | lemon juice 0.4g | parsley 0.4g
+Flip + FoodSeg,dish_1565034635,110.0000,124.0892,100.2639,138.6927,True,True,14.6034,15,mixed greens 30.8g | lettuce 21.9g | cucumbers 12.9g | onions 7.1g | garlic 0.4g | mustard 0.7g | olive oil 10.3g | vinegar 5.2g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 5.6g
+Flip + FoodSeg,dish_1559844272,80.0000,462.4800,43.1895,270.3229,False,False,192.1571,1,almonds 43.2g
+Flip + FoodSeg,dish_1558641253,110.0000,116.7100,64.5438,78.7434,False,False,37.9666,1,corn on the cob 64.5g
+Flip + FoodSeg,dish_1566414225,88.0000,125.1821,30.3461,19.1639,False,False,106.0182,2,tomatoes 15.0g | onions 4.5g | garlic 0.7g | olive oil 0.9g | salt 0.2g | pepper 1.2g | lime 0.9g | jalapenos 0.5g | arugula 4.7g | lemon juice 1.0g | cilantro 0.8g
+Flip + FoodSeg,dish_1563208459,161.0000,186.4859,109.5601,138.6925,False,False,47.7934,5,olive oil 1.9g | yam 36.0g | sweet potato 45.2g | chicken apple sausage 26.5g
+Flip + FoodSeg,dish_1568401167,228.0000,426.3600,25.3068,11.4893,False,False,414.8707,1,carrot 25.3g
+Flip + FoodSeg,dish_1563565323,152.0000,229.5302,69.3349,84.3353,False,False,145.1950,15,chicken 40.3g | mushroom 2.3g | onions 0.5g | garlic 0.3g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 13.5g | cream 1.5g | cherry tomatoes 3.4g | wheat berry 5.7g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+Flip + FoodSeg,dish_1559233627,12.0000,64.9200,12.8934,68.5415,True,True,3.6215,1,bacon 12.9g
+Flip + FoodSeg,dish_1558461792,233.0000,331.0000,191.9663,323.3350,True,True,7.6650,4,almonds 40.8g | grapes 64.7g | cherry tomatoes 86.4g
+Flip + FoodSeg,dish_1564773942,442.0000,491.9395,243.6961,282.9346,False,False,209.0050,18,brown rice 14.3g | broccoli 33.6g | chicken 57.4g | pineapple 49.4g | onions 3.2g | garlic 0.6g | olive oil 3.3g | salt 0.1g | pepper 3.0g | salmon 59.0g | cherry tomatoes 18.4g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+Flip + FoodSeg,dish_1563220987,110.0000,224.9875,43.1689,55.9203,False,False,169.0672,10,white rice 11.8g | onions 4.7g | garlic 1.9g | olive oil 2.2g | salt 0.4g | pepper 0.9g | jalapenos 0.1g | wheat berry 14.4g | arugula 4.6g | lemon juice 1.3g | parsley 0.9g
+Flip + FoodSeg,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Flip + FoodSeg,dish_1563566965,286.0000,370.8270,148.8515,181.6768,False,False,189.1502,14,carrot 7.4g | tofu 53.8g | onions 2.2g | garlic 0.3g | walnuts 2.3g | mustard 0.8g | olive oil 10.3g | vinegar 3.4g | blueberries 6.1g | salt 0.5g | pepper 1.2g | cranberries 2.8g | arugula 25.1g | chard 12.4g | lemon juice 1.8g | parsley 0.8g | mustard greens 17.7g
+Flip + FoodSeg,dish_1565898402,229.0000,384.7992,197.6013,337.4649,True,True,47.3343,20,steak 48.2g | beef 58.9g | bell peppers 5.6g | spinach (raw) 11.7g | green beans 32.4g | onions 6.1g | garlic 2.2g | shallots 6.9g | olive oil 2.5g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.2g | millet 13.6g | lemon juice 1.3g | cilantro 0.8g | bok choy 0.7g
+Flip + FoodSeg,dish_1564687013,224.0000,330.8409,175.3979,317.6139,True,True,13.2270,16,steak 43.1g | beef 55.2g | white rice 8.2g | broccoli 33.1g | kale 0.6g | onions 2.2g | garlic 1.0g | shallots 5.3g | olive oil 2.3g | vinegar 0.4g | chili 1.1g | salt 0.2g | jalapenos 0.8g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.4g | lemon juice 1.2g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+Flip + FoodSeg,dish_1566838286,145.0000,72.5000,69.8008,38.3206,False,False,34.1794,1,pineapple 69.8g
+Flip + FoodSeg,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Flip + FoodSeg,dish_1560526530,242.0000,245.2807,137.2188,114.2671,False,False,131.0136,17,mixed greens 22.7g | cucumbers 10.4g | spinach (raw) 27.5g | pineapple 56.9g | radishes 7.8g | garlic 0.3g | mustard 0.6g | olive oil 7.1g | vinegar 3.7g | salt 0.3g
+Flip + FoodSeg,dish_1561739265,308.0000,292.0400,443.3408,312.2211,True,False,20.1811,5,berries 74.0g | broccoli 63.9g | egg whites 192.5g | olive oil 5.6g | yam 44.6g | sweet potato 62.7g
+Flip + FoodSeg,dish_1559849466,262.0000,467.6130,171.7586,333.1460,False,False,134.4670,2,almonds 39.9g | pears 131.9g
+Flip + FoodSeg,dish_1562788506,108.0000,114.5880,62.4516,76.1910,False,False,38.3970,1,corn on the cob 62.5g
+Flip + FoodSeg,dish_1562690886,37.0000,20.6117,47.1981,23.5317,True,False,2.9200,2,broccoli 46.7g | olive oil 0.5g
+Flip + FoodSeg,dish_1561147967,85.0000,177.9800,128.6728,187.5543,True,False,9.5742,11,cheese pizza 45.8g | mixed greens 21.5g | lettuce 15.5g | cucumbers 7.4g | spinach (raw) 20.3g | onions 2.7g | garlic 0.2g | mustard 0.3g | olive oil 5.2g | vinegar 2.6g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.5g
+Flip + FoodSeg,dish_1567007719,42.0000,14.2800,68.3338,25.2835,False,False,11.0035,1,cantaloupe 68.3g
+Flip + FoodSeg,dish_1563984296,871.0000,436.3371,499.6571,265.6306,False,False,170.7065,6,cantaloupe 72.1g | pineapple 70.0g | egg whites 205.4g | olive oil 3.3g | sweet potato 68.6g | salsa 80.3g
+Flip + FoodSeg,dish_1565896662,57.0000,19.3800,19.7138,61.6831,False,False,42.3031,2,cucumbers 8.4g | garlic 0.3g | mustard 0.5g | olive oil 6.6g | vinegar 3.6g | salt 0.2g
+Flip + FoodSeg,dish_1564689168,339.0000,352.9470,277.6896,221.9152,False,True,131.0318,22,broccoli 47.9g | cucumbers 10.0g | tomatoes 6.0g | spinach (raw) 34.3g | kale 16.6g | onions 5.5g | garlic 0.5g | mustard 0.7g | olive oil 12.9g | chickpeas 0.0g | vinegar 4.5g | pears 51.4g | salt 0.4g | pepper 6.6g | lime 2.4g | cherry tomatoes 7.2g | arugula 22.3g | lemon juice 4.1g | tatsoi 24.6g | cilantro 1.4g | parsley 1.0g | mustard greens 17.4g
+Flip + FoodSeg,dish_1561654346,84.0000,79.1955,97.2465,72.8132,True,True,6.3823,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 10.0g | garlic 0.3g | mustard 0.3g | olive oil 4.0g | vinegar 2.1g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.1g
+Strict,dish_1558639482,29.0000,30.7690,58.3679,71.2088,False,False,40.4398,1,corn on the cob 58.4g
+Strict,dish_1562963246,122.0000,324.3980,42.7961,112.6821,False,False,211.7159,1,pizza 42.8g
+Strict,dish_1562776428,66.0000,33.6998,56.1323,34.4791,True,True,0.7793,4,brussels sprouts 55.1g | olive oil 0.6g | salt 0.4g | pepper 0.0g
+Strict,dish_1565810969,20.0000,4.6000,96.9748,30.4475,False,False,25.8475,1,mixed greens 43.6g | spinach (raw) 53.4g
+Strict,dish_1558376874,58.0000,335.2980,41.6358,260.5984,False,False,74.6996,1,almonds 41.6g
+Strict,dish_1564427455,218.0000,354.2600,201.5952,276.4668,False,True,77.7933,3,olives 44.1g | grilled chicken 92.4g | cherry tomatoes 65.1g
+Strict,dish_1562703345,58.0000,154.2800,38.5307,101.4515,False,False,52.8285,1,pizza 38.5g
+Strict,dish_1560975572,159.0000,96.9900,116.0986,58.5890,False,False,38.4010,3,caesar salad 76.6g | broccoli 37.9g | onions 1.1g | olive oil 0.6g
+Strict,dish_1562700593,384.0000,385.7739,211.2317,255.2533,False,False,130.5207,23,cauliflower 69.8g | beef 61.1g | lettuce 22.1g | onions 4.6g | garlic 1.5g | shallots 6.2g | olive oil 6.1g | vinegar 1.0g | salt 0.7g | lime 1.3g | spinach (cooked) 4.0g | millet 13.8g | arugula 14.9g | bok choy 4.2g
+Strict,dish_1559841979,85.0000,39.2900,43.2155,17.8048,False,False,21.4852,2,broccoli 43.2g
+Strict,dish_1561662842,172.0000,263.1255,21.3979,50.0333,False,False,213.0922,17,garlic 1.4g | shallots 0.2g | olive oil 3.7g | salt 0.6g | pepper 0.1g | wheat berry 12.9g | rosemary 0.3g | thyme 0.4g | lemon juice 0.5g | basil 0.4g | parsley 0.9g
+Strict,dish_1562168648,32.0000,41.5948,13.6205,24.4815,False,False,17.1134,5,cucumbers 9.7g | olive oil 2.6g | vinegar 1.3g | salt 0.1g
+Strict,dish_1558635618,334.0000,220.2540,305.3229,229.4776,True,True,9.2236,4,cauliflower 75.8g | white rice 46.9g | apple 118.8g | corn on the cob 63.8g
+Strict,dish_1558373074,142.0000,73.8400,113.9713,67.2430,True,True,6.5970,1,apple 114.0g
+Strict,dish_1562009894,200.0000,244.8072,41.1172,62.5960,False,False,182.2112,10,onions 3.5g | garlic 0.3g | mustard 0.4g | olive oil 5.8g | vinegar 2.6g | salt 0.3g | pepper 0.2g | cherry tomatoes 6.4g | arugula 21.7g
+Strict,dish_1563996464,146.0000,100.4892,116.9984,100.1068,True,True,0.3823,10,cauliflower 69.1g | apple 2.6g | walnuts 1.2g | mustard 0.5g | shallots 1.3g | olive oil 6.4g | vinegar 1.5g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 25.0g | chard 6.8g
+Strict,dish_1565020755,8.0000,43.2800,12.6236,67.1070,False,False,23.8270,1,bacon 12.6g
+Strict,dish_1566851584,222.0000,286.2950,135.1515,184.7437,False,False,101.5513,2,caesar salad 79.8g | cheese pizza 55.3g
+Strict,dish_1566502505,275.0000,454.5174,125.8260,174.2586,False,False,280.2587,16,mixed greens 23.5g | cucumbers 5.2g | carrot 1.8g | onions 5.4g | garlic 1.6g | olive oil 9.4g | vinegar 3.1g | corn on the cob 58.8g | salt 0.9g | pepper 0.2g | lime 1.0g | cherry tomatoes 2.9g | chard 8.7g | lemon juice 2.3g | parsley 0.8g | chive 0.1g
+Strict,dish_1560801020,250.0000,346.3400,144.7252,121.2403,False,False,225.0997,16,cauliflower 67.8g | lettuce 17.3g | onions 4.1g | garlic 0.7g | mustard 0.3g | shallots 1.0g | olive oil 6.8g | vinegar 1.8g | salt 0.5g | pepper 0.2g | quinoa 12.7g | cherry tomatoes 3.8g | wheat berry 12.1g | arugula 14.9g | lemon juice 0.3g | parsley 0.4g
+Strict,dish_1565034635,110.0000,124.0892,72.4206,103.9426,True,False,20.1467,15,mixed greens 30.2g | cucumbers 12.8g | onions 7.0g | garlic 0.4g | mustard 0.6g | olive oil 9.7g | vinegar 5.0g | salt 0.2g | cherry tomatoes 6.5g
+Strict,dish_1559844272,80.0000,462.4800,43.0263,269.3014,False,False,193.1787,1,almonds 43.0g
+Strict,dish_1558641253,110.0000,116.7100,64.8949,79.1718,False,False,37.5382,1,corn on the cob 64.9g
+Strict,dish_1566414225,88.0000,125.1821,8.3366,12.2116,False,False,112.9705,2,onions 5.1g | garlic 0.7g | olive oil 1.0g | salt 0.2g | jalapenos 0.5g | cilantro 0.9g
+Strict,dish_1563208459,161.0000,186.4859,110.7043,125.1894,False,False,61.2965,5,yam 36.7g | sweet potato 46.2g | chicken apple sausage 27.8g
+Strict,dish_1568401167,228.0000,426.3600,0.0000,0.0000,False,False,426.3600,1,
+Strict,dish_1563565323,152.0000,229.5302,9.2940,10.3720,False,False,219.1583,15,mushroom 2.3g | onions 0.5g | garlic 0.2g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | cream 1.4g | cherry tomatoes 3.4g | arugula 0.2g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g
+Strict,dish_1559233627,12.0000,64.9200,0.0000,0.0000,False,False,64.9200,1,
+Strict,dish_1558461792,233.0000,331.0000,190.1732,325.8937,True,True,5.1063,4,almonds 41.3g | grapes 65.1g | cherry tomatoes 83.8g
+Strict,dish_1564773942,442.0000,491.9395,164.9266,188.7495,False,False,303.1900,18,brown rice 14.4g | broccoli 33.8g | pineapple 48.9g | garlic 0.6g | olive oil 3.3g | salt 0.2g | pepper 3.1g | salmon 59.4g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+Strict,dish_1563220987,110.0000,224.9875,13.3088,30.9883,False,False,193.9992,10,onions 4.8g | garlic 1.9g | olive oil 2.7g | salt 0.4g | pepper 1.1g | lemon juice 1.4g | parsley 1.0g
+Strict,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Strict,dish_1563566965,286.0000,370.8270,141.2613,175.3794,False,False,195.4476,14,carrot 8.1g | tofu 53.7g | garlic 0.2g | walnuts 2.2g | mustard 0.8g | olive oil 10.0g | vinegar 3.2g | blueberries 5.8g | salt 0.5g | pepper 1.1g | arugula 24.3g | chard 12.0g | lemon juice 1.7g | mustard greens 17.7g
+Strict,dish_1565898402,229.0000,384.7992,141.5292,200.6149,False,False,184.1843,20,beef 58.2g | spinach (raw) 11.4g | green beans 32.6g | onions 6.5g | garlic 2.2g | shallots 6.6g | olive oil 2.3g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.1g | millet 13.3g | cilantro 0.9g | bok choy 1.0g
+Strict,dish_1564687013,224.0000,330.8409,135.9767,303.4876,True,False,27.3532,16,steak 44.0g | beef 55.3g | white rice 8.3g | onions 2.2g | garlic 0.9g | shallots 5.3g | olive oil 2.3g | vinegar 0.3g | salt 0.2g | jalapenos 0.7g | millet 14.1g | lemon juice 1.1g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+Strict,dish_1566838286,145.0000,72.5000,69.9135,38.3825,False,False,34.1175,1,pineapple 69.9g
+Strict,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Strict,dish_1560526530,242.0000,245.2807,47.2082,76.2076,False,False,169.0731,17,mixed greens 23.9g | cucumbers 11.1g | garlic 0.3g | mustard 0.6g | olive oil 7.3g | vinegar 3.7g | salt 0.3g
+Strict,dish_1561739265,308.0000,292.0400,385.7284,290.7931,True,False,1.2470,5,berries 75.1g | egg whites 195.4g | olive oil 5.7g | yam 45.7g | sweet potato 63.8g
+Strict,dish_1559849466,262.0000,467.6130,172.0169,333.8013,False,False,133.8118,2,almonds 40.0g | pears 132.0g
+Strict,dish_1562788506,108.0000,114.5880,62.3468,76.0631,False,False,38.5249,1,corn on the cob 62.3g
+Strict,dish_1562690886,37.0000,20.6117,48.3389,24.0437,True,False,3.4320,2,broccoli 47.9g | olive oil 0.5g
+Strict,dish_1561147967,85.0000,177.9800,92.7608,181.0224,True,True,3.0424,11,cheese pizza 46.0g | cucumbers 7.2g | spinach (raw) 21.3g | onions 2.7g | garlic 0.2g | mustard 0.4g | olive oil 5.5g | vinegar 2.8g | salt 0.2g | pepper 0.0g | cherry tomatoes 6.4g
+Strict,dish_1567007719,42.0000,14.2800,68.2750,25.2618,False,False,10.9818,1,cantaloupe 68.3g
+Strict,dish_1563984296,871.0000,436.3371,417.2831,235.7184,False,False,200.6187,6,cantaloupe 72.0g | pineapple 69.6g | egg whites 204.4g | olive oil 3.1g | sweet potato 68.2g
+Strict,dish_1565896662,57.0000,19.3800,19.9107,59.7417,False,False,40.3617,2,cucumbers 8.7g | garlic 0.3g | mustard 0.5g | olive oil 6.4g | vinegar 3.7g | salt 0.2g
+Strict,dish_1564689168,339.0000,352.9470,103.0951,139.0311,False,False,213.9159,22,cucumbers 9.9g | garlic 0.5g | mustard 0.7g | olive oil 12.5g | chickpeas 0.0g | vinegar 4.4g | salt 0.4g | pepper 6.3g | arugula 21.3g | lemon juice 4.0g | tatsoi 24.8g | parsley 0.9g | mustard greens 17.4g
+Strict,dish_1561654346,84.0000,79.1955,65.9617,65.5099,True,True,13.6856,9,brussels sprouts 49.7g | cucumbers 9.5g | olive oil 4.3g | vinegar 2.2g | salt 0.3g | pepper 0.1g
+Qwen,dish_1558639482,29.0000,30.7690,10.0000,11.1100,False,False,19.6590,1,corn 10.0g
+Qwen,dish_1562963246,122.0000,324.3980,100.0000,263.3000,True,True,61.0980,1,pizza 100.0g
+Qwen,dish_1562776428,66.0000,33.6998,0.0000,0.0000,False,False,33.6998,4,
+Qwen,dish_1565810969,20.0000,4.6000,150.0000,44.4000,False,False,39.8000,1,spinach (raw) 150.0g
+Qwen,dish_1558376874,58.0000,335.2980,10.0000,62.5900,False,False,272.7080,1,almonds 10.0g
+Qwen,dish_1564427455,218.0000,354.2600,170.0000,199.4900,False,True,154.7700,3,olives 20.0g | chicken 100.0g | tomatoes 50.0g
+Qwen,dish_1562703345,58.0000,154.2800,100.0000,263.3000,False,False,109.0200,1,pizza 100.0g
+Qwen,dish_1560975572,159.0000,96.9900,150.0000,39.6000,False,True,57.3900,3,broccoli 50.0g | lettuce 100.0g
+Qwen,dish_1562700593,384.0000,385.7739,50.0000,14.9500,False,False,370.8239,23,cauliflower 50.0g
+Qwen,dish_1559841979,85.0000,39.2900,150.0000,73.1000,False,False,33.8100,2,broccoli 50.0g | orange 100.0g
+Qwen,dish_1561662842,172.0000,263.1255,170.0000,243.6800,True,True,19.4455,17,chicken 150.0g | carrot 20.0g
+Qwen,dish_1562168648,32.0000,41.5948,100.0000,19.0000,False,False,22.5948,5,lettuce 100.0g
+Qwen,dish_1558635618,334.0000,220.2540,400.0000,299.4500,False,True,79.1960,4,cauliflower 100.0g | white rice 100.0g | corn 50.0g | apple 150.0g
+Qwen,dish_1558373074,142.0000,73.8400,150.0000,88.5000,True,True,14.6600,1,apple 150.0g
+Qwen,dish_1562009894,200.0000,244.8072,260.0000,179.1200,False,False,65.6872,10,white rice 80.0g | lettuce 150.0g | chickpeas 30.0g
+Qwen,dish_1563996464,146.0000,100.4892,150.0000,46.4500,False,True,54.0392,10,cauliflower 50.0g | arugula 100.0g
+Qwen,dish_1565020755,8.0000,43.2800,10.0000,53.1600,False,True,9.8800,1,bacon 10.0g
+Qwen,dish_1566851584,222.0000,286.2950,270.0000,453.6300,False,True,167.3350,2,caesar salad 120.0g | pizza 150.0g
+Qwen,dish_1566502505,275.0000,454.5174,170.0000,267.0200,False,False,187.4974,16,spinach (raw) 50.0g | corn 20.0g | pork 100.0g
+Qwen,dish_1560801020,250.0000,346.3400,500.0000,219.8000,False,False,126.5400,16,cauliflower 150.0g | cabbage 250.0g | quinoa 100.0g
+Qwen,dish_1565034635,110.0000,124.0892,180.0000,58.0200,False,False,66.0692,15,spinach (raw) 150.0g | carrot 30.0g
+Qwen,dish_1559844272,80.0000,462.4800,100.0000,625.9000,False,True,163.4200,1,almonds 100.0g
+Qwen,dish_1558641253,110.0000,116.7100,100.0000,111.1000,True,True,5.6100,1,corn 100.0g
+Qwen,dish_1566414225,88.0000,125.1821,180.0000,145.7900,True,False,20.6079,2,onions 30.0g | eggplant 50.0g | quinoa 100.0g
+Qwen,dish_1563208459,161.0000,186.4859,150.0000,114.4500,False,True,72.0359,5,potatoes 50.0g | sweet potato 100.0g
+Qwen,dish_1568401167,228.0000,426.3600,350.0000,348.9000,True,False,77.4600,1,carrot 100.0g | tuna 250.0g
+Qwen,dish_1563565323,152.0000,229.5302,100.0000,111.1000,False,False,118.4302,15,corn 100.0g
+Qwen,dish_1559233627,12.0000,64.9200,100.0000,531.6000,False,False,466.6800,1,bacon 100.0g
+Qwen,dish_1558461792,233.0000,331.0000,270.0000,431.7700,False,True,100.7700,4,tomatoes 100.0g | spinach (raw) 20.0g | almonds 50.0g | grapes 100.0g
+Qwen,dish_1564773942,442.0000,491.9395,240.0000,219.4600,False,False,272.4795,18,broccoli 60.0g | chicken 100.0g | tomatoes 30.0g | pineapple 50.0g
+Qwen,dish_1563220987,110.0000,224.9875,100.0000,156.4000,False,True,68.5875,10,chicken 100.0g
+Qwen,dish_1558630288,11.0000,7.1060,100.0000,19.0000,False,False,11.8940,1,lettuce 100.0g
+Qwen,dish_1563566965,286.0000,370.8270,320.0000,264.9700,False,True,105.8570,14,carrot 100.0g | tofu 100.0g | onions 50.0g | garlic 20.0g | chickpeas 50.0g
+Qwen,dish_1565898402,229.0000,384.7992,180.0000,154.3800,False,True,230.4192,20,white rice 100.0g | green beans 80.0g
+Qwen,dish_1564687013,224.0000,330.8409,100.0000,271.0000,True,False,59.8408,16,steak 100.0g
+Qwen,dish_1566838286,145.0000,72.5000,100.0000,54.9000,False,False,17.6000,1,pineapple 100.0g
+Qwen,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Qwen,dish_1560526530,242.0000,245.2807,290.0000,109.3100,False,True,135.9707,17,tomatoes 50.0g | spinach (raw) 100.0g | pineapple 80.0g | eggplant 60.0g
+Qwen,dish_1561739265,308.0000,292.0400,350.0000,233.0000,False,True,59.0400,5,potatoes 200.0g | broccoli 100.0g | sweet potato 50.0g
+Qwen,dish_1559849466,262.0000,467.6130,300.0000,752.5000,False,True,284.8869,2,almonds 100.0g | pears 200.0g
+Qwen,dish_1562788506,108.0000,114.5880,100.0000,111.1000,True,True,3.4880,1,corn 100.0g
+Qwen,dish_1562690886,37.0000,20.6117,150.0000,61.8000,False,False,41.1883,2,broccoli 150.0g
+Qwen,dish_1561147967,85.0000,177.9800,100.0000,263.3000,False,True,85.3200,11,pizza 100.0g
+Qwen,dish_1567007719,42.0000,14.2800,0.0000,0.0000,False,False,14.2800,1,
+Qwen,dish_1563984296,871.0000,436.3371,410.0000,427.5400,True,False,8.7971,6,white rice 100.0g | chicken 150.0g | pineapple 80.0g | eggplant 80.0g
+Qwen,dish_1565896662,57.0000,19.3800,10.0000,4.5400,False,False,14.8400,2,carrot 10.0g
+Qwen,dish_1564689168,339.0000,352.9470,580.0000,555.3000,False,False,202.3530,22,cucumbers 80.0g | spinach (raw) 150.0g | tofu 100.0g | chickpeas 250.0g
+Qwen,dish_1561654346,84.0000,79.1955,350.0000,136.3000,False,False,57.1045,9,brussels sprouts 100.0g | mixed greens 250.0g
+V2 + Qwen,dish_1558639482,29.0000,30.7690,58.3679,71.2088,False,False,40.4398,1,corn on the cob 58.4g
+V2 + Qwen,dish_1562963246,122.0000,324.3980,94.9499,250.0552,False,True,74.3428,1,cheese pizza 52.2g | pizza 42.8g
+V2 + Qwen,dish_1562776428,66.0000,33.6998,56.1323,34.4791,True,True,0.7793,4,brussels sprouts 55.1g | olive oil 0.6g | salt 0.4g | pepper 0.0g
+V2 + Qwen,dish_1565810969,20.0000,4.6000,96.9748,30.4475,False,False,25.8475,1,mixed greens 43.6g | spinach (raw) 53.4g
+V2 + Qwen,dish_1558376874,58.0000,335.2980,41.6358,260.5984,False,False,74.6996,1,almonds 41.6g
+V2 + Qwen,dish_1564427455,218.0000,354.2600,239.8052,292.2475,True,True,62.0126,3,olives 44.1g | onions 38.2g | grilled chicken 92.4g | cherry tomatoes 65.1g
+V2 + Qwen,dish_1562703345,58.0000,154.2800,38.5307,101.4515,False,False,52.8285,1,pizza 38.5g
+V2 + Qwen,dish_1560975572,159.0000,96.9900,133.0657,64.8695,False,True,32.1205,3,caesar salad 76.6g | broccoli 37.9g | tomatoes 16.2g | onions 1.1g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g
+V2 + Qwen,dish_1562700593,384.0000,385.7739,212.4990,255.7286,False,False,130.0453,23,cauliflower 69.8g | beef 61.1g | lettuce 22.1g | onions 4.6g | garlic 1.5g | mustard 0.3g | shallots 6.2g | olive oil 6.1g | vinegar 1.0g | salt 0.7g | pepper 0.1g | lime 1.3g | spinach (cooked) 4.0g | millet 13.8g | arugula 14.9g | lemon juice 0.8g | bok choy 4.2g
+V2 + Qwen,dish_1559841979,85.0000,39.2900,92.8757,46.5581,True,True,7.2681,2,broccoli 43.2g | mandarin oranges 49.7g
+V2 + Qwen,dish_1561662842,172.0000,263.1255,110.7404,158.6995,False,False,104.4260,17,chicken 63.6g | spinach (raw) 4.0g | carrot 11.9g | garlic 1.4g | shallots 0.2g | olive oil 3.7g | salt 0.6g | pepper 0.1g | cherry tomatoes 5.2g | wheat berry 12.9g | arugula 4.4g | rosemary 0.3g | thyme 0.4g | lemon juice 0.5g | basil 0.4g | parsley 0.9g | chive 0.2g
+V2 + Qwen,dish_1562168648,32.0000,41.5948,16.1346,25.6810,False,False,15.9138,5,cucumbers 9.7g | onions 2.4g | garlic 0.1g | olive oil 2.6g | vinegar 1.3g | salt 0.1g
+V2 + Qwen,dish_1558635618,334.0000,220.2540,371.6195,243.3999,True,True,23.1459,4,cauliflower 75.8g | white rice 46.9g | apple 118.8g | corn on the cob 63.8g | cherry tomatoes 66.3g
+V2 + Qwen,dish_1558373074,142.0000,73.8400,256.1450,151.1255,False,False,77.2855,1,apple 114.0g | ingr_ingr_0000000453 142.2g
+V2 + Qwen,dish_1562009894,200.0000,244.8072,110.9839,90.0805,False,False,154.7267,10,mixed greens 22.1g | lettuce 16.8g | cucumbers 8.5g | onions 3.5g | garlic 0.3g | mustard 0.4g | olive oil 5.8g | vinegar 2.6g | blueberries 3.3g | salt 0.3g | pepper 0.2g | quinoa 9.7g | cherry tomatoes 6.4g | arugula 21.7g | chard 9.4g
+V2 + Qwen,dish_1563996464,146.0000,100.4892,120.0250,110.6642,True,True,10.1750,10,cauliflower 69.1g | apple 2.6g | pecans 1.3g | garlic 0.3g | walnuts 1.2g | mustard 0.5g | shallots 1.3g | olive oil 6.4g | vinegar 1.5g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 25.0g | chard 6.8g | lemon juice 0.4g | parsley 1.0g
+V2 + Qwen,dish_1565020755,8.0000,43.2800,12.6236,67.1070,False,False,23.8270,1,bacon 12.6g
+V2 + Qwen,dish_1566851584,222.0000,286.2950,135.1515,184.7437,False,False,101.5513,2,caesar salad 79.8g | cheese pizza 55.3g
+V2 + Qwen,dish_1566502505,275.0000,454.5174,222.1551,302.7346,False,True,151.7827,16,mixed greens 23.5g | cucumbers 5.2g | spinach (raw) 21.4g | carrot 1.8g | corn 2.3g | apple 7.2g | onions 5.4g | garlic 1.6g | olive oil 9.4g | vinegar 3.1g | corn on the cob 58.8g | salt 0.9g | pepper 0.2g | lime 1.0g | pork 47.5g | cherry tomatoes 2.9g | chard 8.7g | lemon juice 2.3g | parsley 0.8g | mustard greens 18.0g | chive 0.1g
+V2 + Qwen,dish_1560801020,250.0000,346.3400,242.0463,151.2174,False,True,195.1225,16,cauliflower 67.8g | squash 35.2g | mixed greens 22.2g | lettuce 17.3g | bell peppers 0.1g | spinach (raw) 15.9g | carrot 3.4g | onions 4.1g | artichokes 5.7g | garlic 0.7g | mustard 0.3g | shallots 1.0g | olive oil 6.8g | vinegar 1.8g | blueberries 2.5g | salt 0.5g | pepper 0.2g | lime 1.5g | quinoa 12.7g | beets 3.0g | cherry tomatoes 3.8g | wheat berry 12.1g | arugula 14.9g | chard 7.4g | thyme 0.2g | lemon juice 0.3g | parsley 0.4g | chive 0.2g
+V2 + Qwen,dish_1565034635,110.0000,124.0892,140.9522,144.7234,True,False,20.6342,15,mixed greens 30.2g | lettuce 21.7g | cucumbers 12.8g | spinach (raw) 41.7g | onions 7.0g | garlic 0.4g | mustard 0.6g | olive oil 9.7g | vinegar 5.0g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 6.5g
+V2 + Qwen,dish_1559844272,80.0000,462.4800,43.0263,269.3014,False,False,193.1787,1,almonds 43.0g
+V2 + Qwen,dish_1558641253,110.0000,116.7100,64.8949,79.1718,False,False,37.5382,1,corn on the cob 64.9g
+V2 + Qwen,dish_1566414225,88.0000,125.1821,30.6774,33.1792,False,False,92.0029,2,onions 5.1g | garlic 0.7g | olive oil 1.0g | salt 0.2g | lime 0.9g | quinoa 15.9g | jalapenos 0.5g | arugula 4.6g | lemon juice 0.9g | cilantro 0.9g
+V2 + Qwen,dish_1563208459,161.0000,186.4859,112.8465,144.4686,False,False,42.0173,5,olive oil 2.1g | yam 36.7g | sweet potato 46.2g | chicken apple sausage 27.8g
+V2 + Qwen,dish_1568401167,228.0000,426.3600,149.3030,162.7543,False,False,263.6057,1,carrot 24.3g | tuna 125.0g
+V2 + Qwen,dish_1563565323,152.0000,229.5302,27.6599,19.5406,False,False,209.9896,15,mushroom 2.3g | onions 0.5g | garlic 0.2g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 12.8g | cream 1.4g | cherry tomatoes 3.4g | wheat berry 5.4g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+V2 + Qwen,dish_1559233627,12.0000,64.9200,13.0417,69.3295,True,True,4.4095,1,bacon 13.0g
+V2 + Qwen,dish_1558461792,233.0000,331.0000,209.9775,331.7558,True,True,0.7558,4,spinach (raw) 19.8g | almonds 41.3g | grapes 65.1g | cherry tomatoes 83.8g
+V2 + Qwen,dish_1564773942,442.0000,491.9395,260.4179,290.0052,False,False,201.9343,18,brown rice 14.4g | broccoli 33.8g | chicken 57.6g | tomatoes 17.3g | pineapple 48.9g | onions 3.0g | garlic 0.6g | olive oil 3.3g | salt 0.2g | pepper 3.1g | salmon 59.4g | cherry tomatoes 17.6g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+V2 + Qwen,dish_1563220987,110.0000,224.9875,33.8163,47.7282,False,False,177.2593,10,onions 4.8g | garlic 1.9g | olive oil 2.7g | salt 0.4g | pepper 1.1g | wheat berry 15.0g | arugula 5.2g | thyme 0.3g | lemon juice 1.4g | parsley 1.0g
+V2 + Qwen,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+V2 + Qwen,dish_1563566965,286.0000,370.8270,149.0795,178.4379,False,False,192.3891,14,carrot 8.1g | tofu 53.7g | apple 0.0g | onions 2.1g | garlic 0.2g | walnuts 2.2g | mustard 0.8g | olive oil 10.0g | chickpeas 0.0g | vinegar 3.2g | blueberries 5.8g | salt 0.5g | pepper 1.1g | cherry tomatoes 2.2g | cranberries 2.7g | arugula 24.3g | chard 12.0g | lemon juice 1.7g | parsley 0.7g | mustard greens 17.7g
+V2 + Qwen,dish_1565898402,229.0000,384.7992,209.4880,349.6041,True,True,35.1952,20,steak 48.1g | beef 58.2g | white rice 12.4g | bell peppers 6.1g | spinach (raw) 11.4g | green beans 32.6g | onions 6.5g | garlic 2.2g | shallots 6.6g | olive oil 2.3g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.1g | millet 13.3g | lemon juice 1.4g | cilantro 0.9g | bok choy 1.0g
+V2 + Qwen,dish_1564687013,224.0000,330.8409,142.4670,305.9333,True,False,24.9075,16,steak 44.0g | beef 55.3g | white rice 8.3g | kale 0.6g | onions 2.2g | garlic 0.9g | shallots 5.3g | olive oil 2.3g | vinegar 0.3g | chili 1.0g | salt 0.2g | jalapenos 0.7g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.1g | lemon juice 1.1g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+V2 + Qwen,dish_1566838286,145.0000,72.5000,69.9135,38.3825,False,False,34.1175,1,pineapple 69.9g
+V2 + Qwen,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+V2 + Qwen,dish_1560526530,242.0000,245.2807,140.7333,117.3002,False,False,127.9806,17,mixed greens 23.9g | cucumbers 11.1g | spinach (raw) 28.7g | pineapple 56.9g | radishes 8.0g | garlic 0.3g | mustard 0.6g | olive oil 7.3g | vinegar 3.7g | salt 0.3g
+V2 + Qwen,dish_1561739265,308.0000,292.0400,449.6013,317.1087,True,False,25.0687,5,berries 75.1g | broccoli 63.9g | egg whites 195.4g | olive oil 5.7g | yam 45.7g | sweet potato 63.8g
+V2 + Qwen,dish_1559849466,262.0000,467.6130,172.0169,333.8013,False,False,133.8118,2,almonds 40.0g | pears 132.0g
+V2 + Qwen,dish_1562788506,108.0000,114.5880,62.3468,76.0631,False,False,38.5249,1,corn on the cob 62.3g
+V2 + Qwen,dish_1562690886,37.0000,20.6117,48.3389,24.0437,True,False,3.4320,2,broccoli 47.9g | olive oil 0.5g
+V2 + Qwen,dish_1561147967,85.0000,177.9800,136.6064,194.0276,True,False,16.0475,11,cheese pizza 46.0g | mixed greens 22.2g | lettuce 16.3g | cucumbers 7.2g | bell peppers 4.9g | spinach (raw) 21.3g | onions 2.7g | garlic 0.2g | mustard 0.4g | olive oil 5.5g | vinegar 2.8g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.4g
+V2 + Qwen,dish_1567007719,42.0000,14.2800,68.2750,25.2618,False,False,10.9818,1,cantaloupe 68.3g
+V2 + Qwen,dish_1563984296,871.0000,436.3371,496.7591,262.8992,False,False,173.4379,6,cantaloupe 72.0g | pineapple 69.6g | egg whites 204.4g | olive oil 3.1g | sweet potato 68.2g | salsa 79.5g
+V2 + Qwen,dish_1565896662,57.0000,19.3800,27.8128,61.1088,False,False,41.7288,2,cucumbers 8.7g | radishes 7.9g | garlic 0.3g | mustard 0.5g | olive oil 6.4g | vinegar 3.7g | salt 0.2g
+V2 + Qwen,dish_1564689168,339.0000,352.9470,268.2582,215.5216,False,True,137.4254,22,broccoli 47.2g | cucumbers 9.9g | spinach (raw) 32.9g | kale 15.5g | onions 5.4g | garlic 0.5g | mustard 0.7g | olive oil 12.5g | chickpeas 0.0g | vinegar 4.4g | pears 52.6g | salt 0.4g | pepper 6.3g | lime 2.5g | cherry tomatoes 7.6g | arugula 21.3g | lemon juice 4.0g | tatsoi 24.8g | cilantro 1.4g | parsley 0.9g | mustard greens 17.4g
+V2 + Qwen,dish_1561654346,84.0000,79.1955,97.0010,75.3841,True,True,3.8114,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 9.5g | garlic 0.4g | mustard 0.3g | olive oil 4.3g | vinegar 2.2g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.0g
+Flip + Qwen,dish_1558639482,29.0000,30.7690,57.7702,70.4796,False,False,39.7106,1,corn on the cob 57.8g
+Flip + Qwen,dish_1562963246,122.0000,324.3980,95.3168,251.0213,False,True,73.3767,1,cheese pizza 52.2g | pizza 43.1g
+Flip + Qwen,dish_1562776428,66.0000,33.6998,55.9587,34.6130,True,True,0.9132,4,brussels sprouts 54.9g | olive oil 0.7g | salt 0.4g | pepper 0.0g
+Flip + Qwen,dish_1565810969,20.0000,4.6000,98.5942,30.9375,False,False,26.3375,1,mixed greens 43.8g | spinach (raw) 54.8g
+Flip + Qwen,dish_1558376874,58.0000,335.2980,41.6967,260.9796,False,False,74.3184,1,almonds 41.7g
+Flip + Qwen,dish_1564427455,218.0000,354.2600,238.1802,290.7082,True,True,63.5518,3,olives 43.2g | onions 38.7g | grilled chicken 92.2g | cherry tomatoes 64.1g
+Flip + Qwen,dish_1562703345,58.0000,154.2800,39.0413,102.7957,False,False,51.4843,1,pizza 39.0g
+Flip + Qwen,dish_1560975572,159.0000,96.9900,132.6474,64.7795,False,True,32.2105,3,caesar salad 76.5g | broccoli 37.5g | tomatoes 15.9g | onions 1.0g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g | cilantro 0.4g
+Flip + Qwen,dish_1562700593,384.0000,385.7739,209.1727,252.4061,False,False,133.3678,23,cauliflower 68.8g | beef 60.4g | lettuce 21.6g | onions 4.4g | garlic 1.6g | mustard 0.3g | shallots 6.3g | olive oil 6.0g | vinegar 0.9g | salt 0.6g | pepper 0.1g | lime 1.3g | jalapenos 0.6g | spinach (cooked) 4.1g | millet 13.8g | arugula 14.4g | lemon juice 0.8g | bok choy 3.2g
+Flip + Qwen,dish_1559841979,85.0000,39.2900,92.9425,46.5850,True,True,7.2951,2,broccoli 43.3g | mandarin oranges 49.7g
+Flip + Qwen,dish_1561662842,172.0000,263.1255,97.6975,149.2788,False,False,113.8467,17,chicken 63.4g | spinach (raw) 3.5g | garlic 1.3g | shallots 0.2g | olive oil 3.3g | salt 0.6g | pepper 0.2g | cherry tomatoes 5.7g | wheat berry 13.1g | arugula 4.0g | rosemary 0.3g | thyme 0.4g | lemon juice 0.4g | basil 0.3g | parsley 0.9g
+Flip + Qwen,dish_1562168648,32.0000,41.5948,39.4396,31.5568,False,True,10.0380,5,lettuce 13.8g | cucumbers 10.4g | onions 2.8g | garlic 0.2g | olive oil 2.7g | vinegar 1.4g | salt 0.1g | cherry tomatoes 8.1g
+Flip + Qwen,dish_1558635618,334.0000,220.2540,370.2584,242.2969,True,True,22.0429,4,cauliflower 75.6g | white rice 46.3g | apple 118.5g | corn on the cob 63.8g | cherry tomatoes 66.1g
+Flip + Qwen,dish_1558373074,142.0000,73.8400,255.1652,150.5475,False,False,76.7075,1,apple 113.1g | ingr_ingr_0000000453 142.0g
+Flip + Qwen,dish_1562009894,200.0000,244.8072,111.5667,89.8456,False,False,154.9617,10,mixed greens 22.4g | lettuce 17.4g | cucumbers 9.2g | onions 3.6g | garlic 0.3g | mustard 0.3g | olive oil 5.8g | vinegar 2.5g | blueberries 3.2g | salt 0.2g | pepper 0.2g | quinoa 9.4g | cherry tomatoes 6.8g | arugula 21.0g | chard 9.1g
+Flip + Qwen,dish_1563996464,146.0000,100.4892,119.1082,99.0596,True,True,1.4296,10,cauliflower 69.1g | apple 4.7g | garlic 0.3g | walnuts 1.1g | mustard 0.5g | shallots 1.3g | olive oil 6.2g | vinegar 1.3g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 24.9g | chard 6.8g | lemon juice 0.5g
+Flip + Qwen,dish_1565020755,8.0000,43.2800,12.6526,67.2611,False,False,23.9811,1,bacon 12.7g
+Flip + Qwen,dish_1566851584,222.0000,286.2950,134.6972,183.8593,False,False,102.4357,2,caesar salad 79.7g | cheese pizza 55.0g
+Flip + Qwen,dish_1566502505,275.0000,454.5174,212.6419,293.6546,False,True,160.8628,16,mixed greens 22.4g | cucumbers 4.4g | spinach (raw) 20.0g | carrot 1.3g | corn 1.7g | apple 5.6g | onions 5.2g | garlic 1.5g | olive oil 9.0g | vinegar 3.0g | corn on the cob 58.2g | salt 0.9g | pepper 0.1g | lime 1.0g | pork 46.8g | cherry tomatoes 2.3g | chard 8.2g | lemon juice 2.1g | parsley 0.7g | mustard greens 17.9g | chive 0.1g
+Flip + Qwen,dish_1560801020,250.0000,346.3400,219.9706,143.2864,False,True,203.0536,16,cauliflower 68.4g | squash 35.9g | mixed greens 22.3g | lettuce 16.8g | carrot 4.9g | onions 4.4g | garlic 0.7g | mustard 0.3g | shallots 0.9g | olive oil 6.6g | vinegar 1.8g | blueberries 2.6g | salt 0.4g | pepper 0.3g | lime 1.6g | quinoa 14.7g | beets 2.9g | cherry tomatoes 5.9g | wheat berry 13.0g | arugula 14.8g | lemon juice 0.4g | parsley 0.4g
+Flip + Qwen,dish_1565034635,110.0000,124.0892,143.7603,151.5676,False,False,27.4784,15,mixed greens 30.8g | lettuce 21.9g | cucumbers 12.9g | spinach (raw) 43.5g | onions 7.1g | garlic 0.4g | mustard 0.7g | olive oil 10.3g | vinegar 5.2g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 5.6g
+Flip + Qwen,dish_1559844272,80.0000,462.4800,43.1895,270.3229,False,False,192.1571,1,almonds 43.2g
+Flip + Qwen,dish_1558641253,110.0000,116.7100,64.5438,78.7434,False,False,37.9666,1,corn on the cob 64.5g
+Flip + Qwen,dish_1566414225,88.0000,125.1821,29.7754,30.8157,False,False,94.3664,2,onions 4.5g | garlic 0.7g | olive oil 0.9g | salt 0.2g | pepper 1.2g | lime 0.9g | quinoa 14.4g | jalapenos 0.5g | arugula 4.7g | lemon juice 1.0g | cilantro 0.8g
+Flip + Qwen,dish_1563208459,161.0000,186.4859,109.5601,138.6925,False,False,47.7934,5,olive oil 1.9g | yam 36.0g | sweet potato 45.2g | chicken apple sausage 26.5g
+Flip + Qwen,dish_1568401167,228.0000,426.3600,150.1040,162.9930,False,False,263.3670,1,carrot 25.3g | tuna 124.8g
+Flip + Qwen,dish_1563565323,152.0000,229.5302,69.3349,84.3353,False,False,145.1950,15,chicken 40.3g | mushroom 2.3g | onions 0.5g | garlic 0.3g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 13.5g | cream 1.5g | cherry tomatoes 3.4g | wheat berry 5.7g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+Flip + Qwen,dish_1559233627,12.0000,64.9200,12.8934,68.5415,True,True,3.6215,1,bacon 12.9g
+Flip + Qwen,dish_1558461792,233.0000,331.0000,212.1189,329.3002,True,True,1.6998,4,spinach (raw) 20.2g | almonds 40.8g | grapes 64.7g | cherry tomatoes 86.4g
+Flip + Qwen,dish_1564773942,442.0000,491.9395,243.6961,282.9346,False,False,209.0050,18,brown rice 14.3g | broccoli 33.6g | chicken 57.4g | pineapple 49.4g | onions 3.2g | garlic 0.6g | olive oil 3.3g | salt 0.1g | pepper 3.0g | salmon 59.0g | cherry tomatoes 18.4g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+Flip + Qwen,dish_1563220987,110.0000,224.9875,43.1689,55.9203,False,False,169.0672,10,white rice 11.8g | onions 4.7g | garlic 1.9g | olive oil 2.2g | salt 0.4g | pepper 0.9g | jalapenos 0.1g | wheat berry 14.4g | arugula 4.6g | lemon juice 1.3g | parsley 0.9g
+Flip + Qwen,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Flip + Qwen,dish_1563566965,286.0000,370.8270,148.8521,181.6778,False,False,189.1492,14,carrot 7.4g | tofu 53.8g | onions 2.2g | garlic 0.3g | walnuts 2.3g | mustard 0.8g | olive oil 10.3g | chickpeas 0.0g | vinegar 3.4g | blueberries 6.1g | salt 0.5g | pepper 1.2g | cranberries 2.8g | arugula 25.1g | chard 12.4g | lemon juice 1.8g | parsley 0.8g | mustard greens 17.7g
+Flip + Qwen,dish_1565898402,229.0000,384.7992,209.9071,352.9087,True,True,31.8905,20,steak 48.2g | beef 58.9g | white rice 12.3g | bell peppers 5.6g | spinach (raw) 11.7g | green beans 32.4g | onions 6.1g | garlic 2.2g | shallots 6.9g | olive oil 2.5g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.2g | millet 13.6g | lemon juice 1.3g | cilantro 0.8g | bok choy 0.7g
+Flip + Qwen,dish_1564687013,224.0000,330.8409,175.3979,317.6139,True,True,13.2270,16,steak 43.1g | beef 55.2g | white rice 8.2g | broccoli 33.1g | kale 0.6g | onions 2.2g | garlic 1.0g | shallots 5.3g | olive oil 2.3g | vinegar 0.4g | chili 1.1g | salt 0.2g | jalapenos 0.8g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.4g | lemon juice 1.2g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+Flip + Qwen,dish_1566838286,145.0000,72.5000,69.8008,38.3206,False,False,34.1794,1,pineapple 69.8g
+Flip + Qwen,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Flip + Qwen,dish_1560526530,242.0000,245.2807,137.2188,114.2671,False,False,131.0136,17,mixed greens 22.7g | cucumbers 10.4g | spinach (raw) 27.5g | pineapple 56.9g | radishes 7.8g | garlic 0.3g | mustard 0.6g | olive oil 7.1g | vinegar 3.7g | salt 0.3g
+Flip + Qwen,dish_1561739265,308.0000,292.0400,443.3408,312.2211,True,False,20.1811,5,berries 74.0g | broccoli 63.9g | egg whites 192.5g | olive oil 5.6g | yam 44.6g | sweet potato 62.7g
+Flip + Qwen,dish_1559849466,262.0000,467.6130,171.7586,333.1460,False,False,134.4670,2,almonds 39.9g | pears 131.9g
+Flip + Qwen,dish_1562788506,108.0000,114.5880,62.4516,76.1910,False,False,38.3970,1,corn on the cob 62.5g
+Flip + Qwen,dish_1562690886,37.0000,20.6117,47.1981,23.5317,True,False,2.9200,2,broccoli 46.7g | olive oil 0.5g
+Flip + Qwen,dish_1561147967,85.0000,177.9800,128.6728,187.5543,True,False,9.5742,11,cheese pizza 45.8g | mixed greens 21.5g | lettuce 15.5g | cucumbers 7.4g | spinach (raw) 20.3g | onions 2.7g | garlic 0.2g | mustard 0.3g | olive oil 5.2g | vinegar 2.6g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.5g
+Flip + Qwen,dish_1567007719,42.0000,14.2800,68.3338,25.2835,False,False,11.0035,1,cantaloupe 68.3g
+Flip + Qwen,dish_1563984296,871.0000,436.3371,499.6571,265.6306,False,False,170.7065,6,cantaloupe 72.1g | pineapple 70.0g | egg whites 205.4g | olive oil 3.3g | sweet potato 68.6g | salsa 80.3g
+Flip + Qwen,dish_1565896662,57.0000,19.3800,19.7138,61.6831,False,False,42.3031,2,cucumbers 8.4g | garlic 0.3g | mustard 0.5g | olive oil 6.6g | vinegar 3.6g | salt 0.2g
+Flip + Qwen,dish_1564689168,339.0000,352.9470,271.6977,219.7402,False,True,133.2068,22,broccoli 47.9g | cucumbers 10.0g | spinach (raw) 34.3g | kale 16.6g | onions 5.5g | garlic 0.5g | mustard 0.7g | olive oil 12.9g | chickpeas 0.0g | vinegar 4.5g | pears 51.4g | salt 0.4g | pepper 6.6g | lime 2.4g | cherry tomatoes 7.2g | arugula 22.3g | lemon juice 4.1g | tatsoi 24.6g | cilantro 1.4g | parsley 1.0g | mustard greens 17.4g
+Flip + Qwen,dish_1561654346,84.0000,79.1955,97.2465,72.8132,True,True,6.3823,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 10.0g | garlic 0.3g | mustard 0.3g | olive oil 4.0g | vinegar 2.1g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.1g
+Three votes,dish_1558639482,29.0000,30.7690,57.7702,70.4796,False,False,39.7106,1,corn on the cob 57.8g
+Three votes,dish_1562963246,122.0000,324.3980,95.3168,251.0213,False,True,73.3767,1,cheese pizza 52.2g | pizza 43.1g
+Three votes,dish_1562776428,66.0000,33.6998,55.9587,34.6130,True,True,0.9132,4,brussels sprouts 54.9g | olive oil 0.7g | salt 0.4g | pepper 0.0g
+Three votes,dish_1565810969,20.0000,4.6000,98.5942,30.9375,False,False,26.3375,1,mixed greens 43.8g | spinach (raw) 54.8g
+Three votes,dish_1558376874,58.0000,335.2980,41.6967,260.9796,False,False,74.3184,1,almonds 41.7g
+Three votes,dish_1564427455,218.0000,354.2600,238.1802,290.7082,True,True,63.5518,3,olives 43.2g | onions 38.7g | grilled chicken 92.2g | cherry tomatoes 64.1g
+Three votes,dish_1562703345,58.0000,154.2800,39.0413,102.7957,False,False,51.4843,1,pizza 39.0g
+Three votes,dish_1560975572,159.0000,96.9900,132.6474,64.7795,False,True,32.2105,3,caesar salad 76.5g | broccoli 37.5g | tomatoes 15.9g | onions 1.0g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g | cilantro 0.4g
+Three votes,dish_1562700593,384.0000,385.7739,209.1727,252.4061,False,False,133.3678,23,cauliflower 68.8g | beef 60.4g | lettuce 21.6g | onions 4.4g | garlic 1.6g | mustard 0.3g | shallots 6.3g | olive oil 6.0g | vinegar 0.9g | salt 0.6g | pepper 0.1g | lime 1.3g | jalapenos 0.6g | spinach (cooked) 4.1g | millet 13.8g | arugula 14.4g | lemon juice 0.8g | bok choy 3.2g
+Three votes,dish_1559841979,85.0000,39.2900,92.9425,46.5850,True,True,7.2951,2,broccoli 43.3g | mandarin oranges 49.7g
+Three votes,dish_1561662842,172.0000,263.1255,97.6975,149.2788,False,False,113.8467,17,chicken 63.4g | spinach (raw) 3.5g | garlic 1.3g | shallots 0.2g | olive oil 3.3g | salt 0.6g | pepper 0.2g | cherry tomatoes 5.7g | wheat berry 13.1g | arugula 4.0g | rosemary 0.3g | thyme 0.4g | lemon juice 0.4g | basil 0.3g | parsley 0.9g
+Three votes,dish_1562168648,32.0000,41.5948,39.4396,31.5568,False,True,10.0380,5,lettuce 13.8g | cucumbers 10.4g | onions 2.8g | garlic 0.2g | olive oil 2.7g | vinegar 1.4g | salt 0.1g | cherry tomatoes 8.1g
+Three votes,dish_1558635618,334.0000,220.2540,370.2584,242.2969,True,True,22.0429,4,cauliflower 75.6g | white rice 46.3g | apple 118.5g | corn on the cob 63.8g | cherry tomatoes 66.1g
+Three votes,dish_1558373074,142.0000,73.8400,255.1652,150.5475,False,False,76.7075,1,apple 113.1g | ingr_ingr_0000000453 142.0g
+Three votes,dish_1562009894,200.0000,244.8072,111.5667,89.8456,False,False,154.9617,10,mixed greens 22.4g | lettuce 17.4g | cucumbers 9.2g | onions 3.6g | garlic 0.3g | mustard 0.3g | olive oil 5.8g | vinegar 2.5g | blueberries 3.2g | salt 0.2g | pepper 0.2g | quinoa 9.4g | cherry tomatoes 6.8g | arugula 21.0g | chard 9.1g
+Three votes,dish_1563996464,146.0000,100.4892,119.1082,99.0596,True,True,1.4296,10,cauliflower 69.1g | apple 4.7g | garlic 0.3g | walnuts 1.1g | mustard 0.5g | shallots 1.3g | olive oil 6.2g | vinegar 1.3g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 24.9g | chard 6.8g | lemon juice 0.5g
+Three votes,dish_1565020755,8.0000,43.2800,12.6526,67.2611,False,False,23.9811,1,bacon 12.7g
+Three votes,dish_1566851584,222.0000,286.2950,134.6972,183.8593,False,False,102.4357,2,caesar salad 79.7g | cheese pizza 55.0g
+Three votes,dish_1566502505,275.0000,454.5174,212.6419,293.6546,False,True,160.8628,16,mixed greens 22.4g | cucumbers 4.4g | spinach (raw) 20.0g | carrot 1.3g | corn 1.7g | apple 5.6g | onions 5.2g | garlic 1.5g | olive oil 9.0g | vinegar 3.0g | corn on the cob 58.2g | salt 0.9g | pepper 0.1g | lime 1.0g | pork 46.8g | cherry tomatoes 2.3g | chard 8.2g | lemon juice 2.1g | parsley 0.7g | mustard greens 17.9g | chive 0.1g
+Three votes,dish_1560801020,250.0000,346.3400,219.9706,143.2864,False,True,203.0536,16,cauliflower 68.4g | squash 35.9g | mixed greens 22.3g | lettuce 16.8g | carrot 4.9g | onions 4.4g | garlic 0.7g | mustard 0.3g | shallots 0.9g | olive oil 6.6g | vinegar 1.8g | blueberries 2.6g | salt 0.4g | pepper 0.3g | lime 1.6g | quinoa 14.7g | beets 2.9g | cherry tomatoes 5.9g | wheat berry 13.0g | arugula 14.8g | lemon juice 0.4g | parsley 0.4g
+Three votes,dish_1565034635,110.0000,124.0892,143.7603,151.5676,False,False,27.4784,15,mixed greens 30.8g | lettuce 21.9g | cucumbers 12.9g | spinach (raw) 43.5g | onions 7.1g | garlic 0.4g | mustard 0.7g | olive oil 10.3g | vinegar 5.2g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 5.6g
+Three votes,dish_1559844272,80.0000,462.4800,43.1895,270.3229,False,False,192.1571,1,almonds 43.2g
+Three votes,dish_1558641253,110.0000,116.7100,64.5438,78.7434,False,False,37.9666,1,corn on the cob 64.5g
+Three votes,dish_1566414225,88.0000,125.1821,44.7380,36.2471,False,False,88.9350,2,tomatoes 15.0g | onions 4.5g | garlic 0.7g | olive oil 0.9g | salt 0.2g | pepper 1.2g | lime 0.9g | quinoa 14.4g | jalapenos 0.5g | arugula 4.7g | lemon juice 1.0g | cilantro 0.8g
+Three votes,dish_1563208459,161.0000,186.4859,109.5601,138.6925,False,False,47.7934,5,olive oil 1.9g | yam 36.0g | sweet potato 45.2g | chicken apple sausage 26.5g
+Three votes,dish_1568401167,228.0000,426.3600,150.1040,162.9930,False,False,263.3670,1,carrot 25.3g | tuna 124.8g
+Three votes,dish_1563565323,152.0000,229.5302,69.3349,84.3353,False,False,145.1950,15,chicken 40.3g | mushroom 2.3g | onions 0.5g | garlic 0.3g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 13.5g | cream 1.5g | cherry tomatoes 3.4g | wheat berry 5.7g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+Three votes,dish_1559233627,12.0000,64.9200,12.8934,68.5415,True,True,3.6215,1,bacon 12.9g
+Three votes,dish_1558461792,233.0000,331.0000,212.1189,329.3002,True,True,1.6998,4,spinach (raw) 20.2g | almonds 40.8g | grapes 64.7g | cherry tomatoes 86.4g
+Three votes,dish_1564773942,442.0000,491.9395,243.6961,282.9346,False,False,209.0050,18,brown rice 14.3g | broccoli 33.6g | chicken 57.4g | pineapple 49.4g | onions 3.2g | garlic 0.6g | olive oil 3.3g | salt 0.1g | pepper 3.0g | salmon 59.0g | cherry tomatoes 18.4g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+Three votes,dish_1563220987,110.0000,224.9875,43.1689,55.9203,False,False,169.0672,10,white rice 11.8g | onions 4.7g | garlic 1.9g | olive oil 2.2g | salt 0.4g | pepper 0.9g | jalapenos 0.1g | wheat berry 14.4g | arugula 4.6g | lemon juice 1.3g | parsley 0.9g
+Three votes,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Three votes,dish_1563566965,286.0000,370.8270,148.8521,181.6778,False,False,189.1492,14,carrot 7.4g | tofu 53.8g | onions 2.2g | garlic 0.3g | walnuts 2.3g | mustard 0.8g | olive oil 10.3g | chickpeas 0.0g | vinegar 3.4g | blueberries 6.1g | salt 0.5g | pepper 1.2g | cranberries 2.8g | arugula 25.1g | chard 12.4g | lemon juice 1.8g | parsley 0.8g | mustard greens 17.7g
+Three votes,dish_1565898402,229.0000,384.7992,209.9071,352.9087,True,True,31.8905,20,steak 48.2g | beef 58.9g | white rice 12.3g | bell peppers 5.6g | spinach (raw) 11.7g | green beans 32.4g | onions 6.1g | garlic 2.2g | shallots 6.9g | olive oil 2.5g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.2g | millet 13.6g | lemon juice 1.3g | cilantro 0.8g | bok choy 0.7g
+Three votes,dish_1564687013,224.0000,330.8409,175.3979,317.6139,True,True,13.2270,16,steak 43.1g | beef 55.2g | white rice 8.2g | broccoli 33.1g | kale 0.6g | onions 2.2g | garlic 1.0g | shallots 5.3g | olive oil 2.3g | vinegar 0.4g | chili 1.1g | salt 0.2g | jalapenos 0.8g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.4g | lemon juice 1.2g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+Three votes,dish_1566838286,145.0000,72.5000,69.8008,38.3206,False,False,34.1794,1,pineapple 69.8g
+Three votes,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Three votes,dish_1560526530,242.0000,245.2807,137.2188,114.2671,False,False,131.0136,17,mixed greens 22.7g | cucumbers 10.4g | spinach (raw) 27.5g | pineapple 56.9g | radishes 7.8g | garlic 0.3g | mustard 0.6g | olive oil 7.1g | vinegar 3.7g | salt 0.3g
+Three votes,dish_1561739265,308.0000,292.0400,443.3408,312.2211,True,False,20.1811,5,berries 74.0g | broccoli 63.9g | egg whites 192.5g | olive oil 5.6g | yam 44.6g | sweet potato 62.7g
+Three votes,dish_1559849466,262.0000,467.6130,171.7586,333.1460,False,False,134.4670,2,almonds 39.9g | pears 131.9g
+Three votes,dish_1562788506,108.0000,114.5880,62.4516,76.1910,False,False,38.3970,1,corn on the cob 62.5g
+Three votes,dish_1562690886,37.0000,20.6117,47.1981,23.5317,True,False,2.9200,2,broccoli 46.7g | olive oil 0.5g
+Three votes,dish_1561147967,85.0000,177.9800,128.6728,187.5543,True,False,9.5742,11,cheese pizza 45.8g | mixed greens 21.5g | lettuce 15.5g | cucumbers 7.4g | spinach (raw) 20.3g | onions 2.7g | garlic 0.2g | mustard 0.3g | olive oil 5.2g | vinegar 2.6g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.5g
+Three votes,dish_1567007719,42.0000,14.2800,68.3338,25.2835,False,False,11.0035,1,cantaloupe 68.3g
+Three votes,dish_1563984296,871.0000,436.3371,499.6571,265.6306,False,False,170.7065,6,cantaloupe 72.1g | pineapple 70.0g | egg whites 205.4g | olive oil 3.3g | sweet potato 68.6g | salsa 80.3g
+Three votes,dish_1565896662,57.0000,19.3800,19.7138,61.6831,False,False,42.3031,2,cucumbers 8.4g | garlic 0.3g | mustard 0.5g | olive oil 6.6g | vinegar 3.6g | salt 0.2g
+Three votes,dish_1564689168,339.0000,352.9470,277.6896,221.9152,False,True,131.0318,22,broccoli 47.9g | cucumbers 10.0g | tomatoes 6.0g | spinach (raw) 34.3g | kale 16.6g | onions 5.5g | garlic 0.5g | mustard 0.7g | olive oil 12.9g | chickpeas 0.0g | vinegar 4.5g | pears 51.4g | salt 0.4g | pepper 6.6g | lime 2.4g | cherry tomatoes 7.2g | arugula 22.3g | lemon juice 4.1g | tatsoi 24.6g | cilantro 1.4g | parsley 1.0g | mustard greens 17.4g
+Three votes,dish_1561654346,84.0000,79.1955,97.2465,72.8132,True,True,6.3823,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 10.0g | garlic 0.3g | mustard 0.3g | olive oil 4.0g | vinegar 2.1g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.1g
+Union,dish_1558639482,29.0000,30.7690,68.3679,82.3188,False,False,51.5498,1,corn 10.0g | corn on the cob 58.4g
+Union,dish_1562963246,122.0000,324.3980,94.9499,250.0552,False,True,74.3428,1,cheese pizza 52.2g | pizza 42.8g
+Union,dish_1562776428,66.0000,33.6998,56.1323,34.4791,True,True,0.7793,4,brussels sprouts 55.1g | olive oil 0.6g | salt 0.4g | pepper 0.0g
+Union,dish_1565810969,20.0000,4.6000,96.9748,30.4475,False,False,25.8475,1,mixed greens 43.6g | spinach (raw) 53.4g
+Union,dish_1558376874,58.0000,335.2980,41.6358,260.5984,False,False,74.6996,1,almonds 41.6g
+Union,dish_1564427455,218.0000,354.2600,389.8052,466.7975,False,False,112.5375,3,olives 44.1g | chicken 100.0g | tomatoes 50.0g | onions 38.2g | grilled chicken 92.4g | cherry tomatoes 65.1g
+Union,dish_1562703345,58.0000,154.2800,38.5307,101.4515,False,False,52.8285,1,pizza 38.5g
+Union,dish_1560975572,159.0000,96.9900,233.0657,83.8695,True,False,13.1205,3,caesar salad 76.6g | broccoli 37.9g | lettuce 100.0g | tomatoes 16.2g | onions 1.1g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g
+Union,dish_1562700593,384.0000,385.7739,212.4990,255.7286,False,False,130.0453,23,cauliflower 69.8g | beef 61.1g | lettuce 22.1g | onions 4.6g | garlic 1.5g | mustard 0.3g | shallots 6.2g | olive oil 6.1g | vinegar 1.0g | salt 0.7g | pepper 0.1g | lime 1.3g | spinach (cooked) 4.0g | millet 13.8g | arugula 14.9g | lemon juice 0.8g | bok choy 4.2g
+Union,dish_1559841979,85.0000,39.2900,192.8757,99.0581,False,False,59.7681,2,broccoli 43.2g | orange 100.0g | mandarin oranges 49.7g
+Union,dish_1561662842,172.0000,263.1255,118.8302,162.3723,False,False,100.7532,17,chicken 63.6g | spinach (raw) 4.0g | carrot 20.0g | garlic 1.4g | shallots 0.2g | olive oil 3.7g | salt 0.6g | pepper 0.1g | cherry tomatoes 5.2g | wheat berry 12.9g | arugula 4.4g | rosemary 0.3g | thyme 0.4g | lemon juice 0.5g | basil 0.4g | parsley 0.9g | chive 0.2g
+Union,dish_1562168648,32.0000,41.5948,116.1346,44.6810,True,False,3.0862,5,lettuce 100.0g | cucumbers 9.7g | onions 2.4g | garlic 0.1g | olive oil 2.6g | vinegar 1.3g | salt 0.1g
+Union,dish_1558635618,334.0000,220.2540,421.6195,298.9499,False,False,78.6959,4,cauliflower 75.8g | white rice 46.9g | corn 50.0g | apple 118.8g | corn on the cob 63.8g | cherry tomatoes 66.3g
+Union,dish_1558373074,142.0000,73.8400,256.1450,151.1255,False,False,77.2855,1,apple 114.0g | ingr_ingr_0000000453 142.2g
+Union,dish_1562009894,200.0000,244.8072,354.1401,266.0002,True,False,21.1929,10,white rice 80.0g | mixed greens 22.1g | lettuce 150.0g | cucumbers 8.5g | onions 3.5g | garlic 0.3g | mustard 0.4g | olive oil 5.8g | chickpeas 30.0g | vinegar 2.6g | blueberries 3.3g | salt 0.3g | pepper 0.2g | quinoa 9.7g | cherry tomatoes 6.4g | arugula 21.7g | chard 9.4g
+Union,dish_1563996464,146.0000,100.4892,120.0250,110.6642,True,True,10.1750,10,cauliflower 69.1g | apple 2.6g | pecans 1.3g | garlic 0.3g | walnuts 1.2g | mustard 0.5g | shallots 1.3g | olive oil 6.4g | vinegar 1.5g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 25.0g | chard 6.8g | lemon juice 0.4g | parsley 1.0g
+Union,dish_1565020755,8.0000,43.2800,12.6236,67.1070,False,False,23.8270,1,bacon 12.6g
+Union,dish_1566851584,222.0000,286.2950,285.1515,579.6937,False,False,293.3987,2,caesar salad 79.8g | cheese pizza 55.3g | pizza 150.0g
+Union,dish_1566502505,275.0000,454.5174,239.8613,322.4063,False,True,132.1111,16,mixed greens 23.5g | cucumbers 5.2g | spinach (raw) 21.4g | carrot 1.8g | corn 20.0g | apple 7.2g | onions 5.4g | garlic 1.6g | olive oil 9.4g | vinegar 3.1g | corn on the cob 58.8g | salt 0.9g | pepper 0.2g | lime 1.0g | pork 47.5g | cherry tomatoes 2.9g | chard 8.7g | lemon juice 2.3g | parsley 0.8g | mustard greens 18.0g | chive 0.1g
+Union,dish_1560801020,250.0000,346.3400,492.0463,207.4674,False,False,138.8725,16,cauliflower 67.8g | squash 35.2g | mixed greens 22.2g | lettuce 17.3g | bell peppers 0.1g | spinach (raw) 15.9g | carrot 3.4g | onions 4.1g | artichokes 5.7g | garlic 0.7g | mustard 0.3g | shallots 1.0g | cabbage 250.0g | olive oil 6.8g | vinegar 1.8g | blueberries 2.5g | salt 0.5g | pepper 0.2g | lime 1.5g | quinoa 12.7g | beets 3.0g | cherry tomatoes 3.8g | wheat berry 12.1g | arugula 14.9g | chard 7.4g | thyme 0.2g | lemon juice 0.3g | parsley 0.4g | chive 0.2g
+Union,dish_1565034635,110.0000,124.0892,279.2556,190.4012,False,False,66.3120,15,mixed greens 30.2g | lettuce 21.7g | cucumbers 12.8g | spinach (raw) 150.0g | carrot 30.0g | onions 7.0g | garlic 0.4g | mustard 0.6g | olive oil 9.7g | vinegar 5.0g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 6.5g
+Union,dish_1559844272,80.0000,462.4800,43.0263,269.3014,False,False,193.1787,1,almonds 43.0g
+Union,dish_1558641253,110.0000,116.7100,164.8949,190.2718,False,False,73.5618,1,corn 100.0g | corn on the cob 64.9g
+Union,dish_1566414225,88.0000,125.1821,164.7783,147.7070,True,False,22.5249,2,onions 5.1g | garlic 0.7g | olive oil 1.0g | salt 0.2g | eggplant 50.0g | lime 0.9g | quinoa 100.0g | jalapenos 0.5g | arugula 4.6g | lemon juice 0.9g | cilantro 0.9g
+Union,dish_1563208459,161.0000,186.4859,162.8465,182.9186,True,True,3.5673,5,potatoes 50.0g | olive oil 2.1g | yam 36.7g | sweet potato 46.2g | chicken apple sausage 27.8g
+Union,dish_1568401167,228.0000,426.3600,350.0000,348.9000,True,False,77.4600,1,carrot 100.0g | tuna 250.0g
+Union,dish_1563565323,152.0000,229.5302,127.6599,130.6406,False,True,98.8896,15,mushroom 2.3g | corn 100.0g | onions 0.5g | garlic 0.2g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 12.8g | cream 1.4g | cherry tomatoes 3.4g | wheat berry 5.4g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+Union,dish_1559233627,12.0000,64.9200,13.0417,69.3295,True,True,4.4095,1,bacon 13.0g
+Union,dish_1558461792,233.0000,331.0000,310.1732,368.1137,True,False,37.1137,4,tomatoes 100.0g | spinach (raw) 20.0g | almonds 41.3g | grapes 65.1g | cherry tomatoes 83.8g
+Union,dish_1564773942,442.0000,491.9395,273.1454,294.6253,False,False,197.3142,18,brown rice 14.4g | broccoli 33.8g | chicken 57.6g | tomatoes 30.0g | pineapple 48.9g | onions 3.0g | garlic 0.6g | olive oil 3.3g | salt 0.2g | pepper 3.1g | salmon 59.4g | cherry tomatoes 17.6g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+Union,dish_1563220987,110.0000,224.9875,133.8163,204.1282,True,True,20.8593,10,chicken 100.0g | onions 4.8g | garlic 1.9g | olive oil 2.7g | salt 0.4g | pepper 1.1g | wheat berry 15.0g | arugula 5.2g | thyme 0.3g | lemon juice 1.4g | parsley 1.0g
+Union,dish_1558630288,11.0000,7.1060,100.0000,19.0000,False,False,11.8940,1,lettuce 100.0g
+Union,dish_1563566965,286.0000,370.8270,199.0791,262.1373,False,False,108.6897,14,carrot 8.1g | tofu 53.7g | apple 0.0g | onions 2.1g | garlic 0.2g | walnuts 2.2g | mustard 0.8g | olive oil 10.0g | chickpeas 50.0g | vinegar 3.2g | blueberries 5.8g | salt 0.5g | pepper 1.1g | cherry tomatoes 2.2g | cranberries 2.7g | arugula 24.3g | chard 12.0g | lemon juice 1.7g | parsley 0.7g | mustard greens 17.7g
+Union,dish_1565898402,229.0000,384.7992,297.0567,459.5027,True,False,74.7035,20,steak 48.1g | beef 58.2g | white rice 100.0g | bell peppers 6.1g | spinach (raw) 11.4g | green beans 32.6g | onions 6.5g | garlic 2.2g | shallots 6.6g | olive oil 2.3g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.1g | millet 13.3g | lemon juice 1.4g | cilantro 0.9g | bok choy 1.0g
+Union,dish_1564687013,224.0000,330.8409,142.4670,305.9333,True,False,24.9075,16,steak 44.0g | beef 55.3g | white rice 8.3g | kale 0.6g | onions 2.2g | garlic 0.9g | shallots 5.3g | olive oil 2.3g | vinegar 0.3g | chili 1.0g | salt 0.2g | jalapenos 0.7g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.1g | lemon juice 1.1g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+Union,dish_1566838286,145.0000,72.5000,69.9135,38.3825,False,False,34.1175,1,pineapple 69.9g
+Union,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Union,dish_1560526530,242.0000,245.2807,322.0360,174.1957,False,False,71.0850,17,mixed greens 23.9g | cucumbers 11.1g | tomatoes 50.0g | spinach (raw) 100.0g | pineapple 56.9g | radishes 8.0g | garlic 0.3g | mustard 0.6g | olive oil 7.3g | vinegar 3.7g | salt 0.3g | eggplant 60.0g
+Union,dish_1561739265,308.0000,292.0400,649.6013,470.9087,False,False,178.8687,5,potatoes 200.0g | berries 75.1g | broccoli 63.9g | egg whites 195.4g | olive oil 5.7g | yam 45.7g | sweet potato 63.8g
+Union,dish_1559849466,262.0000,467.6130,172.0169,333.8013,False,False,133.8118,2,almonds 40.0g | pears 132.0g
+Union,dish_1562788506,108.0000,114.5880,162.3468,187.1631,False,False,72.5751,1,corn 100.0g | corn on the cob 62.3g
+Union,dish_1562690886,37.0000,20.6117,48.3389,24.0437,True,False,3.4320,2,broccoli 47.9g | olive oil 0.5g
+Union,dish_1561147967,85.0000,177.9800,236.6064,457.3276,False,False,279.3475,11,cheese pizza 46.0g | mixed greens 22.2g | lettuce 16.3g | cucumbers 7.2g | bell peppers 4.9g | spinach (raw) 21.3g | onions 2.7g | garlic 0.2g | mustard 0.4g | olive oil 5.5g | vinegar 2.8g | salt 0.2g | pepper 0.0g | lime 0.5g | pizza 100.0g | cherry tomatoes 6.4g
+Union,dish_1567007719,42.0000,14.2800,68.2750,25.2618,False,False,10.9818,1,cantaloupe 68.3g
+Union,dish_1563984296,871.0000,436.3371,826.7591,646.5192,False,True,210.1821,6,white rice 100.0g | chicken 150.0g | cantaloupe 72.0g | pineapple 69.6g | egg whites 204.4g | olive oil 3.1g | eggplant 80.0g | sweet potato 68.2g | salsa 79.5g
+Union,dish_1565896662,57.0000,19.3800,37.8128,65.6488,False,False,46.2688,2,cucumbers 8.7g | carrot 10.0g | radishes 7.9g | garlic 0.3g | mustard 0.5g | olive oil 6.4g | vinegar 3.7g | salt 0.2g
+Union,dish_1564689168,339.0000,352.9470,368.2582,298.3216,True,True,54.6254,22,broccoli 47.2g | cucumbers 9.9g | spinach (raw) 32.9g | tofu 100.0g | kale 15.5g | onions 5.4g | garlic 0.5g | mustard 0.7g | olive oil 12.5g | chickpeas 0.0g | vinegar 4.4g | pears 52.6g | salt 0.4g | pepper 6.3g | lime 2.5g | cherry tomatoes 7.6g | arugula 21.3g | lemon juice 4.0g | tatsoi 24.8g | cilantro 1.4g | parsley 0.9g | mustard greens 17.4g
+Union,dish_1561654346,84.0000,79.1955,97.0010,75.3841,True,True,3.8114,9,brussels sprouts 49.7g | mixed greens 21.4g | cucumbers 9.5g | garlic 0.4g | mustard 0.3g | olive oil 4.3g | vinegar 2.2g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.0g
+Average grams,dish_1558639482,29.0000,30.7690,58.3679,71.2088,False,False,40.4398,1,corn on the cob 58.4g
+Average grams,dish_1562963246,122.0000,324.3980,123.5518,325.3641,True,True,0.9662,1,cheese pizza 52.2g | pizza 71.4g
+Average grams,dish_1562776428,66.0000,33.6998,56.1323,34.4791,True,True,0.7793,4,brussels sprouts 55.1g | olive oil 0.6g | salt 0.4g | pepper 0.0g
+Average grams,dish_1565810969,20.0000,4.6000,145.2748,44.7443,False,False,40.1443,1,mixed greens 43.6g | spinach (raw) 101.7g
+Average grams,dish_1558376874,58.0000,335.2980,25.8179,161.5942,False,False,173.7038,1,almonds 25.8g
+Average grams,dish_1564427455,218.0000,354.2600,227.7547,277.2205,False,True,77.0395,3,olives 32.1g | onions 38.2g | grilled chicken 92.4g | cherry tomatoes 65.1g
+Average grams,dish_1562703345,58.0000,154.2800,69.2654,182.3757,True,True,28.0957,1,pizza 69.3g
+Average grams,dish_1560975572,159.0000,96.9900,139.1239,67.3655,False,True,29.6245,3,caesar salad 76.6g | broccoli 43.9g | tomatoes 16.2g | onions 1.1g | garlic 0.2g | olive oil 0.6g | vinegar 0.4g | salt 0.1g
+Average grams,dish_1562700593,384.0000,385.7739,202.5758,252.7616,False,False,133.0124,23,cauliflower 59.9g | beef 61.1g | lettuce 22.1g | onions 4.6g | garlic 1.5g | mustard 0.3g | shallots 6.2g | olive oil 6.1g | vinegar 1.0g | salt 0.7g | pepper 0.1g | lime 1.3g | spinach (cooked) 4.0g | millet 13.8g | arugula 14.9g | lemon juice 0.8g | bok choy 4.2g
+Average grams,dish_1559841979,85.0000,39.2900,96.2680,47.9557,False,True,8.6657,2,broccoli 46.6g | mandarin oranges 49.7g
+Average grams,dish_1561662842,172.0000,263.1255,142.0129,220.8301,True,True,42.2954,17,chicken 106.8g | spinach (raw) 4.0g | garlic 1.4g | shallots 0.2g | olive oil 3.7g | salt 0.6g | pepper 0.1g | cherry tomatoes 5.2g | wheat berry 12.9g | arugula 4.4g | rosemary 0.3g | thyme 0.4g | lemon juice 0.5g | basil 0.4g | parsley 0.9g | chive 0.2g
+Average grams,dish_1562168648,32.0000,41.5948,16.1346,25.6810,False,False,15.9138,5,cucumbers 9.7g | onions 2.4g | garlic 0.1g | olive oil 2.6g | vinegar 1.3g | salt 0.1g
+Average grams,dish_1558635618,334.0000,220.2540,425.8556,289.5261,False,False,69.2721,4,cauliflower 87.9g | white rice 73.5g | apple 134.4g | corn on the cob 63.8g | cherry tomatoes 66.3g
+Average grams,dish_1558373074,142.0000,73.8400,274.1593,161.7540,False,False,87.9140,1,apple 132.0g | ingr_ingr_0000000453 142.2g
+Average grams,dish_1562009894,200.0000,244.8072,94.1401,86.8802,False,False,157.9271,10,mixed greens 22.1g | cucumbers 8.5g | onions 3.5g | garlic 0.3g | mustard 0.4g | olive oil 5.8g | vinegar 2.6g | blueberries 3.3g | salt 0.3g | pepper 0.2g | quinoa 9.7g | cherry tomatoes 6.4g | arugula 21.7g | chard 9.4g
+Average grams,dish_1563996464,146.0000,100.4892,147.9308,119.6076,True,True,19.1184,10,cauliflower 59.6g | apple 2.6g | pecans 1.3g | garlic 0.3g | walnuts 1.2g | mustard 0.5g | shallots 1.3g | olive oil 6.4g | vinegar 1.5g | blueberries 2.0g | salt 0.4g | pepper 0.0g | arugula 62.5g | chard 6.8g | lemon juice 0.4g | parsley 1.0g
+Average grams,dish_1565020755,8.0000,43.2800,11.3118,60.1335,False,False,16.8535,1,bacon 11.3g
+Average grams,dish_1566851584,222.0000,286.2950,155.2342,194.5641,False,False,91.7309,2,caesar salad 99.9g | cheese pizza 55.3g
+Average grams,dish_1566502505,275.0000,454.5174,260.4320,364.8039,True,True,89.7135,16,mixed greens 23.5g | cucumbers 5.2g | spinach (raw) 35.7g | carrot 1.8g | apple 7.2g | onions 5.4g | garlic 1.6g | olive oil 9.4g | vinegar 3.1g | corn on the cob 58.8g | salt 0.9g | pepper 0.2g | lime 1.0g | pork 73.7g | cherry tomatoes 2.9g | chard 8.7g | lemon juice 2.3g | parsley 0.8g | mustard greens 18.0g | chive 0.1g
+Average grams,dish_1560801020,250.0000,346.3400,326.7801,215.2949,False,False,131.0451,16,cauliflower 108.9g | squash 35.2g | mixed greens 22.2g | lettuce 17.3g | bell peppers 0.1g | spinach (raw) 15.9g | carrot 3.4g | onions 4.1g | artichokes 5.7g | garlic 0.7g | mustard 0.3g | shallots 1.0g | olive oil 6.8g | vinegar 1.8g | blueberries 2.5g | salt 0.5g | pepper 0.2g | lime 1.5g | quinoa 56.4g | beets 3.0g | cherry tomatoes 3.8g | wheat berry 12.1g | arugula 14.9g | chard 7.4g | thyme 0.2g | lemon juice 0.3g | parsley 0.4g | chive 0.2g
+Average grams,dish_1565034635,110.0000,124.0892,99.2556,132.3812,True,True,8.2920,15,mixed greens 30.2g | lettuce 21.7g | cucumbers 12.8g | onions 7.0g | garlic 0.4g | mustard 0.6g | olive oil 9.7g | vinegar 5.0g | salt 0.2g | vinaigrette 5.1g | cherry tomatoes 6.5g
+Average grams,dish_1559844272,80.0000,462.4800,71.5131,447.6007,True,True,14.8793,1,almonds 71.5g
+Average grams,dish_1558641253,110.0000,116.7100,64.8949,79.1718,False,False,37.5382,1,corn on the cob 64.9g
+Average grams,dish_1566414225,88.0000,125.1821,27.2388,19.4533,False,False,105.7289,2,onions 17.5g | garlic 0.7g | olive oil 1.0g | salt 0.2g | lime 0.9g | jalapenos 0.5g | arugula 4.6g | lemon juice 0.9g | cilantro 0.9g
+Average grams,dish_1563208459,161.0000,186.4859,139.7315,164.9013,True,True,21.5847,5,olive oil 2.1g | yam 36.7g | sweet potato 73.1g | chicken apple sausage 27.8g
+Average grams,dish_1568401167,228.0000,426.3600,0.0000,0.0000,False,False,426.3600,1,
+Average grams,dish_1563565323,152.0000,229.5302,27.6599,19.5406,False,False,209.9896,15,mushroom 2.3g | onions 0.5g | garlic 0.2g | shallots 0.2g | olive oil 0.4g | salt 0.3g | pepper 0.0g | eggplant 12.8g | cream 1.4g | cherry tomatoes 3.4g | wheat berry 5.4g | arugula 0.2g | rosemary 0.1g | thyme 0.1g | lemon juice 0.1g | basil 0.1g | parsley 0.1g | chive 0.1g
+Average grams,dish_1559233627,12.0000,64.9200,56.5208,300.4648,False,False,235.5448,1,bacon 56.5g
+Average grams,dish_1558461792,233.0000,331.0000,211.9967,366.5230,True,True,35.5230,4,almonds 45.6g | grapes 82.5g | cherry tomatoes 83.8g
+Average grams,dish_1564773942,442.0000,491.9395,278.0171,322.6201,False,False,169.3195,18,brown rice 14.4g | broccoli 46.9g | chicken 78.8g | pineapple 49.4g | onions 3.0g | garlic 0.6g | olive oil 3.3g | salt 0.2g | pepper 3.1g | salmon 59.4g | cherry tomatoes 17.6g | arugula 0.0g | thyme 0.1g | lemon juice 1.3g
+Average grams,dish_1563220987,110.0000,224.9875,33.8163,47.7282,False,False,177.2593,10,onions 4.8g | garlic 1.9g | olive oil 2.7g | salt 0.4g | pepper 1.1g | wheat berry 15.0g | arugula 5.2g | thyme 0.3g | lemon juice 1.4g | parsley 1.0g
+Average grams,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Average grams,dish_1563566965,286.0000,370.8270,252.0220,244.3814,False,True,126.4456,14,carrot 54.0g | tofu 76.8g | apple 0.0g | onions 26.1g | garlic 10.1g | walnuts 2.2g | mustard 0.8g | olive oil 10.0g | vinegar 3.2g | blueberries 5.8g | salt 0.5g | pepper 1.1g | cherry tomatoes 2.2g | cranberries 2.7g | arugula 24.3g | chard 12.0g | lemon juice 1.7g | parsley 0.7g | mustard greens 17.7g
+Average grams,dish_1565898402,229.0000,384.7992,220.7504,342.5562,True,True,42.2431,20,steak 48.1g | beef 58.2g | bell peppers 6.1g | spinach (raw) 11.4g | green beans 56.3g | onions 6.5g | garlic 2.2g | shallots 6.6g | olive oil 2.3g | vinegar 0.5g | chili 0.5g | salt 0.4g | lime 0.5g | jalapenos 1.6g | spinach (cooked) 3.1g | millet 13.3g | lemon juice 1.4g | cilantro 0.9g | bok choy 1.0g
+Average grams,dish_1564687013,224.0000,330.8409,170.4635,381.8037,True,True,50.9629,16,steak 72.0g | beef 55.3g | white rice 8.3g | kale 0.6g | onions 2.2g | garlic 0.9g | shallots 5.3g | olive oil 2.3g | vinegar 0.3g | chili 1.0g | salt 0.2g | jalapenos 0.7g | orange juice 0.7g | soy sauce 0.5g | spinach (cooked) 3.7g | millet 14.1g | lemon juice 1.1g | cilantro 0.4g | bok choy 0.1g | green onions 0.8g
+Average grams,dish_1566838286,145.0000,72.5000,84.9567,46.6412,False,False,25.8588,1,pineapple 85.0g
+Average grams,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Average grams,dish_1560526530,242.0000,245.2807,123.6013,115.1551,False,False,130.1257,17,mixed greens 23.9g | cucumbers 11.1g | pineapple 68.4g | radishes 8.0g | garlic 0.3g | mustard 0.6g | olive oil 7.3g | vinegar 3.7g | salt 0.3g
+Average grams,dish_1561739265,308.0000,292.0400,460.7642,319.3064,True,False,27.2664,5,berries 75.1g | broccoli 81.9g | egg whites 195.4g | olive oil 5.7g | yam 45.7g | sweet potato 56.9g
+Average grams,dish_1559849466,262.0000,467.6130,236.0084,543.1506,True,True,75.5376,2,almonds 70.0g | pears 166.0g
+Average grams,dish_1562788506,108.0000,114.5880,62.3468,76.0631,False,False,38.5249,1,corn on the cob 62.3g
+Average grams,dish_1562690886,37.0000,20.6117,99.4098,45.0849,False,False,24.4732,2,broccoli 98.9g | olive oil 0.5g
+Average grams,dish_1561147967,85.0000,177.9800,136.6064,194.0276,True,False,16.0475,11,cheese pizza 46.0g | mixed greens 22.2g | lettuce 16.3g | cucumbers 7.2g | bell peppers 4.9g | spinach (raw) 21.3g | onions 2.7g | garlic 0.2g | mustard 0.4g | olive oil 5.5g | vinegar 2.8g | salt 0.2g | pepper 0.0g | lime 0.5g | cherry tomatoes 6.4g
+Average grams,dish_1567007719,42.0000,14.2800,68.2750,25.2618,False,False,10.9818,1,cantaloupe 68.3g
+Average grams,dish_1563984296,871.0000,436.3371,501.9391,265.7429,False,False,170.5941,6,cantaloupe 72.0g | pineapple 74.8g | egg whites 204.4g | olive oil 3.1g | sweet potato 68.2g | salsa 79.5g
+Average grams,dish_1565896662,57.0000,19.3800,27.8128,61.1088,False,False,41.7288,2,cucumbers 8.7g | radishes 7.9g | garlic 0.3g | mustard 0.5g | olive oil 6.4g | vinegar 3.7g | salt 0.2g
+Average grams,dish_1564689168,339.0000,352.9470,486.8144,446.2861,False,False,93.3391,22,broccoli 47.2g | cucumbers 45.0g | spinach (raw) 91.5g | kale 15.5g | onions 5.4g | garlic 0.5g | mustard 0.7g | olive oil 12.5g | chickpeas 125.0g | vinegar 4.4g | pears 52.6g | salt 0.4g | pepper 6.3g | lime 2.5g | cherry tomatoes 7.6g | arugula 21.3g | lemon juice 4.0g | tatsoi 24.8g | cilantro 1.4g | parsley 0.9g | mustard greens 17.4g
+Average grams,dish_1561654346,84.0000,79.1955,236.4806,126.9551,False,False,47.7596,9,brussels sprouts 74.8g | mixed greens 135.7g | cucumbers 9.5g | garlic 0.4g | mustard 0.3g | olive oil 4.3g | vinegar 2.2g | salt 0.3g | pepper 0.1g | cherry tomatoes 9.0g
+Intersection,dish_1558639482,29.0000,30.7690,0.0000,0.0000,False,False,30.7690,1,
+Intersection,dish_1562963246,122.0000,324.3980,42.7961,112.6821,False,False,211.7159,1,pizza 42.8g
+Intersection,dish_1562776428,66.0000,33.6998,0.0000,0.0000,False,False,33.6998,4,
+Intersection,dish_1565810969,20.0000,4.6000,53.3999,15.8064,False,False,11.2064,1,spinach (raw) 53.4g
+Intersection,dish_1558376874,58.0000,335.2980,41.6358,260.5984,False,False,74.6996,1,almonds 41.6g
+Intersection,dish_1564427455,218.0000,354.2600,44.1010,54.9939,False,False,299.2661,3,olives 44.1g
+Intersection,dish_1562703345,58.0000,154.2800,38.5307,101.4515,False,False,52.8285,1,pizza 38.5g
+Intersection,dish_1560975572,159.0000,96.9900,37.8835,15.6080,False,False,81.3820,3,broccoli 37.9g
+Intersection,dish_1562700593,384.0000,385.7739,69.8465,20.8841,False,False,364.8898,23,cauliflower 69.8g
+Intersection,dish_1559841979,85.0000,39.2900,43.2155,17.8048,False,False,21.4852,2,broccoli 43.2g
+Intersection,dish_1561662842,172.0000,263.1255,63.6345,99.5244,False,False,163.6011,17,chicken 63.6g
+Intersection,dish_1562168648,32.0000,41.5948,0.0000,0.0000,False,False,41.5948,5,
+Intersection,dish_1558635618,334.0000,220.2540,241.5278,151.6476,False,False,68.6064,4,cauliflower 75.8g | white rice 46.9g | apple 118.8g
+Intersection,dish_1558373074,142.0000,73.8400,113.9713,67.2430,True,True,6.5970,1,apple 114.0g
+Intersection,dish_1562009894,200.0000,244.8072,0.0000,0.0000,False,False,244.8072,10,
+Intersection,dish_1563996464,146.0000,100.4892,94.1884,28.5631,False,False,71.9261,10,cauliflower 69.1g | arugula 25.0g
+Intersection,dish_1565020755,8.0000,43.2800,12.6236,67.1070,False,False,23.8270,1,bacon 12.6g
+Intersection,dish_1566851584,222.0000,286.2950,79.8347,39.0392,False,False,247.2558,2,caesar salad 79.8g
+Intersection,dish_1566502505,275.0000,454.5174,68.8587,115.5648,False,False,338.9525,16,spinach (raw) 21.4g | pork 47.5g
+Intersection,dish_1560801020,250.0000,346.3400,80.5324,35.3950,False,False,310.9449,16,cauliflower 67.8g | quinoa 12.7g
+Intersection,dish_1565034635,110.0000,124.0892,0.0000,0.0000,False,False,124.0892,15,
+Intersection,dish_1559844272,80.0000,462.4800,43.0263,269.3014,False,False,193.1787,1,almonds 43.0g
+Intersection,dish_1558641253,110.0000,116.7100,0.0000,0.0000,False,False,116.7100,1,
+Intersection,dish_1566414225,88.0000,125.1821,5.0789,2.0976,False,False,123.0845,2,onions 5.1g
+Intersection,dish_1563208459,161.0000,186.4859,46.2299,35.1347,False,False,151.3513,5,sweet potato 46.2g
+Intersection,dish_1568401167,228.0000,426.3600,0.0000,0.0000,False,False,426.3600,1,
+Intersection,dish_1563565323,152.0000,229.5302,0.0000,0.0000,False,False,229.5302,15,
+Intersection,dish_1559233627,12.0000,64.9200,13.0417,69.3295,True,True,4.4095,1,bacon 13.0g
+Intersection,dish_1558461792,233.0000,331.0000,106.3530,308.2915,True,False,22.7085,4,almonds 41.3g | grapes 65.1g
+Intersection,dish_1564773942,442.0000,491.9395,140.2566,130.8005,False,False,361.1391,18,broccoli 33.8g | chicken 57.6g | pineapple 48.9g
+Intersection,dish_1563220987,110.0000,224.9875,0.0000,0.0000,False,False,224.9875,10,
+Intersection,dish_1558630288,11.0000,7.1060,0.0000,0.0000,False,False,7.1060,1,
+Intersection,dish_1563566965,286.0000,370.8270,64.1143,49.3817,False,False,321.4453,14,carrot 8.1g | tofu 53.7g | onions 2.1g | garlic 0.2g
+Intersection,dish_1565898402,229.0000,384.7992,32.6125,11.7731,False,False,373.0261,20,green beans 32.6g
+Intersection,dish_1564687013,224.0000,330.8409,44.0071,119.2593,False,False,211.5816,16,steak 44.0g
+Intersection,dish_1566838286,145.0000,72.5000,69.9135,38.3825,False,False,34.1175,1,pineapple 69.9g
+Intersection,dish_1557936645,36.0000,11.8800,0.0000,0.0000,False,False,11.8800,1,
+Intersection,dish_1560526530,242.0000,245.2807,56.8695,31.2213,False,False,214.0594,17,pineapple 56.9g
+Intersection,dish_1561739265,308.0000,292.0400,127.6742,74.8046,False,False,217.2354,5,broccoli 63.9g | sweet potato 63.8g
+Intersection,dish_1559849466,262.0000,467.6130,172.0169,333.8013,False,False,133.8118,2,almonds 40.0g | pears 132.0g
+Intersection,dish_1562788506,108.0000,114.5880,0.0000,0.0000,False,False,114.5880,1,
+Intersection,dish_1562690886,37.0000,20.6117,47.8583,19.7176,True,False,0.8941,2,broccoli 47.9g
+Intersection,dish_1561147967,85.0000,177.9800,0.0000,0.0000,False,False,177.9800,11,
+Intersection,dish_1567007719,42.0000,14.2800,0.0000,0.0000,False,False,14.2800,1,
+Intersection,dish_1563984296,871.0000,436.3371,69.6402,38.2324,False,False,398.1046,6,pineapple 69.6g
+Intersection,dish_1565896662,57.0000,19.3800,0.0000,0.0000,False,False,19.3800,2,
+Intersection,dish_1564689168,339.0000,352.9470,42.8874,10.9710,False,False,341.9760,22,cucumbers 9.9g | spinach (raw) 32.9g | chickpeas 0.0g
+Intersection,dish_1561654346,84.0000,79.1955,71.0408,33.1580,False,True,46.0374,9,brussels sprouts 49.7g | mixed greens 21.4g

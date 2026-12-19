@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plate · Local food log</title>
+<style>
+:root{--ink:#173d35;--deep:#133e33;--cream:#f6f6f0;--line:#dce3db;--muted:#62746d;--lime:#dcf5ae;--green:#14674c;--rust:#9a4c16}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+header,.row,.tools,.tabs,.logo,.status,.pairbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;padding:17px 4.5vw;background:white;border-bottom:1px solid var(--line)}
+.logo{letter-spacing:-1px;font-size:25px;font-weight:730;gap:9px}.logo small{letter-spacing:0;font-weight:450;border-left:1px solid var(--line);padding-left:12px;margin-left:5px;font-size:13px}
+small,.muted,.sub{font-size:13px;color:var(--muted)}.status{gap:7px;font-size:13px}.dot{width:8px;height:8px;background:#38a368;border-radius:50%}.off{background:#d1833e}
+button,.pick,select,input{font:inherit;border:1px solid #cfdad2;border-radius:10px;background:white;color:var(--deep);padding:9px 14px;max-width:100%}
+button,.pick{cursor:pointer;font-weight:600;font-size:14px}button:hover,.pick:hover,select:hover{border-color:var(--green);background:#f3f9f1}button:disabled{opacity:.43;cursor:default}
+.primary,.pick{background:var(--green);color:white;border-color:transparent}.primary:hover,.pick:hover{background:var(--deep)}.tiny{font-size:13px;padding:6px 10px;border-radius:8px}
+input,select{min-width:0;font-size:14px}input[type=number]{width:93px}a{color:inherit}main{max-width:1350px;padding:30px 4vw 50px;margin:auto}
+.tabs{gap:4px;background:#e7ece5;border-radius:12px;padding:4px}.tabs button{background:transparent;border:none;border-radius:9px;padding:7px 16px}.tabs .on{background:white;box-shadow:0 1px 3px #0c302416}
+h1,h2,h3,p{margin:0}h1{font-weight:650;letter-spacing:-1.3px;font-size:32px}h2{font-size:20px;letter-spacing:-.55px}h3{font-size:16px}.spread{justify-content:space-between}.tag{font-size:12px;padding:4px 9px;border-radius:20px;background:#e6f4e9;display:inline-block;color:#216443;font-weight:600}.review,.block{color:var(--rust);background:#fff0de}
+.board{display:grid;grid-template-columns:minmax(216px,26%) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
+.panel,.entry{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden}.pad{padding:20px}.entry{padding:15px;margin-top:10px;border-radius:13px}.aside{padding:16px}
+.wide{width:100%;display:block;text-align:center}.eyebrow{text-transform:uppercase;font-weight:680;font-size:11px;letter-spacing:1.4px;color:var(--muted)}.stack>*+*{margin-top:14px}
+#queue{max-height:560px;overflow:auto}.thumb{width:47px;height:47px;border-radius:9px;background:#ebefe9;object-fit:cover;flex:none}.q{display:flex;gap:11px;align-items:center;width:100%;text-align:left;margin:7px 0;padding:9px;border:1px solid transparent;font-weight:550}
+.q small{display:block;font-size:12px;font-weight:450}.q.chosen{background:#edf7ec;border-color:#89b095}.q span{min-width:0;overflow-wrap:anywhere}
+.drop{display:grid;place-items:center;min-height:415px;padding:44px;text-align:center;background:radial-gradient(ellipse at 50% 37%,#eff6e6,white 68%);border:1px dashed #b5c8b8;border-radius:18px}
+.drop h2{font-size:27px;letter-spacing:-.9px}.drop p{max-width:400px;margin:8px auto 22px}.drop .pick{padding:12px 20px}
+.preview{width:100%;max-height:300px;object-fit:contain;display:block;background:#eef0e9;border-radius:12px}.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:center}
+.nutrients{display:grid;grid-template-columns:repeat(3,1fr);gap:13px 8px;margin:12px 0}.nut b{display:block;font-size:17px;font-weight:620}.nut small{display:block;font-size:12px}
+.total{background:var(--deep);color:white;padding:22px;border-radius:16px}.total small,.total .sub,.total .eyebrow{color:#c7dcd0}.total .nut b{color:white}
+.big{letter-spacing:-1px;font-size:37px;font-weight:630;line-height:1.2}.total .big{color:var(--lime)}.divider{border-top:1px solid var(--line);margin:15px 0}
+.notice{background:#fff3dc;padding:12px 15px;border-radius:11px;font-size:14px;color:#854209}.good{background:#e7f4e5;color:#176349}
+summary{cursor:pointer;color:var(--green);font-weight:570;font-size:14px}details{margin-top:12px}details p{font-size:13px;color:var(--muted);margin:8px 0}
+code,pre{font:12px/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:13px;background:#f3f6f0;border-radius:10px;max-height:300px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;text-align:right}td,th{padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-weight:570}td:first-child,th:first-child{text-align:left}
+.scroll{overflow:auto}.tools{gap:7px;margin-top:9px}.smallnum{font-size:18px;font-weight:640}.badge{font-size:12px;display:block;border-radius:8px;background:#ebf1e8;padding:8px 11px;color:var(--green)}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:13px 19px;background:var(--deep);color:white;max-width:min(90%,670px);border-radius:12px;box-shadow:0 3px 12px #203a2726;z-index:9}
+[hidden]{display:none!important}.pairbar{padding:14px;background:#f0f5ed;border-radius:12px;margin:12px 0}.gap{margin-top:16px}.tinyline{height:4px;background:#e6ece3;border-radius:4px;margin-top:9px;overflow:hidden}.tinyline b{height:100%;display:block;background:var(--green)}
+select{max-width:100%}.flex{flex:1;min-width:150px}.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.summarygrid{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:20px}
+@media(max-width:850px){.hero,.summarygrid{grid-template-columns:1fr}.board{grid-template-columns:215px minmax(0,1fr)}.logo small{display:none}.status{font-size:12px}.pad{padding:14px}}
+@media(max-width:660px){.board{grid-template-columns:1fr}#queue{display:flex;max-width:100%}.q{min-width:152px}.drop{min-height:280px;padding:20px}header{gap:8px}h1{font-size:26px}.status{order:3;width:100%}main{padding-top:19px}.tabs button{padding:6px 10px}.aside{padding:13px}.controls{gap:5px}}
+</style></head>
+<body>
+<header>
+<div class="logo"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#14674c"/><circle cx="18" cy="18" r="11" fill="none" stroke="#ddf3b7" stroke-width="2"/><path d="M18 7v11l9 6M18 18l-9 6" stroke="#ddf3b7" stroke-width="2"/></svg>Plate<small>B glasses food log</small></div>
+<nav class="tabs"><button id="capture" class="on" onclick="tab(0)">Meals</button><button id="history" onclick="tab(1)">Food log</button></nav>
+<div class="status"><span class="dot" id="dot"></span><span id="status">Checking local model</span> · ₹0 API</div>
+</header>
+<main>
+<div class="row spread"><div><h1 id="title">Log a meal</h1><p id="subtitle" class="muted">Review each estimate before saving.</p></div><div class="row"><div id="clock" class="muted"></div><button id="demo" onclick="demo()">Start 5 min demo</button></div></div>
+<div id="banner" class="notice gap" hidden></div>
+<section id="capturepane" class="board">
+<aside class="stack">
+<div class="panel aside stack"><label class="pick wide" for="files" tabindex="0" onkeydown="if(event.key==='Enter')files.click()">＋ Add photos</label><input type="file" id="files" accept="image/jpeg,image/png,image/webp" multiple hidden>
+<div class="row spread"><span class="eyebrow">Photo queue</span><small id="counter">0 photos</small></div>
+<label class="sub"><input type="checkbox" id="judge" onchange="render()"> Pair views for judging</label>
+<div id="queue"></div><div id="progress" class="sub">Choose one still or up to 12 photos. Each is processed separately.</div>
+</div>
+<div class="panel aside stack"><div class="row spread"><h3>Today</h3><span id="saved" class="tag"></span></div><div class="big" id="daily">—</div><p id="todaytext" class="muted"></p><button class="wide" onclick="tab(1)">View food log →</button></div>
+<div class="panel aside"><details style="margin:0"><summary>Run details</summary><pre id="machine"></pre><button class="tiny" onclick="exportRun()">Export traces</button></details></div>
+</aside>
+<article id="work"></article>
+</section>
+<section id="log" class="stack gap" hidden></section>
+</main><div id="toast" role="status" hidden></div>
+<script>
+const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+let cfg,state,rows=[],active=0,working=false,busy=false,started=0,ended=0,demostart=0,toastTimer,lastGuard,tabIndex=0
+const labels=['Energy','Protein','Carbs','Fat','Fibre','Iron','Calcium','Sodium','Vitamin C'],units=['kcal','g','g','g','g','mg','mg','mg','mg']
+const places={tl:'Top left',tc:'Top centre',tr:'Top right',ml:'Middle left',mc:'Centre',mr:'Middle right',bl:'Bottom left',bc:'Bottom centre',br:'Bottom right'}
+const fmt=(v,n=1)=>v==null?'—':Number(v.toFixed(n)).toLocaleString('en-IN',{maximumFractionDigits:n}),sec=x=>(x/1000).toFixed(2)+' s'
+async function api(route,body){
+ const r=await fetch('/'+route,body?{method:'POST',headers:{'X-Meal':'local'},body:body instanceof File?body:JSON.stringify(body)}:{})
+ const data=await r.json()
+ if(!r.ok)throw Error(data.result?.reason||'Local request failed')
+ return data
+}
+function toast(s){clearTimeout(toastTimer);$('toast').textContent=s;$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,4500)}
+function stats(t,full=false){return '<div class="nutrients">'+cfg.keys.map((k,j)=>'<div class="nut"><small>'+labels[j]+'</small><b>'+fmt(t?.[k],j?2:0)+' '+units[j]+'</b></div>').join('')+'</div>'}
+async function refresh(){
+ state=await api('state')
+ let d=state.day,n=d.meals.length
+ $('saved').textContent=n+' meal'+(n===1?'':'s')
+ $('daily').textContent=n?fmt(d.totals.kcal,0)+' kcal':'—'
+ $('todaytext').textContent=n?fmt(d.totals.protein_g)+' g protein · '+fmt(d.totals.carb_g)+' g carbs':'No meals logged yet.'
+ if(tabIndex)historyView()
+}
+function tab(k){
+ tabIndex=k
+ $('capturepane').hidden=!!k;$('log').hidden=!k
+ $('capture').className=k?'':'on';$('history').className=k?'on':''
+ $('title').textContent=k?'Your food log':'Log a meal'
+ $('subtitle').textContent=k?'Latest saved revision of each meal · India time':'Review each estimate before saving.'
+ if(k)historyView();else render()
+}
+function historyView(){
+ let d=state.day
+ $('log').innerHTML='<div class="summarygrid"><div class="total"><div class="eyebrow">Today · '+d.date+'</div>'+stats(d.meals.length?d.totals:null)+'</div><div class="panel pad stack"><h2>'+d.meals.length+' meals logged</h2><p>'+esc(d.insight||'Log your first meal to see the largest source of protein.')+'</p><small>Only accepted entries count. Blank days have no entries.</small></div></div>'+
+ '<div class="panel pad"><h2>Saved meals</h2>'+d.meals.map((m,i)=>'<div class="row spread entry"><div><b>'+m.entry.items.map(x=>esc(x.dish)).join(' · ')+'</b><br><small>Revision '+m.revision+' · '+fmt(m.entry.totals.kcal,0)+' kcal</small></div><button onclick="openMeal('+i+')">Review or edit</button></div>').join('')+'</div>'+
+ '<div class="panel pad"><h2>Last seven days</h2><div class="scroll"><table><tr><th>Date</th>'+labels.map((v,i)=>'<th>'+v+' ('+units[i]+')</th>').join('')+'</tr>'+state.week.map(r=>'<tr><td>'+r.date+'</td>'+cfg.keys.map(k=>'<td>'+fmt(r.totals?.[k])+'</td>').join('')+'</tr>').join('')+'</table></div></div>'
+}
+function openMeal(i){
+ let m=state.day.meals[i],n=rows.findIndex(r=>r.entry?.id===m.entry.id)
+ if(n<0){n=rows.length;rows.push({entry:m.entry,revision:m.revision,stamp:0,archived:true})}
+ Object.assign(rows[n],{revision:m.revision,entry:m.entry});active=n;tab(0)
+}
+function demo(){
+ if(working)return toast('Wait for the current queue.')
+ if(demostart)return toast('Demo timer is already running.')
+ rows.forEach(r=>{if(r.url)URL.revokeObjectURL(r.url)})
+ rows=[];active=0;started=ended=0;demostart=Date.now();$('judge').checked=true;$('demo').hidden=true;tab(0);timer()
+}
+function timer(){
+ if(!state)return
+ const passed=demostart?(Date.now()-demostart)/1000:0
+ if(demostart){let left=Math.max(0,Math.ceil(300-passed))
+ $('clock').textContent=left?Math.floor(left/60)+':'+String(left%60).padStart(2,'0')+' demo left':'5 min budget exceeded'
+ if(!left)$('clock').style.color='#a44018'
+ }else if(state.deadline.event_day){const now=new Date(Date.now()+19800000);let left=16*60+30-now.getUTCHours()*60-now.getUTCMinutes()
+ $('clock').textContent=left>0?left+' min to submission':'Submission window closed'}
+}
+function queue(){
+ let done=rows.filter(r=>r.entry||r.error).length
+ $('counter').textContent=done+' / '+rows.length
+ $('queue').innerHTML=rows.map((r,n)=>'<button onclick="selectRow('+n+')" class="q '+(active===n?'chosen':'')+'">'+(r.url?'<img class="thumb" alt="" src="'+r.url+'">':'')+'<span>'+(r.archived?'Saved meal':'View '+(n+1))+'<small>'+esc(r.error||(r.paired?'Paired · counted once':r.revision?'Saved · v'+r.revision:r.entry?r.entry.complete?fmt(r.entry.totals.kcal,0)+' kcal':'Review':r.loading?'Reading photo…':'Queued'))+'</small></span></button>').join('')
+ if(!rows.length){$('progress').textContent='Choose one still or up to 12 photos. Each is processed separately.';return}
+ const times=rows.filter(r=>r.initial).map(r=>r.ms),warm=times.slice(1).sort((a,b)=>a-b)
+ const p95=warm[Math.ceil(.95*warm.length)-1],elapsed=started?(ended||performance.now())-started:0
+ $('progress').innerHTML='<div class="tinyline"><b style="width:'+100*done/rows.length+'%"></b></div><p class="gap">'+sec(elapsed)+' total'+(elapsed>120000?' · over 120 s':'')+'</p>'+(times.length?'First '+sec(times[0]):'')+(warm.length?'<br>Warm p95 '+sec(p95)+(p95>4000?' · over 4 s':''):'')+
+ ($('judge').checked?'<br>'+rows.filter(r=>r.paired).length+' of 6 pairs saved':'')
+}
+function selectRow(n){active=n;lastGuard=null;render()}
+async function enqueue(list){
+ if(!cfg||!list.length)return
+ if(rows.length+list.length>12)return toast('Up to 12 views per queue. Open a fresh window for a new queue.')
+ if(!started)started=performance.now()
+ ended=0
+ if(list.length===12)$('judge').checked=true
+ for(const f of list)rows.push({file:f,url:URL.createObjectURL(f)})
+ tab(0)
+ if(working)return
+ working=true
+ for(let r of rows){
+  if(r.entry||r.error)continue
+  r.loading=true;queue();if(r===rows[active])render()
+  const t=performance.now()
+  try{
+   const data=await api('photo',r.file)
+   Object.assign(r,data,{initial:data.entry})
+   if(r===rows[active])render()
+   await new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)))
+   r.ms=performance.now()-t
+  }catch(ex){r.error=ex.message}
+  r.loading=false;queue();if(r===rows[active])render()
+ }
+ working=false;ended=performance.now();queue()
+ cfg=await api('config');machine()
+}
+function machine(){
+ $('machine').textContent=JSON.stringify(cfg.machine,null,2)
+ $('status').textContent=cfg.available?'Local Qwen · '+(cfg.machine.model.includes('0.8b')?'0.8B':'2B'):'Manual review'
+ $('dot').className='dot'+(cfg.available?'':' off')
+ $('banner').hidden=cfg.available
+ $('banner').textContent='Local Qwen unavailable. Start Ollama with a supported model or enter items manually. Photos stay on this computer.'
+}
+function item(x,i){
+ const row=cfg.foods[x.code],g=x.grams
+ let b='<div class="entry"><div class="row spread"><div><h3>'+esc(x.dish)+'</h3><small>'+esc(places[x.pos])+' · '+esc(x.code||'No match')+' · '+esc(x.source||'Review')+'</small></div><div class="smallnum">'+fmt(g)+' g</div></div>'
+ if(x.rule==='bowl fill')b+='<p class="muted">Assuming a full table bowl of '+fmt(x.serving)+' g. Half to full spans '+fmt(x.low)+'–'+fmt(x.high)+' g. Fill '+esc(x.fill.replaceAll('_',' '))+'.</p>'
+ if(x.rule==='USDA default')b+='<p class="muted">Using the USDA unspecified quantity. Individual units cannot be counted reliably here.</p>'
+ if(x.rule==='provisional')b+='<div class="notice gap">Broad USDA estimate · confirm this category and weight, or choose a more specific recipe.</div><div class="tools"><button class="tiny" onclick="change('+i+',{code:\''+x.code+'\'})">Confirm '+esc(x.dish)+' · '+fmt(g)+' g</button></div>'
+ else if(x.issue)b+='<div class="notice gap">'+esc(x.issue)+'. Choose a row or enter a verified weight.</div>'
+ if(x.rule==='count')b+='<div class="tools"><button class="tiny" aria-label="Remove one piece" '+(x.count<2?'disabled':'')+' onclick="change('+i+',{count:'+(x.count-1)+'})">−</button><b>'+x.count+' × '+fmt(x.serving)+' g</b><button class="tiny" aria-label="Add one piece" onclick="change('+i+',{count:'+(x.count+1)+'})">＋</button></div>'
+ if((!row||x.issue)&&x.rule!=='provisional')b+='<div class="tools">'+x.candidates.map(c=>'<button class="tiny" onclick="change('+i+',{code:\''+c+'\'})">'+esc(cfg.foods[c].dish)+' · '+esc(c)+'</button>').join('')+'</div>'
+ b+='<div class="tools"><input id="g'+i+'" type="number" min="0.1" step="any" aria-label="Grams" placeholder="Grams" value="'+(g||'')+'"><button class="tiny" onclick="change('+i+',{grams:Number($(\'g'+i+'\').value)})">Set grams</button><button class="tiny" onclick="$(\'edit'+i+'\').open=true;$(\'food'+i+'\').focus()">Change dish</button><button class="tiny" onclick="change('+i+',{remove:true})">Remove</button></div>'
+ b+=picker(i,'Choose another dish')+'<details><summary>Why this estimate?</summary><p>'+esc(row?.description||'No exact match. Search the table to confirm a dish.')+'</p><p>'+esc(x.rule)+' · '+esc(row?.measure||'No verified serving')+' · '+fmt(row?.serving)+' g per measure</p>'
+ if(g&&row)b+='<p>'+fmt(g)+' g × '+fmt(row.values.kcal,2)+' kcal per 100 g ÷ 100 = '+fmt(g*row.values.kcal/100,2)+' kcal</p>'+stats(Object.fromEntries(cfg.keys.map(k=>[k,row.values[k]==null?null:row.values[k]*g/100])))
+ return b+'</details></div>'
+}
+function picker(i,s){
+ return '<details id="edit'+i+'"><summary>'+s+'</summary><div class="tools"><input class="flex" id="food'+i+'" placeholder="Search dish or code" list="foods" aria-label="Food source"><input id="weight'+i+'" type="number" step="any" placeholder="g if known" aria-label="Optional grams"><button class="tiny" onclick="pick('+i+')">Apply</button></div></details>'
+}
+function pick(i){
+ let val=$('food'+i).value.toLowerCase().trim(),matches=Object.values(cfg.foods).filter(x=>[x.code,x.dish,x.dish+' · '+x.code].some(s=>s.toLowerCase()===val))
+ if(matches.length!==1)return toast('Choose one exact row from the list.')
+ const w=$('weight'+i).value
+ change(i,{code:matches[0].code,...(w?{grams:Number(w)}:{})})
+}
+function render(){
+ queue()
+ const r=rows[active],a=$('work')
+ if(!r){
+  a.innerHTML='<div class="drop"><div><svg width="115" height="110" viewBox="0 0 115 110" fill="none" stroke="#14674c" stroke-width="2.5" stroke-linecap="round"><circle fill="#e2f4c8" cx="55" cy="53" r="43" stroke="none"/><circle cx="55" cy="53" r="30"/><circle cx="55" cy="53" r="20"/><path d="M10 30v17q5 8 10 0V30M15 30v47M97 30q-9 15-5 26h5m0-26v47M79 10v14m-7-7h14"/></svg><h2>Start with a food photo</h2><p class="muted">Drop a photo here to estimate portions and nine nutrients. You can edit every dish before it goes in the log.</p><label for="files" class="pick">Choose photos</label><p class="muted gap" style="margin-top:24px">JPEG, PNG or WebP · 16 MB each</p></div></div>';return
+ }
+ let p=r.entry,photo=r.url?'<img class="preview" alt="Selected meal" src="'+r.url+'">':'<p class="muted">The photo was not stored. The checked entry is available below.</p>'
+ if(!p){a.innerHTML='<div class="panel pad stack">'+photo+'<h2>'+esc(r.error||(r.loading?'Reading the photo locally…':'Waiting in queue'))+'</h2></div>';return}
+ let h='<div class="panel pad stack"><div class="row spread"><h2>'+(r.archived?'Logged meal':'View '+(active+1))+'</h2><span class="tag '+p.decision+'">'+(r.paired?'Paired':r.revision?'Saved · revision '+r.revision:p.complete?'Ready to log':'Review required')+'</span></div><div class="hero">'+photo+'<div><div class="eyebrow">'+(p.complete?'Meal estimate':'Provisional or partial')+'</div>'+stats(p.totals)+'<small>Table recipe · added oil is unseen</small></div></div>'
+ if(r.paired){a.innerHTML=h+'<p>Counted with view '+r.paired+'. Edit the first view to change the meal.</p>'+trace(p)+'</div>';return}
+ if(p.low!=null)h+='<p class="sub">Half to full bowl scenarios · '+fmt(p.low,0)+'–'+fmt(p.high,0)+' kcal</p>'
+ if(r.prompt)h+='<div class="pairbar"><b>How full was the '+esc(r.prompt.dish)+' bowl?</b>'+['Half','Three quarters','Full','Skip'].map((x,j)=>'<button class="tiny" onclick="act(\'answer\',{choice:'+j+'})">'+x+'</button>').join('')+'</div>'
+ if(!p.complete)h+='<div class="notice">'+esc(p.reason)+' · '+esc(p.message)+'</div>'
+ if(!['unreadable image','one RGB image required','invalid input'].includes(p.failure)){
+  h+='<div class="divider"></div><div class="row spread"><h2>Items</h2><span class="sub">'+p.items.length+(p.items.length===1?' dish':' dishes')+'</span></div>'+p.items.map(item).join('')+picker(p.items.length,'＋ Add an item')
+  if(!r.revision){
+   if($('judge').checked){
+    h+='<div class="pairbar"><label for="second">Same meal as</label><select id="second"><option value="">Select second view</option>'+rows.map((o,j)=>j!==active&&o.entry&&!o.entry.failure&&!o.revision&&!o.paired?'<option value="'+j+'">View '+(j+1)+'</option>':'').join('')+'</select><button class="primary" '+(!p.complete?'disabled':'')+' onclick="savePair()">Confirm pair &amp; log once</button></div>'
+   }else h+='<div class="tools"><button class="primary" '+(!p.complete?'disabled':'')+' onclick="act(\'save\')">Save meal</button></div>'
+   if(p.edits)h+='<button onclick="act(\'restore\')">Restore first estimate</button>'
+  }else h+='<div class="tools"><button '+(r.revision<2?'disabled':'')+' onclick="act(\'undo\')">Undo edit</button><button onclick="act(\'stress\')">Test −500 g write</button></div>'
+ }
+ if(lastGuard)h+='<div class="'+(lastGuard.result.decision==='allow'?'notice good':'notice')+'">'+esc(lastGuard.result.decision+' · '+lastGuard.result.reason)+(lastGuard.unchanged?' · Day totals unchanged':'')+'<details><summary>Guard evidence</summary><pre>'+esc(JSON.stringify(lastGuard,null,2))+'</pre></details></div>'
+ h+=trace(r.initial||p)+'</div>'
+ a.innerHTML=h
+}
+function trace(p){
+ return '<details><summary>Initial trace · '+sec(p.ms)+' · ₹0</summary>'+p.trace.map(s=>'<details><summary>'+esc(s.tool)+' · '+s.latency_ms+' ms</summary><pre>'+esc(JSON.stringify(s,null,2))+'</pre></details>').join('')+'</details>'
+}
+function savePair(){
+ const s=$('second').value
+ if(s==='')return toast('Select a second view.')
+ act('pair',{second:rows[+s].entry.id},+s)
+}
+function change(index,change){act('change',{index,...change})}
+async function act(op,more={},second=null){
+ if(busy)return
+ busy=true
+ const n=active,r=rows[n]
+ try{
+  let d=await api('action',{op,id:r.entry.id,revision:r.revision,stamp:r.stamp,...more})
+  if(d.entry)Object.assign(r,{entry:d.entry,revision:d.revision,stamp:d.stamp,prompt:d.prompt})
+  if(d.result?.decision==='allow'&&second!==null)rows[second].paired=n+1
+  lastGuard=d.result?{result:d.result,unchanged:d.unchanged,before:d.before,after:d.after}:null
+  if(d.result)toast(d.result.reason+(d.unchanged?' · Daily totals unchanged':''))
+  await refresh();render()
+ }catch(e){toast(e.message)}finally{busy=false}
+}
+function exportRun(){
+ let run={model:cfg.machine,queue_ms:ended?ended-started:null,views:rows.map((r,i)=>({index:i+1,initial:r.initial,latest:r.entry,ms:r.ms,paired:r.paired,revision:r.revision,error:r.error})),guard:lastGuard}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(run,null,2)],{type:'application/json'}));a.download='meal-run.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('files').onchange=e=>{enqueue([...e.target.files]);e.target.value=''}
+document.ondragover=e=>e.preventDefault()
+document.ondrop=e=>{e.preventDefault();enqueue([...e.dataTransfer.files])}
+async function init(){
+ cfg=await api('config');machine()
+ const dl=document.createElement('datalist');dl.id='foods'
+ dl.innerHTML=Object.values(cfg.foods).map(x=>'<option value="'+esc(x.dish+' · '+x.code)+'">'+esc(x.issue||x.measure)+'</option>').join('')
+ document.body.appendChild(dl)
+ await refresh();render();timer();setInterval(timer,1000)
+}
+init().catch(e=>toast(e.message))
+</script>
+</body></html>

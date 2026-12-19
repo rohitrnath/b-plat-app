@@ -1,0 +1,22 @@
+{
+ "ASC144": ["idly","idlis","idlies","steamed idli","steamed idlis"],
+ "ASC167": ["sambhar","sambaar","sambaru","sambar dal"],
+ "ASC096": ["roti","rotis","chapati","chapathi","chapatis","chapatti","chapattis"],
+ "ASC142": ["naans","plain naan"],
+ "ASC113": ["boiled rice","uble chawal","plain boiled rice"],
+ "ASC126": ["curd rice","dahi chawal","thayir sadam"],
+ "ASC146": ["masala dosas","masala dosai"],
+ "BFP148": ["plain dosas","plain dosai"],
+ "ASC057": ["fried eggs","sunny side up egg"],
+ "ASC059": ["ande ki bhurji","egg bhurji","anda bhurji"],
+ "ASC098": ["aloo paratha","potato paratha","aloo parantha"],
+ "ASC105": ["paneer paratha","paneer parantha"],
+ "ASC361": ["aloo samosa","potato samosas"],
+ "ASC123": ["vegetable biryani","veg biryani","vegetable biriyani"],
+ "ASC122": ["mutton biryani","mutton biriyani"],
+ "OSR139": ["daal makhani","dal makhni"],
+ "BFP239": ["aloo ki sabzi","potato curry"],
+ "BFP240": ["egg curry","anda curry"],
+ "ASC255": ["cold pasta salad"],
+ "OSR112": ["pav bhaji","pao bhaji"]
+}
